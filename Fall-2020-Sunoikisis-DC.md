@@ -13,7 +13,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thu, Nov 5, 2020: [Web Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/5-Web-Annotation) (Monica Berti, Valeria Vitale)
 1. Thu, Nov 12, 2020: [Research with Wikimedia Commons](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/6-Wikimedia-Commons) (Monica Berti, Gabriel Bodard, Richard Nevell)
 1. *Thu, Nov 19, 2020, 15:30: [Using Treebanking](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/7-Using-Treebanking) (Francesca Del'Oro, Vanessa Gorman, Marja Vierros, Polina Yordanova)
-1. Thu, Nov 26, 2020: [Translation Technologies](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/8-Translation-Technologies) (Franziska Näther, Chiara Palladino)
+1. Thu, Nov 26, 2020: [Translation Technologies](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/8-Translation-Technologies) (Franziska Naether, Chiara Palladino)
 1. Thu, Dec 3, 2020: [Visualisation](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/9-Visualisation) (Aurélien Berra, Gabriel Bodard, Naomi Wells)
 
 ***
