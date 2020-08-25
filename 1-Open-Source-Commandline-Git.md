@@ -19,6 +19,13 @@ Slides: tba
 * Crane, Gregory (2004). "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, pp. 46-55. Oxford: Blackwell. Available: http://www.digitalhumanities.org/companion/
 * Terras, Melissa (2010), “The Digital Classicist: Disciplinary Focus and Interdisciplinary Vision.” In _Digital Research in the Study of Classical Antiquity_, eds. Bodard, Mahony, pp. 171-189. Ashgate. Available: http://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf
 
+### Other resources
+
+* [GitHub Desktop Documentation](https://docs.github.com/en/desktop)
+* [Git cheat sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
+* [Mac/Linux Terminal Cheat Sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/)
+* [Windows Command Prompt Cheat Sheet](http://www.cs.columbia.edu/~sedwards/classes/2015/1102-fall/Command%20Prompt%20Cheatsheet.pdf)
+
 ### Exercise
 
 1. Create an account on [Github](http://github.com/) (or an alternative product such as [GitLab](https://about.gitlab.com/) or [BitBucket](https://bitbucket.org/) if you prefer), if you don't already have one.
