@@ -15,8 +15,6 @@ Slides: tba
 
 ### Seminar readings
 
-### Seminar readings
-
 * Brunner, Theodore F. (1993), “Classics and the Computer: The History of a Relationship.” In _Accessing Antiquity_, ed. Jon Solomon, pp. 10-33. Tucson: U. Arizona Press.
 * Crane, Gregory (2004). "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, pp. 46-55. Oxford: Blackwell. Available: http://www.digitalhumanities.org/companion/
 * Terras, Melissa (2010), “The Digital Classicist: Disciplinary Focus and Interdisciplinary Vision.” In _Digital Research in the Study of Classical Antiquity_, eds. Bodard, Mahony, pp. 171-189. Ashgate. Available: http://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf
