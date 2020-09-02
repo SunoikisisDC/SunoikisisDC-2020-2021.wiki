@@ -40,6 +40,12 @@ Slides: tba
 * Julia Flanders & Scott Hamlin (2013). "TAPAS: Building a TEI Publishing and Repository Service." _Journal of the Text Encoding Initiative_ 5. Available: https://doi.org/10.4000/jtei.788
 * Roberto Rosselli Del Turco (2019). Designing an advanced software tool for Digital Scholarly Editions: The inception and development of EVT (Edition Visualization Technology). _Textual Cultures_, 12(2), 91-111. Available: https://doi.org/10.14434/textual.v12i2.27690
 
+### Resources
+
+* TEI Guidelines: https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html
+* EpiDoc Guidelines: https://epidoc.stoa.org/gl/latest/
+* EFES User Guide: https://github.com/EpiDoc/EFES/wiki/User-Guide
+
 ### Exercise
 
 1. tba
