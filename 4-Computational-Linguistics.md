@@ -19,7 +19,7 @@ Slides: tba
 
 ### Further reading
 
-* tba
+* Yannis Assael, Thea Sommerschield & Jonathan Prag. 2019. “Restoring ancient text using deep learning: a case study on Greek epigraphy.” _Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing_, pp. 6368–6375
 
 ### Exercise
 
