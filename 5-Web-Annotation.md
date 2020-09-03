@@ -20,6 +20,7 @@ Slides: tba
 ### Further reading
 
 * Almas B. & Beaulieu M. 2016. "The Perseids Platform: Scholarship for all!" In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. Ubiquity Press. Available: https://doi.org/10.5334/bat.j
+* Berti M. "Named Entity Annotation for Ancient Greek with INCEpTION" In *Proceedings of CLARIN Annual Conference 2019*. Eds. K. Simov and M. Eskevich. Leipzig, Germany: CLARIN 2019, pp. 1-4. Available: https://office.clarin.eu/v/CE-2019-1512_CLARIN2019_ConferenceProceedings.pdf
 * Dallas, Costis. 2015. “Curating Archaeological Knowledge in the Digital Continuum: From Practice to Infrastructure.” _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0011
 * Dunn Stuart & Hedges M. 2012. "Crowdsourcing Scoping Study: Engaging the Crowd with Humanities Research." Arts and Humanities Research Council. Available: https://kclpure.kcl.ac.uk/portal/files/5786937/Crowdsourcing_connected_communities.pdf
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
