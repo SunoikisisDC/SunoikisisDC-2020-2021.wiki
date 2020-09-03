@@ -11,6 +11,8 @@ Slides: tba
 
 ### Session outline
 
+In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recommendations for encoding epigraphic, papyrological and other ancient text editions in [TEI XML](https://tei-c.org/), building on the discussion of markup and annotation in the previous session. We will also show the [EFES](https://github.com/EpiDoc/EFES/) publication platform, which you can use to display or publish your EpiDoc files, or customise to create a polished online publication.
+
 1. Introduction to TEI and EpiDoc XML
 1. Using EFES to display and publish EpiDoc files
 1. Customising EFES
