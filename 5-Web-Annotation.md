@@ -19,12 +19,16 @@ Slides: tba
 
 ### Further reading
 
+* Almas B. & Beaulieu M. 2016. "The Perseids Platform: Scholarship for all!" In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. Ubiquity Press. Available: https://doi.org/10.5334/bat.j
 * Dallas, Costis. 2015. “Curating Archaeological Knowledge in the Digital Continuum: From Practice to Infrastructure.” _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0011
 * Dunn Stuart & Hedges M. 2012. "Crowdsourcing Scoping Study: Engaging the Crowd with Humanities Research." Arts and Humanities Research Council. Available: https://kclpure.kcl.ac.uk/portal/files/5786937/Crowdsourcing_connected_communities.pdf
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
-* Patricia Murrieta-Flores & Ian Gregory (2015). "Further Frontiers in GIS: Extending Spatial Analysis to Textual Sources in Archaeology." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0010
+* Patricia Murrieta-Flores & Ian Gregory. 2015. "Further Frontiers in GIS: Extending Spatial Analysis to Textual Sources in Archaeology." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0010
+* David Nadeau. 2007. “A survey of named entity recognition and classification.” _Linguisticae Investigationes_. Available: http://www.islab.ece.ntua.gr/attachments/article/71/NER-SURVEY.pdf
+* Eyal Oren et al. 2006. “What Are Semantic Annotations?” _Relatório técnico_. DERI Galway. Available: http://www.siegfried-handschuh.net/pub/2006/whatissemannot2006.pdf 
 * Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
 * Rainer Simon, Elton Barker, et al. 2015. “Linking early geospatial documents, one place at a time: annotation of geographic documents with Recogito.” e-Perimetron, 10.2, pp. 49–59. Available: http://oro.open.ac.uk/43613/1/Simon_et_al.pdf
+* Thabet Slimani. 2013. "Semantic Annotation: the Mainstay of Semantic Web." _International Journal of Computer Applications Technology and Research_ 2.6 (December 10, 2013), pp. 763–70. Available: https://pdfs.semanticscholar.org/7436/101039931d2fb1ad4f0904fc425c0661a92e.pdf
 
 ### Exercise
 
