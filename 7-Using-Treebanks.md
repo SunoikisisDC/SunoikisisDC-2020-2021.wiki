@@ -19,6 +19,7 @@ Slides: tba
 
 ### Further reading
 
+* Celano Giuseppe. 2014. “A Computational Study on Preverbal and Postverbal Accusative Object Nouns and Pronouns in Ancient Greek.” _The Prague Bulletin of Mathematical Linguistics_ 101, pp. 97–110. Available: https://doi.org/10.2478/pralin-2014-0006.
 * Vanessa B. Gorman & Robert J. Gorman. 2016. “Approaching Questions of Text Reuse in Ancient Greek Using Computational Syntactic Stylometry.” _Open Linguistics_ 2, 500-510. Available: https://doi.org/10.1515/opli-2016-0026
 * Robert J. Gorman. 2019. “Author Identification of Short Texts Using Dependency Treebanks without Vocabulary.”  _Digital Scholarship in the Humanities_. Available: https://doi.org/10.1093/llc/fqz070
 * Dag Haug. 2015. “Treebanks in historical linguistic research.” In Carlotta Viti (ed.), _Perspectives on Historical Syntax_, Benjamins, pp. 188-202. http://folk.uio.no/daghaug/historical-treebanks.pdf
@@ -26,6 +27,7 @@ Slides: tba
 * Francesco Mambrini. 2019. “Nominal vs Copular Clauses in a Diachronic Corpus of Ancient Greek Historians.” _Journal of Greek Linguistics_ 19, 90-113. Available: https://doi.org/10.1163/15699846-01901003
 * Francesco Mambrini & Marco Passarotti. 2016. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." _Journal of Greek Linguistics_ 16 (2016:1), 87–116. Available: https://doi.org/10.1163/15699846-01601003
 * Marco Passarotti. 2019. "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
+* Vierros, M. 2018. “Linguistic Annotation of the Digital Papyrological Corpus: Sematia.” In Nicola Reggiani (Editor), _Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri_. Berlin, Boston: De Gruyter. Pp. 105–118. Available: https://doi.org/10.1515/9783110547450-006
 
 ### Exercise
 
