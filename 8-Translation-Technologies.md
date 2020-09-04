@@ -24,8 +24,8 @@ Slides: tba
 
 ### Further reading
 
-* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." Harvard Data Science Review 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
-* Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A. Celano, Polina Yordanova: The Digital Rosetta Stone: textual alignment and linguistic annotation, Available: https://www.academia.edu/25184052/The_Digital_Rosetta_Stone_Textual_Alignment_and_Linguistic_Annotation
+* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." _Harvard Data Science Review_ 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
+* Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A. Celano, Polina Yordanova. “The Digital Rosetta Stone: textual alignment and linguistic annotation.” Available: https://www.academia.edu/25184052/The_Digital_Rosetta_Stone_Textual_Alignment_and_Linguistic_Annotation
 
 ### Exercise
 
