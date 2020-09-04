@@ -21,6 +21,8 @@ Slides: tba
 
 * Yannis Assael, Thea Sommerschield & Jonathan Prag. 2019. “Restoring ancient text using deep learning: a case study on Greek epigraphy.” _Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing_, pp. 6368–6375
 * Alek Keersmaekers. 2020. “Automatic Semantic Role Labeling in Ancient Greek Using Distributional Semantic Modeling.” _Proceedings of 1st Workshop on Language Technologies for Historical and Ancient Languages_, pp. 59–67. Available: https://www.aclweb.org/anthology/2020.lt4hala-1.9
+* Marton Ribary. 2020. “A Relational Database of Roman Law Based on Justinian’s Digest.” _Journal of Open Humanities Data_, 6(1), p.5. Available: http://doi.org/10.5334/johd.17
+
 
 ### Exercise
 
