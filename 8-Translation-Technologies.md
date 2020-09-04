@@ -32,6 +32,8 @@ Slides: tba
 
 ### Other resources
 
+* [Ugarit iAligner](http://ugarit.ialigner.com/)
+* [Digital Rosetta Stone project](http://rosetta-stone.dh.uni-leipzig.de/rs/)
 * “The Digital Rosetta Stone: textual alignment and linguistic annotation.” (Slides by Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A. Celano, Polina Yordanova.) Available: https://www.academia.edu/25184052/The_Digital_Rosetta_Stone_Textual_Alignment_and_Linguistic_Annotation
 
 ### Exercise
