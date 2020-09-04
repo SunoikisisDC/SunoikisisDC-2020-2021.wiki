@@ -6,7 +6,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 
 (* Except Oct 21 (a Wednesday), & Nov 19, 15:30–16:45 UK)
 
-1. Thu, Oct 8, 2020: [Open Source software, commandline and Git](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/1-Open-Source-Commandline-Git) (Monica Berti & Gabriel Bodard)
+1. Thu, Oct 8, 2020: [Open Source software, commandline and Git](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/1-Open-Source-Commandline-Git) (Monica Berti, Gabriel Bodard & Irene Vagionakis)
 2. Thu, Oct 15, 2020: [Introduction to Markup](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/2-Markup) (Jonathan Blaney, Charlotte Tupman, Irene Vagionakis)
 3. *Wednesday, Oct 21, 2020: [EpiDoc XML](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/3-EpiDoc) (Gabriel Bodard, Alessio Sopracasa, Irene Vagionakis)
 4. Thu, Oct 29, 2020: [Introduction to Computational Linguistics](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/4-Computational-Linguistics) (Alek Keersmaekers, Marton Ribary, Thea Sommerschield)
