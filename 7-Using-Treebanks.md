@@ -11,7 +11,10 @@ Slides: tba
 
 ### Session outline
 
-1. tba
+1. Welcome and intro to treebanking (PY)
+1. Treebanks to study specific linguistic phenomena in Greek papyri (MV & PY)
+1. Stylometric study and authorship attribution on Xenophon (VG)
+1. Automatic annotation of a diachronic Latin corpus (FDO)
 
 ### Seminar readings
 
@@ -19,6 +22,7 @@ Slides: tba
 
 ### Further reading
 
+* Francesca Dell'Oro, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” _Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019_. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
 * Celano Giuseppe. 2014. “A Computational Study on Preverbal and Postverbal Accusative Object Nouns and Pronouns in Ancient Greek.” _The Prague Bulletin of Mathematical Linguistics_ 101, pp. 97–110. Available: https://doi.org/10.2478/pralin-2014-0006.
 * Vanessa B. Gorman & Robert J. Gorman. 2016. “Approaching Questions of Text Reuse in Ancient Greek Using Computational Syntactic Stylometry.” _Open Linguistics_ 2, 500-510. Available: https://doi.org/10.1515/opli-2016-0026
 * Robert J. Gorman. 2019. “Author Identification of Short Texts Using Dependency Treebanks without Vocabulary.”  _Digital Scholarship in the Humanities_. Available: https://doi.org/10.1093/llc/fqz070
