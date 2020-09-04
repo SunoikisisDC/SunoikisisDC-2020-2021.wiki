@@ -15,22 +15,17 @@ Slides: tba
 * Available tools for text alignment
 * Live Demo of Ugarit with the Digital Rosetta Stone Project
 * Other case studies for translation alignment
-* Applications: automatic translation alignment, graph databases,  
-dynamic lexicon
+* Applications: automatic translation alignment, graph databases, dynamic lexicon
 * Presentation of the exercise
 
 ### Seminar readings
 
-
-* Gregory Crane (2019), "Beyond Translation: Language Hacking and  
-Philology." Harvard Data Science Review 1.2. Available:  
-https://doi.org/10.1162/99608f92.282ad764
-* Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A.  
-Celano, Polina Yordanova: The Digital Rosetta Stone: textual alignment and linguistic annotation, Available: https://www.academia.edu/25184052/The_Digital_Rosetta_Stone_Textual_Alignment_and_Linguistic_Annotation
+* (two OA chapters will be selected from the list below later; all suggestions below please)
 
 ### Further reading
 
-* tba
+* Gregory Crane (2019), "Beyond Translation: Language Hacking and Philology." Harvard Data Science Review 1.2. Available: https://doi.org/10.1162/99608f92.282ad764
+* Monica Berti, Julia Jushaninowa, Franziska Naether, Giuseppe G. A. Celano, Polina Yordanova: The Digital Rosetta Stone: textual alignment and linguistic annotation, Available: https://www.academia.edu/25184052/The_Digital_Rosetta_Stone_Textual_Alignment_and_Linguistic_Annotation
 
 ### Exercise
 
