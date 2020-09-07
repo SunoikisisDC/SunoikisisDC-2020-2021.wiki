@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-1. tba
+In this session we will discuss the concepts around open access licensing, open source software development, and the open scholarship movement that implements the ideals of the enlightenment university, with a particular example of the [Open Philology](https://www.dh.uni-leipzig.de/wo/open-philology-project/) project. We will also introduce some basic tools for working with Digital Humanities projects, including Terminal commands, the Git version control system, and the Github platform.
 
 ### Seminar readings
 
