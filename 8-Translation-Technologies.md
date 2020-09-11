@@ -14,9 +14,8 @@ Slides: tba
 * Introduction: translation technologies
 * Principles and theoretical aspects of text alignment
 * Available tools for text alignment
-* Live Demo of Ugarit with the Digital Rosetta Stone Project
-* Other case studies for translation alignment
 * Applications: automatic translation alignment, graph databases, dynamic lexicon
+* Live Demo of Ugarit with the Digital Rosetta Stone Project
 * Presentation of the exercise
 
 ### Seminar readings
