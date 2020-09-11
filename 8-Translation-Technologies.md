@@ -11,7 +11,8 @@ Slides: tba
 
 ### Session outline
 
-* Introduction: what is text alignment? Principles and theoretical aspects of text alignment
+* Introduction: translation technologies
+* Principles and theoretical aspects of text alignment
 * Available tools for text alignment
 * Live Demo of Ugarit with the Digital Rosetta Stone Project
 * Other case studies for translation alignment
