@@ -11,10 +11,7 @@ Slides: tba
 
 ### Session outline
 
-1. Overview of computational linguistics and ancient languages
-1. Preprocessing, semantic clustering and vector representation (MR)
-1. Machine learning and restoring fragmentary texts (TS)
-1. Pipeline for analysing Greek papyrus texts (AK)
+This session will give a broad overview computation linguistics as applied to ancient languages, and illustrate some of the methods and techniques through a series of short case studies, by the authors of the projects shown. Dr Ribary will discuss the importance of pre-processing texts, and show a specific case study of semantic clustering and vector representation in Latin text. Dr Sommerschield will talk about the concept of machine learning and discuss her own Pythia project on machine-assisted restoration of damaged Greek inscriptions. Dr Keersmaekers will walk through a pipeline to automatically analyze Greek papyrus texts and their specific problems.
 
 ### Seminar readings
 
@@ -29,6 +26,13 @@ Slides: tba
 * Mike Kestermont & Justin A. Stover. 2016. "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
 * Barbara McGillivray. 2013. _Methods in Latin Computational Linguistics._ Brill. (Not open access.)
 * Marton Ribary. 2020. “A Relational Database of Roman Law Based on Justinian’s Digest.” _Journal of Open Humanities Data_, 6(1), p.5. Available: http://doi.org/10.5334/johd.17
+
+### Other resources
+
+* Pythia notebooks and tutorials
+  * [Jupyter notebooks](https://colab.research.google.com/drive/16RfCpZLm0M6bf3eGIA7VUPclFdW8P8pZ)
+  * [How-to on Github](https://github.com/sommerschield/ancient-text-restoration)
+  * [Documentation and further links on DC Wiki](https://wiki.digitalclassicist.org/Pythia)
 
 ### Exercise
 
