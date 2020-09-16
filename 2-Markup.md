@@ -3,7 +3,7 @@
 
 Thursday Oct 15, 16:00 UK = 17:00 CET
 
-Convenors: Jonathan Blaney (University of London), Charlotte Tupman (Exeter), Irene Vagionakis (Venice)
+Convenors: Jonathan Blaney (University of London), Charlotte Tupman (Exeter), Irene Vagionakis (Bologna)
 
 YouTube link: tba
 
