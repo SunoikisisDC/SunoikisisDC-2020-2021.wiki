@@ -33,6 +33,8 @@ This session will give a broad overview computation linguistics as applied to an
   * [Jupyter notebooks](https://colab.research.google.com/drive/16RfCpZLm0M6bf3eGIA7VUPclFdW8P8pZ)
   * [How-to on Github](https://github.com/sommerschield/ancient-text-restoration)
   * [Documentation and further links on DC Wiki](https://wiki.digitalclassicist.org/Pythia)
+* [Linking Latin project](https://lila-erc.eu/) (and especially [Latin word embeddings](https://embeddings.lila-erc.eu))
+* [Marton's Justinian Digest project](https://gitlab.eps.surrey.ac.uk/mr0048/pydigest), including (demo codes](https://gitlab.eps.surrey.ac.uk/mr0048/pydigest/-/tree/master/demo)
 
 ### Exercise
 
