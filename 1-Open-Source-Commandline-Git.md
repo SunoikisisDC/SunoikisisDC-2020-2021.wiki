@@ -19,6 +19,8 @@ In this session we will discuss the concepts around open access licensing, open 
 * Crane, Gregory (2004). "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, pp. 46-55. Oxford: Blackwell. Available: http://www.digitalhumanities.org/companion/
 * Terras, Melissa (2010), “The Digital Classicist: Disciplinary Focus and Interdisciplinary Vision.” In _Digital Research in the Study of Classical Antiquity_, eds. Bodard, Mahony, pp. 171-189. Ashgate. Available: http://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf
 
+[For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/1)
+
 ### Other resources
 
 * [GitHub Desktop Documentation](https://docs.github.com/en/desktop)
@@ -27,6 +29,8 @@ In this session we will discuss the concepts around open access licensing, open 
 * [Windows Command Prompt Cheat Sheet](http://www.cs.columbia.edu/~sedwards/classes/2015/1102-fall/Command%20Prompt%20Cheatsheet.pdf)
 
 ### Exercise
+
+* If you have any issues with this exercise, you may ask for help (or offer advice to your colleagues) [at this post](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/2)
 
 1. Create an account on [Github](http://github.com/) (or an alternative product such as [GitLab](https://about.gitlab.com/) or [BitBucket](https://bitbucket.org/) if you prefer), if you don't already have one.
 1. Initialise a new Git repository for your work on the SunoikisisDC module, with a clear and simple name. Select "**Initialize this repository with a README**", and edit the README.md file to introduce yourself. Make sure you are able to add, commit and push this file, and that your updates are reflected on Github.
