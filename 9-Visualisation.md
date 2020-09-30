@@ -5,7 +5,7 @@ Thursday Dec 3, 16:00 UK = 17:00 CET
 
 Convenors: Aurélien Berra (Paris Nanterre), Gabriel Bodard (University of London), Naomi Wells (University of London)
 
-YouTube link: tba
+YouTube link: https://youtu.be/1nDK1DqMp_g
 
 Slides: tba
 
