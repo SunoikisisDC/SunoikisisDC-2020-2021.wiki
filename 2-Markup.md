@@ -3,9 +3,9 @@
 
 Thursday Oct 15, 16:00 UK = 17:00 CET
 
-Convenors: Jonathan Blaney (University of London), Charlotte Tupman (Exeter), Irene Vagionakis (Bologna)
+Convenors: Jonathan Blaney & Gabriel Bodard (University of London), Charlotte Tupman (Exeter), Irene Vagionakis (Bologna)
 
-YouTube link: tba
+YouTube link: https://youtu.be/6p7kUH9th_U
 
 Slides: tba
 
