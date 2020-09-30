@@ -5,7 +5,7 @@ Thursday Nov 19, 15:30 UK = 16:30 CET
 
 Convenors: Francesca Dell’Oro (Lausanne), Vanessa Gorman (University of Nebraska-Lincoln), Marja Vierros (Helsinki), Polina Yordanova (Helsinki)
 
-YouTube link: tba
+YouTube link: https://youtu.be/EfHnR0nl9tE
 
 Slides: tba
 
