@@ -5,7 +5,7 @@ Thursday November 26, 16:00 UK = 17:00 CET
 
 Convenors: Franziska Naether (Leipzig), Chiara Palladino (Furman)
 
-YouTube link: tba
+YouTube link: https://youtu.be/FzOvKMnqLaM
 
 Slides: tba
 
