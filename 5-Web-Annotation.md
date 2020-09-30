@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-1. tba
+In this session we return to the question of annotation, mentioned in the session on markup a few weeks ago, and we look in particular at some common tools for collaborative annotation of digital and web resources. Dr Berti will introduce us to the Web annotation tools [INCEpTION](https://inception-project.github.io/) and [WebAnno](https://webanno.github.io/webanno/), and their use in philological research. Dr Vitale will talk about the relationship between shared annotations and Linked Open Data, in particular via the Open Annotation Collaboration (OAC) Model, and the tools [Hypothes.is](https://web.hypothes.is/) and [Recogito](https://recogito.pelagios.org/). After a discussion of the research value and impact of such annotations, we will introduce the exercise which is to collaboratively annotate a historical text using the Recogito platform.
 
 ### Seminar readings
 
