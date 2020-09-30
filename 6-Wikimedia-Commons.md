@@ -5,7 +5,7 @@ Thursday Nov 12, 16:00 UK = 17:00 CET
 
 Convenors: Monica Berti (Leipzig), Gabriel Bodard (University of London), Richard Nevell (Wikimedia UK)
 
-YouTube link: tba
+YouTube link: https://youtu.be/pyGdfmWPy_Y
 
 Slides: tba
 
