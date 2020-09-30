@@ -5,7 +5,7 @@ Thursday Oct 29, 16:00 UK = 17:00 CET
 
 Convenors: Alek Keersmaekers (KU Leuven), Marton Ribary (Surrey), Thea Sommerschield (Oxford)
 
-YouTube link: tba
+YouTube link: https://youtu.be/zjkyZUpvhAQ
 
 Slides: tba
 
