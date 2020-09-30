@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-1. tba
+This session will introduce the Wikimedia family of projects and tools, including Wikipedia, the Commons, Wikidata and Wikisource, and the connections between them that provide both data and research materials. We shall talk both about the value of these massive, accessible and open resources, and about some of the biases within the collection and authoring of data. We shall then discuss some examples of research projects using Wikimedia resources, either as raw data, as a toolset, or as the subject of research in its own right, with a particular interest in the use of Linked Open Data to connect between WM projects and other resources in the digital classics and digital humanities spheres.
 
 ### Seminar readings
 
