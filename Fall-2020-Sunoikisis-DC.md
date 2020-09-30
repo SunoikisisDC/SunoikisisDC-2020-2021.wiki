@@ -12,7 +12,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 4. Thu, Oct 29, 2020: [Introduction to Computational Linguistics](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/4-Computational-Linguistics) (Alek Keersmaekers, Marton Ribary, Thea Sommerschield)
 5. Thu, Nov 5, 2020: [Web Annotation](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/5-Web-Annotation) (Monica Berti, Valeria Vitale)
 6. Thu, Nov 12, 2020: [Research with Wikimedia Commons](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/6-Wikimedia-Commons) (Monica Berti, Gabriel Bodard, Richard Nevell)
-7. *Thu, Nov 19, 2020, 15:30: [Using Treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/7-Using-Treebanks) (Francesca Del'Oro, Vanessa Gorman, Marja Vierros, Polina Yordanova)
+7. *Thu, Nov 19, 2020, 15:30: [Using Treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/7-Using-Treebanks) (Francesca Dell’Oro, Vanessa Gorman, Marja Vierros, Polina Yordanova)
 8. Thu, Nov 26, 2020: [Translation Technologies](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/8-Translation-Technologies) (Franziska Naether, Chiara Palladino)
 9. Thu, Dec 3, 2020: [Visualisation](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/9-Visualisation) (Aurélien Berra, Gabriel Bodard, Naomi Wells)
 
