@@ -5,7 +5,7 @@ Wednesday Oct 21, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (University of London), Alessio Sopracasa (Paris Sorbonne), Irene Vagionakis (Bologna)
 
-YouTube link: tba
+YouTube link: https://youtu.be/AUBUzReTMSI
 
 Slides: tba
 
