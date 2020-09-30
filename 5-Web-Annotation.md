@@ -5,7 +5,7 @@ Thursday Nov 5, 16:00 UK = 17:00 CET
 
 Convenors: Monica Berti (Leipzig), Valeria Vitale (British Library)
 
-YouTube link: tba
+YouTube link: https://youtu.be/nmNKJ9uQwnw
 
 Slides: tba
 
