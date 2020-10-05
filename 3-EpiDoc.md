@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Classics, Fall 2020
 ## Session 3. EpiDoc XML
 
-Wednesday Oct 21, 16:00 UK = 17:00 CET
+Monday Oct 19, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (University of London), Alessio Sopracasa (Paris Sorbonne), Irene Vagionakis (Bologna)
 
