@@ -30,6 +30,10 @@ This session will introduce the Wikimedia family of projects and tools, includin
 * Heberlein, Regine (2019). "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492
 * Pietro Maria Liuzzo, Andrea Zanni etal. (2014), "The EAGLE Mediawiki." In _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_ (edd. Orlandi, Santucci, et al.). La Sapienza Università Editrice. Pp. 187–201. Available: https://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
 
+### Useful resources
+
+* [Ten simple rules for editing Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Ten_simple_rules_for_editing_Wikipedia)
+
 ### Exercise
 
 1. tba
