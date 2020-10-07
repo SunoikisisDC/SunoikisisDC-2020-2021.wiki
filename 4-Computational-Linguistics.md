@@ -38,4 +38,12 @@ This session will give a broad overview computation linguistics as applied to an
 
 ### Exercise
 
-1. tba
+1. Using one (or more) of the following resources, familiarise yourself with the principles of treebanking in either Greek or Latin.
+   * Print guidelines:
+      * Latin Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf
+      * Ancient Greek Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md
+   * Video tutorials: 
+      * [Vanessa Gorman's Treebanking playlist](https://www.youtube.com/playlist?list=PLZUQZ95zNNL8S4NrfT7KgdlmtBEgHIq5D)
+      * [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs) and [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
+      * [Polina Yordanova & Vanessa Gorman's SunoikisisDC session (2019)](https://youtu.be/dVaybNt5Dgw) on Youtube
+2. Looking at the exercise described in this [Treebanking session](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1#user-content-exercise), create an account on Perseids and attempt to Treebank the first few sentences in either: Phaedrus _Fable_ 1.1, Aesop _Fable_ 38, **or** a Greek or Latin text of your choice that you know very well. Compare your trees with your teammate·s before bringing the results to class next week.
