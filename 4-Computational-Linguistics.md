@@ -40,8 +40,8 @@ This session will give a broad overview computation linguistics as applied to an
 
 1. Using one (or more) of the following resources, familiarise yourself with the principles of treebanking in either Greek or Latin.
    * Print guidelines:
-      * Latin Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf
-      * Ancient Greek Guidelines: https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md
+      * [Latin Guidelines (Bamman et al. 2007)](https://github.com/PerseusDL/treebank_data/blob/master/v1/latin/docs/guidelines.pdf)
+      * [Ancient Greek Guidelines (Celano 2018)](https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md)
    * Video tutorials: 
       * [Vanessa Gorman's Treebanking playlist](https://www.youtube.com/playlist?list=PLZUQZ95zNNL8S4NrfT7KgdlmtBEgHIq5D)
       * [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs) and [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
