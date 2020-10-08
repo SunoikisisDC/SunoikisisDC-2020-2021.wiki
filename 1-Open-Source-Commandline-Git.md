@@ -23,7 +23,8 @@ In this session we will discuss the concepts around open access licensing, open 
 
 ### Further Reading
 
-* L. Muellener (2019), "The Free First Thousand Years of Greek." In _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_, ed. M. Berti, pp. 7-18. De Gruyter. Available: https://doi.org/10.1515/9783110599572-002  
+* Bodard, G. and Garcés, J. 2009. “Open Source Critical Editions: A Rationale.” _Text Editing, Print and the Digital World_, ed. M. Deegan & K. Sutherland (Ashgate Press), Pp. 83-98. Available: https://blog.stoa.org/files/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
+* L. Muellener (2019), "The Free First Thousand Years of Greek." _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_, ed. M. Berti, pp. 7-18. De Gruyter. Available: https://doi.org/10.1515/9783110599572-002
 
 ### Other resources
 
