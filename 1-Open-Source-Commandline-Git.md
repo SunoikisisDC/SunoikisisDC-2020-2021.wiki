@@ -7,7 +7,7 @@ Convenors: Monica Berti (Leipzig), Gabriel Bodard (University of London), Irene 
 
 YouTube link: https://youtu.be/1FDY28DRgso
 
-Slides: https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Fall-2020-slides/SunoikisisDC_Fall2020-1.pdf
+Slides: https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/SunoikisisDC_Fall2020-1.pdf
 
 ### Session outline
 
