@@ -15,6 +15,7 @@ Slides: tba
 1. Treebanks to study specific linguistic phenomena in Greek papyri (MV & PY)
 1. Stylometric study and authorship attribution on Xenophon (VG)
 1. Automatic annotation of a diachronic Latin corpus (FDO)
+1. Presentation of exercise (PY)
 
 ### Seminar readings
 
