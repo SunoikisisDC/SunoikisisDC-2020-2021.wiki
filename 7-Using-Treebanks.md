@@ -37,7 +37,7 @@ Slides: tba
 
 In groups, attempt one of the two following exercises:
 
-1. Paratypa Variations tool
+1. [Paratypa Variations](https://papygreek.hum.helsinki.fi/variations) tool
 2. Second option:
    * Use one or more of the following resources to learn about the [Iliados Structural Search](http://www.iliados.com/) tool:
      * [Nick Kallen's overview of Iliados query language](https://github.com/nkallen/pseudw/wiki/Structural-Search)
