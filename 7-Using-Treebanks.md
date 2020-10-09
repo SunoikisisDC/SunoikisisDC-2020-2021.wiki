@@ -46,3 +46,7 @@ In groups, attempt one of the two following exercises:
      * formulate the problem as clearly as possible
      * define the features of the TB tokens that you want to consider (number, gender, syntactic relation...)
      * find out how to build a query that selects these features using the syntax of the query language implemented by Iliados
+
+Optional advanced exercise (automatic annotation):
+
+* tba
