@@ -44,7 +44,7 @@ In groups, attempt one of the two following exercises:
      * [Francesco Mambrini's demo (Sunoikisis 2020)](https://youtu.be/FiYnT-nnHd8?t=3403) (20 minutes starting at 56:43)
    * In Ancient Greek, neuter plural subjects trigger either plural or singular agreement with the verb. This is supposed to be a relic of an old Indo-European collective number. How frequently does this happen in Homer? And in Aeschylus? Which agreement pattern is more frequent? Use Iliados to answer these questions. Remember to:
      * formulate the problem as clearly as possible
-     * define the features of the TB tokens that you want to consider (number, gender, syntactic relation...)
+     * define the features of the treebank tokens that you want to consider (number, gender, syntactic relation...)
      * find out how to build a query that selects these features using the syntax of the query language implemented by Iliados
 
 Optional advanced exercise (automatic annotation):
