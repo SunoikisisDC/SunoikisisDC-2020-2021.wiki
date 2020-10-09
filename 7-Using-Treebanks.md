@@ -41,6 +41,7 @@ In groups, attempt one of the two following exercises:
 2. Second option:
    * Use one of the following resources to learn about the [Iliados Structural Search](http://www.iliados.com/) tool:
      * [Nick Kallen's overview of Iliados query language](https://github.com/nkallen/pseudw/wiki/Structural-Search)
+     * [Nick Kallen's description of Perseus Treebank](https://github.com/nkallen/treebank-greek/blob/master/docs/guidelines.pdf?raw=true) (PDF)
      * [Francesco Mambrini's demo (Sunoikisis 2020)](https://youtu.be/FiYnT-nnHd8?t=3403) (20 minutes starting at 56:43)
    * In Ancient Greek, neuter plural subjects trigger either plural or singular agreement with the verb. This is supposed to be a relic of an old Indo-European collective number. How frequently does this happen in Homer? And in Aeschylus? Which agreement pattern is more frequent? Use Iliados to answer these questions. Remember to:
      * formulate the problem as clearly as possible
