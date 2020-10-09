@@ -35,4 +35,14 @@ Slides: tba
 
 ### Exercise
 
-1. tba
+In groups, attempt one of the two following exercises:
+
+1. Paratypa Variations tool
+2. Second option:
+   * Use one of the following resources to learn about the [Iliados Structural Search](http://www.iliados.com/) tool:
+     * [Nick Kallen's verview of Iliados query language](https://github.com/nkallen/pseudw/wiki/Structural-Search)
+     * [Francesco Mambrini's demo (Sunoikisis 2020)](https://youtu.be/FiYnT-nnHd8?t=3403) (20 minutes starting at 56:43)
+   * In Ancient Greek, neuter plural subjects trigger either plural or singular agreement with the verb. This is supposed to be a relic of an old Indo-European collective number. How frequently does this happen in Homer? And in Aeschylus? Which agreement pattern is more frequent? Use the Iliados web app to answer these questions. Remember to:
+     * formulate the problem as clearly as possible
+     * define the features of the TB tokens that you want to consider (number, gender, syntactic relation...)
+     * find out how to build a query that selects these features using the syntax of the query language implemented by Iliados
