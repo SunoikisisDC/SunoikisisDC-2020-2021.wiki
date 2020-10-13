@@ -15,6 +15,8 @@ In this session we will introduce the concepts of markup and annotation, both in
 
 ### Seminar readings
 
+[For discussion in this thread.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/3)
+
 * Nyhan, J. (2012). “Text encoding and scholarly digital editions”. In _Digital Humanities in Practice_, edited by C. Warwick, M. Terras, J. Nyhan. London: Facet Publishing. Pre-proof available: <https://www.researchgate.net/profile/Julianne_Nyhan/publication/284178309_Text_encoding_and_digital_scholarly_editions/links/564e2b2f08aefe619b0fad83/Text-encoding-and-digital-scholarly-editions.pdf>
 * Roberto Rosselli Del Turco (2016). "The Battle We Forgot to Fight: Should We Make a Case for Digital Editions?" In _Digital Scholarly Editing: Theories and Practices_, M. J. Driscoll and E. Pierazzo (eds.). Pp. 219-238. Available <https://www.openbookpublishers.com/htmlreader/978-1-78374-238-7/ch12.xhtml#_idTextAnchor029>
 
@@ -32,6 +34,8 @@ In this session we will introduce the concepts of markup and annotation, both in
 * [Wikitext](https://en.wikibooks.org/wiki/Editing_Wikitext)
 
 ### Exercise
+
+[[If you have any technical issues with this exercise, you may ask for help here](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/4)]
 
 1. Install [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/) and use it to create XML files for three short texts of your choice from the sources listed below, devising your own XML elements as appropriate (or following the examples shown during this session).
    * Possible sources of the texts/extracts:
