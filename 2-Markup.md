@@ -7,7 +7,7 @@ Convenors: Jonathan Blaney & Gabriel Bodard (University of London), Charlotte Tu
 
 YouTube link: https://youtu.be/6p7kUH9th_U
 
-Slides: [Jonathan's HTML pages](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/tree/master/Fall-2020-slides/session2/presentation); combined slides tba
+Slides: [Jonathan's HTML pages](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/tree/master/Fall-2020-slides/session2/presentation); [Gabby's slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/SunoikisisDC_Fall2020-2-1.pdf); [Charlotte's slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/SunoikisisDC_Fall2020-2-2.pdf)
 
 ### Session outline
 
