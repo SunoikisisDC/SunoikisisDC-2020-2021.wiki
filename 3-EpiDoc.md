@@ -43,17 +43,15 @@ In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recomme
 
 ### Exercise
 
-1. Using [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), create EpiDoc files for a couple of inscriptions of your choice. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies.
-
+1. Using [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), create EpiDoc files for 2 or 3 inscriptions or papyri of your choice. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies.
    * You may use the EpiDoc XML Template downloadable from the [EpiDoc Structure page](https://www.stoa.org/epidoc/gl/latest/supp-structure.html) to start each new text.
-
    * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
-
    * Possible sources of the texts:
      * Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home/), [EDR](http://www.edr-edr.it/). Suggestions: [HD000063](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000063), [HD000319](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000319), [EDR000014](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?id_nr=EDR000014), [EDR000015](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR000015).
      * Greek inscriptions: [PHI](https://inscriptions.packhum.org/), [AIUK collections on AIO](https://www.atticinscriptions.com/browse/bysource/). Suggestions: [PH2302](https://inscriptions.packhum.org/text/2302), [PH334064](https://inscriptions.packhum.org/text/334064), [AIUK 2 no. 5](https://www.atticinscriptions.com/inscription/AIUK2/5?text_type=greek), [AIUK 2 no. 8](https://www.atticinscriptions.com/inscription/AIUK2/8?text_type=greek).
+     * Papyri: [Papyri.info](http://papyri.info). Suggestions: [BGU 1.4](http://papyri.info/ddbdp/bgu;1;4), [P.Oxy 5364](http://papyri.info/ddbdp/p.oxy;83;5364).
      * English inscriptions: [Download archive](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/gravestones.zip). Suggestions: 4334688516_155ff19988_o.jpg, 11402116453_87a952462e_h.jpg.
 
-2. Install EFES from [GitHub](https://github.com/EpiDoc/EFES/), add your EpiDoc files to the `/content/xml/epidoc/` directory, and make sure that you can see them in the indices and search results.
+2. Install EFES from [GitHub](https://github.com/EpiDoc/EFES/), add your EpiDoc files to the `/content/xml/epidoc/` directory, and make sure that you can see them in the indices and search results. Follow the steps in the [User Guide](https://github.com/EpiDoc/EFES/wiki/Installation) (and if necessary [Admin panel](https://github.com/EpiDoc/EFES/wiki/Using-the-Admin-panel)) to get started.
 
 3. Discuss with other members of your group the difficulties you have encountered and the decisions you have made.
