@@ -29,6 +29,8 @@ This session will give a broad overview computation linguistics as applied to an
 * Francesco Mambrini & Marco Passarotti, 2012. “Will a Parser Overtake Achilles? First experiments on parsing the Ancient Greek Dependency Treebank.” _ Proceedings of the Eleventh International Workshop on Treebanks and Linguistic Theories (TLT11). 30 November – 1 December 2012, Lisbon, Portugal._ Available: https://publicatt.unicatt.it/handle/10807/37956
 * Barbara McGillivray. 2013. _Methods in Latin Computational Linguistics._ Brill. (Not open access.)
 * Marton Ribary. 2020. “A Relational Database of Roman Law Based on Justinian’s Digest.” _Journal of Open Humanities Data_, 6(1), p.5. Available: http://doi.org/10.5334/johd.17
+* Marton Ribary & Barbara McGillivray. 2020. “A Corpus Approach to Roman Law Based on Justinian’s Digest.” _Informatics_ 7, 44. Available: https://doi.org/10.3390/informatics7040044
+
 
 ### Other resources
 
