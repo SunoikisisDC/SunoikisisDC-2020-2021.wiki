@@ -37,9 +37,10 @@ In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recomme
 
 ### Resources
 
-* TEI Guidelines: https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html
-* EpiDoc Guidelines: https://epidoc.stoa.org/gl/latest/
-* EFES User Guide: https://github.com/EpiDoc/EFES/wiki/User-Guide
+* [TEI Guidelines](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)
+* [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* [EpiDoc Quick-reference PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)
+* [EFES User Guide](https://github.com/EpiDoc/EFES/wiki/User-Guide)
 
 ### Exercise
 
