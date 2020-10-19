@@ -39,13 +39,14 @@ In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recomme
 
 * [TEI Guidelines](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)
 * [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
-* [EpiDoc Quick-reference PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)
+   * [EpiDoc Quick-reference PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)
+   * [Structure of an EpiDoc page](https://www.stoa.org/epidoc/gl/latest/supp-structure.html)
 * [EFES User Guide](https://github.com/EpiDoc/EFES/wiki/User-Guide)
 
 ### Exercise
 
 1. Using [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), create EpiDoc files for 2 or 3 inscriptions or papyri of your choice. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies.
-   * You may use a copy of the [EpiDoc XML Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml) to start each new text (more info at [EpiDoc Structure page](https://www.stoa.org/epidoc/gl/latest/supp-structure.html)).
+   * You may use a copy of the [EpiDoc XML Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml) to start each new text.
    * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
    * Possible sources of the texts:
      * Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home/), [EDR](http://www.edr-edr.it/). Suggestions: [HD000063](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000063), [HD000319](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000319), [EDR000014](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?id_nr=EDR000014), [EDR000015](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR000015).
