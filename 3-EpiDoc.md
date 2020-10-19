@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (University of London), Alessio Sopracasa (Paris Sorbo
 
 YouTube link: https://youtu.be/AUBUzReTMSI
 
-Slides: tba
+Slides: [Combined slideshow (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/SunoikisisDC_Fall2020-3.pdf)
 
 ### Session outline
 
