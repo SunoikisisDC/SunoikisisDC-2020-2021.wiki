@@ -44,7 +44,7 @@ In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recomme
 ### Exercise
 
 1. Using [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), create EpiDoc files for 2 or 3 inscriptions or papyri of your choice. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies.
-   * You may use the EpiDoc XML Template downloadable from the [EpiDoc Structure page](https://www.stoa.org/epidoc/gl/latest/supp-structure.html) to start each new text.
+   * You may use a copy of the [EpiDoc XML Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml) more info at [EpiDoc Structure page](https://www.stoa.org/epidoc/gl/latest/supp-structure.html)) to start each new text.
    * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
    * Possible sources of the texts:
      * Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home/), [EDR](http://www.edr-edr.it/). Suggestions: [HD000063](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000063), [HD000319](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000319), [EDR000014](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?id_nr=EDR000014), [EDR000015](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR000015).
