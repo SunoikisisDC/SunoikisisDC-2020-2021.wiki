@@ -19,6 +19,8 @@ In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recomme
 
 ### Seminar readings
 
+[[For discussion in this forum thread.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/5)]
+
 * Monica Berti (2019). "Historical Fragmentary Texts in the Digital Age." In ed. Berti, _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_, pp. 257–276. Available: https://doi.org/10.1515/9783110599572-015
 * Martina Filosa & Alessio Sopracasa (2020). "Encoding Byzantine Seals: SigiDoc." In _Proceedings of the 9th Conference of AIUCD (15-17 January, 2020)._ Available: https://aiucd2020.unicatt.it/aiucd-Sopracasa_Filosa.pdf
 
