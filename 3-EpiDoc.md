@@ -59,3 +59,5 @@ In this session we will introduce the [EpiDoc](https://epidoc.stoa.org/) recomme
 2. Install EFES from [GitHub](https://github.com/EpiDoc/EFES/), add your EpiDoc files to the `/content/xml/epidoc/` directory, and make sure that you can see them in the indices and search results. Follow the steps in the [User Guide](https://github.com/EpiDoc/EFES/wiki/Installation) (and if necessary [Admin panel](https://github.com/EpiDoc/EFES/wiki/Using-the-Admin-panel)) to get started.
 
 3. Discuss with other members of your group the difficulties you have encountered and the decisions you have made.
+
+* If you have any issues or technical difficulties with this exercise, you may try posting [in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/6) and we or your fellow students may be able to help.
