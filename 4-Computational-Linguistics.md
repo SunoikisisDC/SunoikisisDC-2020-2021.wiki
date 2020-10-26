@@ -15,7 +15,8 @@ This session will give a broad overview computation linguistics as applied to an
 
 ### Seminar readings
 
-* (two OA chapters will be selected from the list below later; all suggestions below please)
+* Mike Kestermont & Justin A. Stover. 2016. "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
+* Marton Ribary & Barbara McGillivray. 2020. “A Corpus Approach to Roman Law Based on Justinian’s Digest.” _Informatics_ 7, 44. Available: https://doi.org/10.3390/informatics7040044
 
 ### Further reading
 
@@ -25,12 +26,9 @@ This session will give a broad overview computation linguistics as applied to an
 * Kristina Gulordava. 2018. _Word order variation and dependency length minimisation : a cross-linguistic computational approach._ Thèse de doctorat : Univ. Genève. Available: https://doi.org/10.13097/archive-ouverte/unige:106855. (Esp. chapter 3, “The DLM principle and word order variability at the language level,” pp. 64-106).
 * Alek Keersmaekers. 2020. “Automatic Semantic Role Labeling in Ancient Greek Using Distributional Semantic Modeling.” _Proceedings of 1st Workshop on Language Technologies for Historical and Ancient Languages_, pp. 59–67. Available: https://www.aclweb.org/anthology/2020.lt4hala-1.9
 * Alek Keersmaekers, 2020. “Creating a richly annotated corpus of papyrological Greek: The possibilities of natural language processing approaches to a highly inflected historical language.” _Digital Scholarship in the Humanities_ 35-1, pp. 67–82. DOI: https://doi.org/10.1093/llc/fqz004 (not open access)
-* Mike Kestermont & Justin A. Stover. 2016. "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
 * Francesco Mambrini & Marco Passarotti, 2012. “Will a Parser Overtake Achilles? First experiments on parsing the Ancient Greek Dependency Treebank.” _ Proceedings of the Eleventh International Workshop on Treebanks and Linguistic Theories (TLT11). 30 November – 1 December 2012, Lisbon, Portugal._ Available: https://publicatt.unicatt.it/handle/10807/37956
 * Barbara McGillivray. 2013. _Methods in Latin Computational Linguistics._ Brill. (Not open access.)
 * Marton Ribary. 2020. “A Relational Database of Roman Law Based on Justinian’s Digest.” _Journal of Open Humanities Data_, 6(1), p.5. Available: http://doi.org/10.5334/johd.17
-* Marton Ribary & Barbara McGillivray. 2020. “A Corpus Approach to Roman Law Based on Justinian’s Digest.” _Informatics_ 7, 44. Available: https://doi.org/10.3390/informatics7040044
-
 
 ### Other resources
 
