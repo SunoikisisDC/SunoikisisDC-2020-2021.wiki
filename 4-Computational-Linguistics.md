@@ -15,6 +15,8 @@ This session will give a broad overview computation linguistics as applied to an
 
 ### Seminar readings
 
+[[For discussion in this forum thread.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/7)]
+
 * Mike Kestermont & Justin A. Stover. 2016. "The Authorship of the _Historia Augusta_: Two new computational studies." _Bulletin of the Institute of Classical Studies_ 59.2. Pp. 140–157. Available: https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.2041-5370.2016.12043.x
 * Marton Ribary & Barbara McGillivray. 2020. “A Corpus Approach to Roman Law Based on Justinian’s Digest.” _Informatics_ 7, 44. Available: https://doi.org/10.3390/informatics7040044
 
@@ -51,3 +53,5 @@ This session will give a broad overview computation linguistics as applied to an
       * [Treebanking with Arethusa I](https://www.youtube.com/watch?v=FbRRoVnVuDs) and [Treebanking with Arethusa II](https://www.youtube.com/watch?v=hp-bhasd96g)
       * [Polina Yordanova & Vanessa Gorman's SunoikisisDC session (2019)](https://youtu.be/dVaybNt5Dgw) on Youtube
 2. Looking at the exercise described in this [Treebanking session](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1#user-content-exercise), create an account on Perseids and attempt to Treebank the first few sentences in either: Phaedrus _Fable_ 1.1, Aesop _Fable_ 38, **or** a Greek or Latin text of your choice that you know very well. Compare your trees with your teammate·s before bringing the results to class next week.
+
+* If you have any technical problems or questions about Treebanking or Arethusa, you may ask in [this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/8) and we or your colleagues may be able to help.
