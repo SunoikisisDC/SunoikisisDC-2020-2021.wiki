@@ -7,7 +7,7 @@ Convenors: Alek Keersmaekers (KU Leuven), Marton Ribary (Surrey), Thea Sommersch
 
 YouTube link: https://youtu.be/zjkyZUpvhAQ
 
-Slides: tba
+Slides: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/SunoikisisDC_Fall2020-4.pdf)
 
 ### Session outline
 
