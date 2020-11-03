@@ -54,4 +54,4 @@ Did you know the location of all ancient places mentioned in the text? Were ther
 
 ### Exercise 2 (Optional)
 Create and account on https://web.hypothes.is
-Annotate one of the readings for this class with your comments and questions. Did other people's comment enhance your learning experience? Share your opinion with the rest of the class.
+Annotate one of the readings for this class with your comments and questions. Did other people's comments enhance your learning experience? Share your opinion with the rest of the class.
