@@ -15,6 +15,8 @@ In this session we return to the question of annotation, mentioned in the sessio
 
 ### Seminar readings
 
+[For discussion in this forum thread.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/9)
+
 * Almas B. & Beaulieu M. 2016. "The Perseids Platform: Scholarship for all!" In Romanello M. & Bodard G, _Digital Classics Outside the Echo-Chamber_. Ubiquity Press. Available: https://doi.org/10.5334/bat.j
 * Rainer Simon, Valeria Vitale, Rebecca Kahn, Elton Barker & Leif Isaksen. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14-3, 150–163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 
