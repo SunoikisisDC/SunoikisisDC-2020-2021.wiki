@@ -53,5 +53,6 @@ If you don't want to share annotations with other users, you can re upload the t
 Did you know the location of all ancient places mentioned in the text? Were there places that you had to disambiguate? Did the comparison among the chapters make anything more evident?
 
 ### Exercise 2 (Optional)
-Create and account on https://web.hypothes.is
+Create an account on https://web.hypothes.is
+
 Annotate one of the readings for this class with your comments and questions. Did other people's comments enhance your learning experience? Share your opinion with the rest of the class.
