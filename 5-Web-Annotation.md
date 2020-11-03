@@ -32,6 +32,26 @@ In this session we return to the question of annotation, mentioned in the sessio
 * Thabet Slimani. 2013. "Semantic Annotation: the Mainstay of Semantic Web." _International Journal of Computer Applications Technology and Research_ 2.6 (December 10, 2013), pp. 763–70. Available: https://pdfs.semanticscholar.org/7436/101039931d2fb1ad4f0904fc425c0661a92e.pdf
 
 
-### Exercise
+### Exercise 1
 
-1. tba
+#### Preparation
+* Create an account on [Recogito](https://recogito.pelagios.org/)
+* If you need more information on the annotation and visualisation process, you can consult the online tutorial at https://github.com/pelagios/pelagios.github.io/wiki
+* When creating tags, bear in mind that only the first tag is relevant in most visualisation options.
+
+#### Option 1
+Upload on Recogito a document of your choice (either in text or image format) with a relevant number of place references. Think of a research question that you want to investigate, or a perspective that you want to highlight using map-based visualisation and tags. Perform the annotation and tagging and present your visualisation choices.
+
+#### Option 2
+Log into Recogito, and annotate the Seventh Book of the Peloponnesian War that we have uploaded for you: https://recogito.pelagios.org/document/luibnsawiononq
+All the annotations created by the various users will be visualised in the same document. You can also comment (kindly) on existing annotations. What have you learned through the annotation process? Were other users' annotations useful to you? Did they change your perspective?
+
+#### Option 3
+Create a small research group with some colleagues, and develop together a comparative research question. Upload two or more texts at the same time generating a single document on Recogito (see https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Uploading-modes) and proceed to annotate them. Choose the visualisation "by part" to highlight and analyse the differences in the place references. You can compare text and images, if that is relevant to your research question.
+If you are looking for inspiration, you can use the four books of the Argonautica at this link in Recogito: https://recogito.pelagios.org/document/ctsls4gicxhv7u
+If you don't want to share annotations with other users, you can re upload the text or make a copy of the document in Recogito.
+Did you know the location of all ancient places mentioned in the text? Were there places that you had to disambiguate? Did the comparison among the chapters make anything more evident?
+
+### Exercise 2 (Optional)
+Create and account on https://web.hypothes.is
+Annotate one of the readings for this class with your comments and questions. Did other people's comment enhance your learning experience? Share your opinion with the rest of the class.
