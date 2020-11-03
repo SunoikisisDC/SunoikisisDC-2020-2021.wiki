@@ -58,3 +58,5 @@ Did you know the location of all ancient places mentioned in the text? Were ther
 Create an account on https://web.hypothes.is
 
 Annotate one of the readings for this class with your comments and questions. Did other people's comments enhance your learning experience? Share your opinion with the rest of the class.
+
+* If you have any questions about either of these exercises, please feel free to ask for help [in this forum](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/10).
