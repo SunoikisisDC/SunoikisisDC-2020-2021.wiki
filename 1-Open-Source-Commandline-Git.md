@@ -3,7 +3,7 @@
 
 Thursday Oct 8, 16:00 UK = 17:00 CET
 
-Convenors: Monica Berti (Leipzig), Gabriel Bodard (University of London), Irene Vagionakis (Bologna)
+Convenors: Monica Berti (Universität Leipzig), Gabriel Bodard (University of London), Irene Vagionakis (Bologna)
 
 YouTube link: https://youtu.be/1FDY28DRgso
 
