@@ -19,11 +19,12 @@ This session will introduce the Wikimedia family of projects and tools, includin
 
 ### Further reading
 
+* AHRC (2019). “Towards a National Collection: Opening UK Heritage to the World.” Available: https://ahrc.ukri.org/research/fundedthemesandprogrammes/tanc-opening-uk-heritage-to-the-world/
 * Anon (2016). "Gender by Language" _Wikidata Human Gender Indicators_. Available: http://whgi.wmflabs.org/gender-by-language.html
 * Tilmar Bayer (2015). "How many women edit Wikipedia?" _Wikimedia Foundation Blog_. Available: https://blog.wikimedia.org/2015/04/30/how-many-women-edit-wikipedia
 * Bosse, A. (2019). "Standards: Dimensions of Data: Place." In edd. Hotson & Wallnig, _Reassembling the Republic of Letters in the Digital Age_. Göttingen University Press. Pp. 79–96. Available: https://doi.org/10.17875/gup2019-1146 [Discusses aligning gazetteer to Wikidata]
 * Dunn, S. And Hedges, M. (2013). "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
-* Lori Jones & Rochard Nevell (2016). "Plagued by Doubt and Viral Misinformation: The Need for Evidence-based Use of Historical Disease Images." _The Lancet Infectious Diseases_ 16(10), pp. e235–e240. Available: http://hdl.handle.net/10871/27873
+* Lori Jones & Richard Nevell (2016). "Plagued by Doubt and Viral Misinformation: The Need for Evidence-based Use of Historical Disease Images." _The Lancet Infectious Diseases_ 16(10), pp. e235–e240. Available: http://hdl.handle.net/10871/27873
 * Leonard, Victora (2019). "How can historians achieve inclusivity in digital archives?" _Historical Transactions_ 2019-12-16. Available: https://blog.royalhistsoc.org/2019/12/16/how-can-historians-achieve-inclusivity-in-digital-archives/
 * Martin L. Poulter (2017). "Probing Parliament(s) with Wikidata." _Wiki Playtime_ 2017-02-07. Available: https://medium.com/wiki-playtime/probing-parliament-s-with-wikidata-8cdb54e5221b
 * Neil Thompson & Douglas Hanley (2018). "Science Is Shaped by Wikipedia: Evidence From a Randomized Control Trial."  _MIT Sloan Research Paper_ No. 5238-17. ([abstract](http://dx.doi.org/10.2139/ssrn.3039505))
