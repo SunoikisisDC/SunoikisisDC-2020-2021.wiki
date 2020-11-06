@@ -15,7 +15,8 @@ This session will introduce the Wikimedia family of projects and tools, includin
 
 ### Seminar readings
 
-* (two OA chapters will be selected from the list below later; all suggestions below please)
+* Regine Heberlein (2019). "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492
+* Sara Perry & Nicole Beale (2015). "The Social Web and Archaeology’s Restructuring: Impact, Exploitation, Disciplinary Change." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0009
 
 ### Further reading
 
@@ -28,10 +29,9 @@ This session will introduce the Wikimedia family of projects and tools, includin
 * Leonard, Victora (2019). "How can historians achieve inclusivity in digital archives?" _Historical Transactions_ 2019-12-16. Available: https://blog.royalhistsoc.org/2019/12/16/how-can-historians-achieve-inclusivity-in-digital-archives/
 * Martin L. Poulter (2017). "Probing Parliament(s) with Wikidata." _Wiki Playtime_ 2017-02-07. Available: https://medium.com/wiki-playtime/probing-parliament-s-with-wikidata-8cdb54e5221b
 * Neil Thompson & Douglas Hanley (2018). "Science Is Shaped by Wikipedia: Evidence From a Randomized Control Trial."  _MIT Sloan Research Paper_ No. 5238-17. ([abstract](http://dx.doi.org/10.2139/ssrn.3039505))
-* Heberlein, Regine (2019). "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492
 * Pietro Maria Liuzzo, Andrea Zanni etal. (2014), "The EAGLE Mediawiki." In _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_ (edd. Orlandi, Santucci, et al.). La Sapienza Università Editrice. Pp. 187–201. Available: https://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
-* Sara Perry & Nicole Beale (2015). "The Social Web and Archaeology’s Restructuring: Impact, Exploitation, Disciplinary Change." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0009
 * Claudio Ruiz & Scann (2019). "Reproductions of Public Domain Works Should Remain in the Public Domain." _Creative Commons_. Available: <https://creativecommons.org/2019/11/20/reproductions-of-public-domain-works/>
+* Valeria Vitale & Gabriel Bodard (2017). “Cross-cultural After-Life of Classical Sites.” _Talking Humanities_. Available: https://talkinghumanities.blogs.sas.ac.uk/2017/10/19/cross-cultural-after-life-of-classical-sites/
 
 ### Useful resources
 
