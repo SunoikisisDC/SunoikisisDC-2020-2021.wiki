@@ -7,7 +7,7 @@ Convenors: Monica Berti (Universität Leipzig), Valeria Vitale (British Library)
 
 YouTube link: https://youtu.be/nmNKJ9uQwnw
 
-Slides: [Monica's Google presentation](https://docs.google.com/presentation/d/19oVyyc45tRmQbB3FPjImkJCalhtiWfwCVoEejrtchjI/present)
+Slides: [Monica's Google presentation](https://docs.google.com/presentation/d/19oVyyc45tRmQbB3FPjImkJCalhtiWfwCVoEejrtchjI/edit?usp=sharing)
 
 ### Session outline
 
