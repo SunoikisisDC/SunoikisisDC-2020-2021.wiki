@@ -14,7 +14,7 @@ Slides: tba
 1. Welcome and intro to treebanking (PY)
 1. Treebanks to study specific linguistic phenomena in Greek papyri (MV & PY)
 1. Stylometric study and authorship attribution on Xenophon (VG)
-1. Automatic annotation of Latin and Greek texts: lemmatisation, morphological analysis and dependency parsing. We will try out different models available in the Python library Stanza that are pre-trained with different treebanks (FDO)
+1. Automatic annotation of Latin and Greek texts: lemmatisation, morphological analysis and dependency parsing (FDO)
 1. Presentation of exercise (PY)
 
 ### Seminar readings
