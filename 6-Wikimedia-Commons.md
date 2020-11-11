@@ -17,6 +17,7 @@ This session will introduce the Wikimedia family of projects and tools, includin
 
 ([For discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/11))
 
+* H. Cayless (2019). "Sustaining Linked Ancient World Data." _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter, pp. 35-50. Available: https://doi.org/10.1515/9783110599572-004
 * Regine Heberlein (2019). "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492
 * Sara Perry & Nicole Beale (2015). "The Social Web and Archaeology’s Restructuring: Impact, Exploitation, Disciplinary Change." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0009
 
