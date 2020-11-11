@@ -38,10 +38,12 @@ This session will introduce the Wikimedia family of projects and tools, includin
 ### Useful resources
 
 * [Ten simple rules for editing Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Ten_simple_rules_for_editing_Wikipedia)
+* [Wikipedia Training Modules](https://outreachdashboard.wmflabs.org/training/editing-wikipedia)
+* [Tools and editing guides from the WCC Wikipedia site](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
 
 ### Exercise
 
-1. Pick a page on Wikipedia on a topic of academic interest to you, which needs significant improvement, and agree with your fellow-students to “adopt” this page.
+1. Pick a page on Wikipedia on a topic of academic interest to you, which needs significant improvement, and agree with your fellow-students to “adopt” this page. Consider ways of capitalising on Wikipedia's role as a hub for information: summarise recent work, including links to external resources, and include details of historiography if you can.
    * For short articles that you may improve, you can browse the many “[stub](https://en.wikipedia.org/wiki/Category:Stub_categories)” categories in Wikipedia. For example there are many stub pages under [Greek mythology](https://en.wikipedia.org/wiki/Category:Greek_mythology_stubs), [Ancient Roman People](https://en.wikipedia.org/wiki/Category:Ancient_Roman_people_stubs), [Archaeology](https://en.wikipedia.org/wiki/Category:Archaeology_stubs), [Classical Studies](https://en.wikipedia.org/wiki/Category:Classical_studies_stubs). The most [recently created pages in WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee#Outcomes) are also likely to need improvement.
 1. If you feel more ambitious or confident, you may also try creating a new Wikipedia page of your own (although you'll have to be careful to reduce the risk of it being rapidly deleted by overzealous WP editors).
    * If you wish to create a new page you could start by looking at one of the lists of ‘red links’ which identify pages which need creating. The #WCCWiki project has a list of [pages to create/expand here](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Aims). There are also lists of Wikipedia [red links by topic](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/); those which may be of interest include [archaeology](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Social_sciences#Archaeology), [literature](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Arts_and_entertainment/Literature) and [philosophy](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Philosophy).
