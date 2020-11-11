@@ -39,7 +39,7 @@ This session will introduce the Wikimedia family of projects and tools, includin
 
 * [Ten simple rules for editing Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Ten_simple_rules_for_editing_Wikipedia)
 * [Wikipedia Training Modules](https://outreachdashboard.wmflabs.org/training/editing-wikipedia)
-* [Tools and editing guides from the WCC Wikipedia site](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
+* [Tools and editing guides from the WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
 
 ### Exercise
 
