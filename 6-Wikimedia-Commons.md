@@ -17,7 +17,6 @@ This session will introduce the Wikimedia family of projects and tools, includin
 
 ([For discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/11))
 
-* H. Cayless (2019). "Sustaining Linked Ancient World Data." _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter, pp. 35-50. Available: https://doi.org/10.1515/9783110599572-004
 * Regine Heberlein (2019). "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492
 * Sara Perry & Nicole Beale (2015). "The Social Web and Archaeology’s Restructuring: Impact, Exploitation, Disciplinary Change." _Open Archaeology_ 1.1. Available: https://doi.org/10.1515/opar-2015-0009
 
@@ -27,6 +26,7 @@ This session will introduce the Wikimedia family of projects and tools, includin
 * Anon (2016). "Gender by Language" _Wikidata Human Gender Indicators_. Available: http://whgi.wmflabs.org/gender-by-language.html
 * Tilmar Bayer (2015). "How many women edit Wikipedia?" _Wikimedia Foundation Blog_. Available: https://blog.wikimedia.org/2015/04/30/how-many-women-edit-wikipedia
 * Bosse, A. (2019). "Standards: Dimensions of Data: Place." In edd. Hotson & Wallnig, _Reassembling the Republic of Letters in the Digital Age_. Göttingen University Press. Pp. 79–96. Available: https://doi.org/10.17875/gup2019-1146 [Discusses aligning gazetteer to Wikidata]
+* H. Cayless (2019). "Sustaining Linked Ancient World Data." _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter, pp. 35-50. Available: https://doi.org/10.1515/9783110599572-004
 * Dunn, S. And Hedges, M. (2013). "Crowd-sourcing as a Component of Humanities Research Infrastructures." _International Journal of Humanities and Arts Computing_ 7.1, 147-169. Available: http://dx.doi.org/10.3366/ijhac.2013.0086
 * Lori Jones & Richard Nevell (2016). "Plagued by Doubt and Viral Misinformation: The Need for Evidence-based Use of Historical Disease Images." _The Lancet Infectious Diseases_ 16(10), pp. e235–e240. Available: http://hdl.handle.net/10871/27873
 * Leonard, Victora (2019). "How can historians achieve inclusivity in digital archives?" _Historical Transactions_ 2019-12-16. Available: https://blog.royalhistsoc.org/2019/12/16/how-can-historians-achieve-inclusivity-in-digital-archives/
