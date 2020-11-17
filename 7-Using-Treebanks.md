@@ -19,7 +19,7 @@ Slides: tba
 
 ### Seminar readings
 
-* (two OA chapters will be selected from the list below later; all suggestions below please)
+* Vierros, M. 2018. “Linguistic Annotation of the Digital Papyrological Corpus: Sematia.” In Nicola Reggiani (Editor), _Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri_. Berlin, Boston: De Gruyter. Pp. 105–118. Available: https://doi.org/10.1515/9783110547450-006
 
 ### Further reading
 
@@ -32,7 +32,6 @@ Slides: tba
 * Francesco Mambrini. 2019. “Nominal vs Copular Clauses in a Diachronic Corpus of Ancient Greek Historians.” _Journal of Greek Linguistics_ 19, 90-113. Available: https://doi.org/10.1163/15699846-01901003
 * Francesco Mambrini & Marco Passarotti. 2016. "Subject-Verb Agreement with Coordinated Subjects in Ancient Greek. A Treebank-Based Study." _Journal of Greek Linguistics_ 16 (2016:1), 87–116. Available: https://doi.org/10.1163/15699846-01601003
 * Marco Passarotti. 2019. "The Project of the Index Thomisticus Treebank." In Monica Berti (ed), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Pp. 299–320. Available: https://doi.org/10.1515/9783110599572-017
-* Vierros, M. 2018. “Linguistic Annotation of the Digital Papyrological Corpus: Sematia.” In Nicola Reggiani (Editor), _Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri_. Berlin, Boston: De Gruyter. Pp. 105–118. Available: https://doi.org/10.1515/9783110547450-006
 
 ### Exercise
 
