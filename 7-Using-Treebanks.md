@@ -51,4 +51,4 @@ In groups, attempt one of the two following exercises:
 
 Optional advanced exercise (automatic annotation):
 
-* tba
+* https://github.com/WoPoss/automatic_annotation
