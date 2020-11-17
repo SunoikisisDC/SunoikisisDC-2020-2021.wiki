@@ -20,7 +20,8 @@ Slides: tba
 
 ### Seminar readings
 
-* (two OA chapters will be selected from the list below later; all suggestions below please)
+* Tariq Yousef (2019), "Ugarit: Translation Alignment Visualization". LEVIA’19: Leipzig Symposium on Visualization in Applications 2019. Leipzig. Available: https://osf.io/thsp5.
+
 
 ### Further reading
 
