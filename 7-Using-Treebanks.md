@@ -37,8 +37,14 @@ Slides: Parts 1 & 2 tba; [Part 3 (DellOro)](https://github.com/SunoikisisDC/Suno
 
 In groups, attempt one of the two following exercises:
 
-1. [Paratypa Variations](https://papygreek.hum.helsinki.fi/variations) tool
-   * instructions tba
+1. Familiarise yourself with the [Paratypa Variations](https://papygreek.hum.helsinki.fi/variations) tool.
+   * The diphthong /οι/ has occasionally been replaced with /υ/ by the writers in papyrus texts. This reflects the pronunciation of the diphthong. Try to find with the Paratypa tool how many instances there are where /οι/ has been written as /υ/… 
+      1. anywhere within a word 
+      1. preceded by /ν/ and followed by /κ/? What word is the most common and is there a common factor in these cases? 
+      1. at the beginning of the word? How many of these are the the plural masculine article οἱ? 
+      1. at the end of the word? 
+      1. how many of the instances in each of the previous queries are dated BCE? 
+      1. (extra) try out the regex mode for searching simultaneously this variation preceded by any stop (κ, π, τ,) with their aspirated (χ, φ, θ) and voiced  (γ, β, δ) variants.
 
 2. Second option:
    * Use one or more of the following resources to learn about the [Iliados Structural Search](http://www.iliados.com/) tool:
