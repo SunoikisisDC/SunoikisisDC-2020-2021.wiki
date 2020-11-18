@@ -50,5 +50,5 @@ In groups, attempt one of the two following exercises:
      * define the features of the treebank tokens that you want to consider (number, gender, syntactic relation...)
      * find out how to build a query that selects these features using the syntax of the query language implemented by Iliados
 
-3.Optional advanced exercise (automatic annotation):
+3. Optional advanced exercise (automatic annotation):
    * Visit the [WoPoss Github repository](https://github.com/WoPoss/automatic_annotation) and click on the **Launch Binder** button, to launch the code environment in your browser. It will take a few minutes to load, but then you may select either the `Greek.ipynb` or `Latin.ipynb` notebook. Follow the in-line instructions and run the code snippets, and see if you can work out how the annotations are being generated. How good are the results? How does this compare to the manual annotation of morphology and syntax in Arethusa?
