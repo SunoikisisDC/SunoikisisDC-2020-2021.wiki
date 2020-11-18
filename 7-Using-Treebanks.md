@@ -7,7 +7,7 @@ Convenors: Francesca Dell’Oro (Lausanne), Vanessa Gorman (University of Nebras
 
 YouTube link: https://youtu.be/EfHnR0nl9tE
 
-Slides: tba
+Slides: Parts 1 & 2 tba; [Part 3 (DellOro)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/TreebanksAutomaticAnnotation.pdf)
 
 ### Session outline
 
