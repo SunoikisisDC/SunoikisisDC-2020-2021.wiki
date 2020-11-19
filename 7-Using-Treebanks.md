@@ -22,6 +22,8 @@ Slides: Parts 1 & 2 tba; [Part 3 (DellOro)](https://github.com/SunoikisisDC/Suno
 * Francesca Dell'Oro, Helena Bermúdez Sabel & Paola Marongiu. 2020. “Implemented to Be Shared: the WoPoss Annotation of Semantic Modality in a Latin Diachronic Corpus.” _Sharing the Experience: Workflows for the Digital Humanities. Proceedings of the DARIAH-CH Workshop 2019_. Available: https://zenodo.org/record/3739440#.XzqoTZMzZTZ
 * Vierros, M. 2018. “Linguistic Annotation of the Digital Papyrological Corpus: Sematia.” In Nicola Reggiani (Editor), _Digital Papyrology II: Case Studies on the Digital Edition of Ancient Greek Papyri_. Berlin, Boston: De Gruyter. Pp. 105–118. Available: https://doi.org/10.1515/9783110547450-006
 
+[[For discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/13)]
+
 ### Further reading
 
 * Celano Giuseppe. 2014. “A Computational Study on Preverbal and Postverbal Accusative Object Nouns and Pronouns in Ancient Greek.” _The Prague Bulletin of Mathematical Linguistics_ 101, pp. 97–110. Available: https://doi.org/10.2478/pralin-2014-0006.
@@ -35,7 +37,7 @@ Slides: Parts 1 & 2 tba; [Part 3 (DellOro)](https://github.com/SunoikisisDC/Suno
 
 ### Exercise
 
-In groups, attempt one of the two following exercises:
+In groups, attempt one of the following exercises:
 
 1. Familiarise yourself with the [Paratypa Variations](https://papygreek.hum.helsinki.fi/variations) tool.
    * The diphthong /οι/ has occasionally been replaced with /υ/ by the writers in papyrus texts. This reflects the pronunciation of the diphthong. Try to find with the Paratypa tool how many instances there are where /οι/ has been written as /υ/… 
@@ -58,3 +60,5 @@ In groups, attempt one of the two following exercises:
 
 3. Optional advanced exercise (automatic annotation):
    * Visit the [WoPoss Github repository](https://github.com/WoPoss/automatic_annotation) and click on the **Launch Binder** button, to launch the code environment in your browser. It will take a few minutes to load, but then you may select either the `Greek.ipynb` or `Latin.ipynb` notebook. Follow the in-line instructions and run the code snippets, and see if you can work out how the annotations are being generated. How good are the results? How does this compare to the manual annotation of morphology and syntax in Arethusa?
+
+[[If you have any technical or practical problems with any of these exercises, you can ask questions in this forum thread, where the tutors or your peers may be able to help](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/14)]
