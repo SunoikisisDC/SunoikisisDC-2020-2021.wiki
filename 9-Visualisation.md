@@ -11,7 +11,7 @@ Slides: tba
 
 ### Session outline
 
-1. tba
+This session will follow up on the approaches discussion in previous sessions on [computational lingustics](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/4-Computational-Linguistics) and [using treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/7-Using-Treebanks) to present a third digitally assisted or “distance reading” method to text analysis. We will begin with an introduction to the [Voyant Tools](https://voyant-tools.org/) suite, and a discussion and demonstration of its use for analysing texts and corpora visually. We will then move to a discussion of visualisations of text and data more generally, including research and communication issues, and round off with a discussion of a few interesting examples of visualisations.
 
 ### Seminar readings
 
