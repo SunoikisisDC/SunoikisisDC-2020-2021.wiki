@@ -15,20 +15,22 @@ This session will follow up on the approaches discussion in previous sessions on
 
 ### Seminar readings
 
-* (two OA chapters will be selected from the list below later; all suggestions below please)
+* Drucker, Johanna, “Humanities Approaches to Graphical Display”, *Digital Humanities Quarterly* 5.1, 2011, http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html.
 
 ### Further reading
 
 * Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1, 2018, http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
 * Rockwell, Geoffrey and Sinclair, Stéfan, “The Swallow Flies Swiftly Through: An Analysis of Humanist”, in *Hermeneutica. Computer-Assisted Interpretation in the Humanities*, Cambridge, Massachusetts, MIT Press, 2016, http://hermeneuti.ca/swallow-flies.
-* Drucker, Johanna, “Humanities Approaches to Graphical Display”, *Digital Humanities Quarterly* 5.1, 2011, http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html.
 * Friendly, Michael, “A Brief History of Data Visualization”, in *Handbook of Computational Statistics: Data Visualization*, Springer Verlag, 2006, 15-56. Available: http://www.datavis.ca/papers/hbook.pdf.
 * Glinka K., Pietsch C. and Dörk M., “Past Visions and Reconciling Views: Visualizing Time, Texture and Themes in Cultural Collections”, *Digital Humanities Quarterly* 11, 2017. Available: http://digitalhumanities.org/dhq/vol/11/2/000290/000290.html.
 * Risam, R. (2019). “Beyond the Migrant ‘Problem’: Visualizing Global Migration.” _Television & New Media_ 20(6), 566–580. ([abstract](https://doi.org/10.1177/1527476419857679))
 * Rockwell, Geoffrey, “What is Text Analysis, Really?”, *Literary and Linguistic Computing* 18.2, 2003, 209-219. Available: http://www.geoffreyrockwell.com/publications/WhatIsTAnalysis.pdf.
 * Schöch, Christof, “Big? Smart? Clean? Messy? Data in the Humanities”, *Journal of Digital Humanities* 2.3, 2013, http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/.
-* Sinclair, Stéfan and Rockwell, Geoffrey, *Voyant Tools*, 2016, http://voyant-tools.org/. Tutorial: https://voyant-tools.org/docs/#!/guide/tutorial.
 * Tufte, Edward R., *The Visual Display of Quantitative Information*, Cheshire, Connecticut, Graphic Press, 2nd ed., 2001.
+
+### Resources
+
+* Sinclair, Stéfan and Rockwell, Geoffrey, *Voyant Tools*, 2016, http://voyant-tools.org/. Tutorial: https://voyant-tools.org/docs/#!/guide/tutorial.
 
 ### Exercise
 
