@@ -20,6 +20,8 @@ Slides: tba
 
 ### Seminar readings
 
+[[For discussion in this forum thread.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/15)]
+
 * Tariq Yousef (2019), "Ugarit: Translation Alignment Visualization". LEVIA’19: Leipzig Symposium on Visualization in Applications 2019. Leipzig. Available: https://osf.io/thsp5.
 * Tamara Pataridze & Bastien Kindt (2018). "Text Alignment in Ancient Greek and Georgian: A Case-Study on the First Homily of Gregory of Nazianzus." _Journal of Data Mining and Digital Humanities_. Available: https://jdmdh.episciences.org/4182/pdf
 
@@ -40,3 +42,5 @@ Slides: tba
 
 * Go to [Ugarit](http://ugarit.ialigner.com/) and create a bilingual alignment of a parallel corpus of your choice (or feel free to use our suggestion: [Bible parallel corpus in different languages](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/Translation%20Alignment/data/txt)). Choose two languages that you are familiar with and focus on the differences across translation: what words align perfectly? What words align imperfectly, or not at all? What words are missing across the two texts? What is the overall percentage of matches?
 * After you have completed the bilingual alignment, choose a parallel text in a third language that you do not know and perform a trilingual alignment. See how much of the third language you can align, by using the two other languages as an aid for better understanding.
+
+[[If you have any difficulty with this exercise, you can use this forum thread to ask for help.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/16)]
