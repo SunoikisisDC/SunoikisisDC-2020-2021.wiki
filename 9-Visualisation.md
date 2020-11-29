@@ -15,14 +15,16 @@ This session will follow up on the approaches discussion in previous sessions on
 
 ### Seminar readings
 
+[[For discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/17)]
+
 * Drucker, Johanna, “Humanities Approaches to Graphical Display”, *Digital Humanities Quarterly* 5.1, 2011, http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html.
+* Glinka K., Pietsch C. and Dörk M., “Past Visions and Reconciling Views: Visualizing Time, Texture and Themes in Cultural Collections”, *Digital Humanities Quarterly* 11, 2017. Available: http://digitalhumanities.org/dhq/vol/11/2/000290/000290.html.
 
 ### Further reading
 
 * Hawkins, Laura F., “Computational Models for Analyzing Data Collected from Reconstructed Cuneiform Syllabaries”, *Digital Humanities Quarterly* 12.1, 2018, http://digitalhumanities.org:8081/dhq/vol/12/1/000368/000368.html.
 * Rockwell, Geoffrey and Sinclair, Stéfan, “The Swallow Flies Swiftly Through: An Analysis of Humanist”, in *Hermeneutica. Computer-Assisted Interpretation in the Humanities*, Cambridge, Massachusetts, MIT Press, 2016, http://hermeneuti.ca/swallow-flies.
 * Friendly, Michael, “A Brief History of Data Visualization”, in *Handbook of Computational Statistics: Data Visualization*, Springer Verlag, 2006, 15-56. Available: http://www.datavis.ca/papers/hbook.pdf.
-* Glinka K., Pietsch C. and Dörk M., “Past Visions and Reconciling Views: Visualizing Time, Texture and Themes in Cultural Collections”, *Digital Humanities Quarterly* 11, 2017. Available: http://digitalhumanities.org/dhq/vol/11/2/000290/000290.html.
 * Risam, R. (2019). “Beyond the Migrant ‘Problem’: Visualizing Global Migration.” _Television & New Media_ 20(6), 566–580. ([abstract](https://doi.org/10.1177/1527476419857679))
 * Rockwell, Geoffrey, “What is Text Analysis, Really?”, *Literary and Linguistic Computing* 18.2, 2003, 209-219. Available: http://www.geoffreyrockwell.com/publications/WhatIsTAnalysis.pdf.
 * Schöch, Christof, “Big? Smart? Clean? Messy? Data in the Humanities”, *Journal of Digital Humanities* 2.3, 2013, http://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/.
@@ -35,3 +37,5 @@ This session will follow up on the approaches discussion in previous sessions on
 ### Exercise
 
 1. tba
+
+[[If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/18)]
