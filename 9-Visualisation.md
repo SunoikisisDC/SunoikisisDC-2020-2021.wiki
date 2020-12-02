@@ -41,6 +41,7 @@ For [[discussion in this forum thread](https://github.com/SunoikisisDC/Sunoikisi
 * Healy, Kieran, *Data Visualization: A Practical Introduction*, Princeton, Princeton University Press, 2019, https://press.princeton.edu/books/hardcover/9780691181615/data-visualization – online draft, 2018, http://socviz.co/.
 * Wilke, Claus O., *Fundamentals of Data Visualization: A Primer on Making Informative and Compelling Figures*, Sebastopol, CA, O’Reilly Media, 2019. Website version, 2019, https://serialmentor.com/dataviz/ – see especially chap. 5, “Directory of visualizations”, https://serialmentor.com/dataviz/directory-of-visualizations.html.
 * *Seeing Data. Developing Visualisation Literacy*, 2016, http://seeingdata.org/.
+* Dombrowski, Q., 2020. Preparing Non-English Texts for Computational Analysis. Modern Languages Open, (1), p.45. DOI: http://doi.org/10.3828/mlo.v0i0.294.
 
 ### Exercise
 
