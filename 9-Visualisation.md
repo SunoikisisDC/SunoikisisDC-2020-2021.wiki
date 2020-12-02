@@ -33,6 +33,14 @@ This session will follow up on the approaches discussion in previous sessions on
 ### Resources
 
 * Sinclair, Stéfan and Rockwell, Geoffrey, *Voyant Tools*, 2016, http://voyant-tools.org/. Tutorial: https://voyant-tools.org/docs/#!/guide/tutorial.
+* Data visualisation galleries
+    * Holtz, Yan and Healy, Conor, *From Data to Viz*, https://www.data-to-viz.com, 2018.
+    * Holtz, Yan, *The R Graph Gallery*, http://r-graph-gallery.com, 2018.
+    * Holtz, Yan, *The Python Graph Gallery*, https://python-graph-gallery.com, 2017.
+    * Kucher, Kostiantyn and Kerren, Andreas, *Text Visualization Browser*, https://textvis.lnu.se/, 2015.
+* Healy, Kieran, *Data Visualization: A Practical Introduction*, Princeton, Princeton University Press, 2019, https://press.princeton.edu/books/hardcover/9780691181615/data-visualization – online draft, 2018, http://socviz.co/.
+* Wilke, Claus O., *Fundamentals of Data Visualization: A Primer on Making Informative and Compelling Figures*, Sebastopol, CA, O’Reilly Media, 2019. Website version, 2019, https://serialmentor.com/dataviz/ – see especially chap. 5, “Directory of visualizations”, https://serialmentor.com/dataviz/directory-of-visualizations.html.
+* *Seeing Data. Developing Visualisation Literacy*, 2016, http://seeingdata.org/.
 
 ### Exercise
 
