@@ -58,7 +58,7 @@ This session will follow up on the approaches discussion in previous sessions on
 
 #### 2 Tableau and Rawgraphs
 
-* Use one of more of the following tutorials to familiarise yourself with **either** [Tableau Public](https://www.tableau.com/) or [RawGraphs](https://rawgraphs.io/):
+* Use one or more of the following tutorials to familiarise yourself with **either** [Tableau Public](https://www.tableau.com/) or [RawGraphs](https://rawgraphs.io/):
     * [Tableau Basics for Beginners Video](https://youtu.be/jEgVto5QME8 )
     * [Tableau's own resources/tutorials](https://www.tableau.com/en-gb/support/help)
     * [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
