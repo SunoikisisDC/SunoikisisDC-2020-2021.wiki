@@ -65,8 +65,7 @@ This session will follow up on the approaches discussion in previous sessions on
     * [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
     * [RAWGraph's reference guides](https://rawgraphs.io/learning/)
 * Choose one of the datasets provided (or **advanced** another dataset you are familiar with), and familiarise yourself with the data (e.g. open the CSV in Excel, Numbers or GoogleSheets):
-
-    *[Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv)
+    * [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv)
     * [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv)
     * [Roman Mithraea](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/Mithraea.csv) (incomplete)
     * [London street trees](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/datasets/london-street-trees-sample.csv) (sample)
