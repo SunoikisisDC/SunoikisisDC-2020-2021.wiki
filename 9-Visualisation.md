@@ -64,8 +64,12 @@ This session will follow up on the approaches discussion in previous sessions on
     * [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
     * [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
     * [RAWGraph's reference guides](https://rawgraphs.io/learning/)
-* Choose one of the datasets provided (or **advanced** another dataset you are familiar with), and first familiarise yourself with the data (e.g. open the CSV in Excel, Numbers or GoogleSheets), then open the dataset in Tableau/RAWgraphs.
-1. Discuss and share with your group practice visualisations or questions about the dataset
-1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files to the discussion forum to share with the larger group
+* Choose one of the datasets provided (or **advanced** another dataset you are familiar with), and familiarise yourself with the data (e.g. open the CSV in Excel, Numbers or GoogleSheets):
+    *[Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv)
+    * [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv)
+    * [Roman Mithraea](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/Mithraea.csv) (incomplete)
+* Open the dataset in Tableau/RAWgraphs.
+* Discuss and share with your group practice visualisations or questions about the dataset
+* Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files to the discussion forum to share with the larger group
 
 [[If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/18)]
