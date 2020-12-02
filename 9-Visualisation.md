@@ -44,6 +44,20 @@ This session will follow up on the approaches discussion in previous sessions on
 
 ### Exercise
 
-1. tba
+#### 1. Voyant Tools
+
+* Select an Ancient Greek or Latin (or translated) text to analyse and import it into [Voyant Tools](https://voyant-tools.org/)
+* Explore several visualisations, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides customisable lists for several languages)
+* Visualise and reflect: What do you observe? Which types of visualisation were most useful to get insights into this corpus, and why? Which visualisation seemed most obscure or least useful?
+* Do the same analysis again on a lemmatised text (if you have used one of the texts suggested below, we also provide lemmatised versions): What is the impact of such linguistic annotation on the visualisations produced by Voyant?
+
+* Suggested texts (if you have no preferences):
+    * *Iliad*: [Monro-Allen 1920 edition in Perseus](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml) (XML); [Lemmatised version of this edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/iliad_perseus_lemmatised.txt) (TXT)
+    * *Odyssey*: [Murray 1919 edition in Perseus](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus.txt) (TXT) and [compressed file with separate files for the books](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus_books_01-24.zip) (ZIP, can be loaded into Voyant to get one “document” per book); [Lemmatised version of Murray edition in Perseus](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus_lemmatised.txt) (TXT); [lemmatised files for the same edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/odyssey_perseus_lemmatised_books_01-24.zip) (ZIP)
+    * Sallust: [Ahlberg 1919 edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/phi0631.phi001.perseus-lat1.txt) (TXT); [Lemmatised version of Ahlberg edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/blob/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/phi0631.phi001.perseus-lat1_lemmatised.txt) (TXT)
+
+#### 2 Tableau and Rawgraphs
+
+* …
 
 [[If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/18)]
