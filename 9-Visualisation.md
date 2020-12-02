@@ -11,11 +11,11 @@ Slides: tba
 
 ### Session outline
 
-This session will follow up on the approaches discussion in previous sessions on [computational lingustics](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/4-Computational-Linguistics) and [using treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/7-Using-Treebanks) to present a third digitally assisted or “distance reading” method to text analysis. We will begin with an introduction to the [Voyant Tools](https://voyant-tools.org/) suite, and a discussion and demonstration of its use for analysing texts and corpora visually. We will then move to a discussion of visualisations of text and data more generally, including research and communication issues, and round off with a discussion of a few interesting examples of visualisations.
+This session will follow up on the approaches discussed in previous sessions on [computational lingustics](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/4-Computational-Linguistics) and [using treebanks](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/7-Using-Treebanks) to present a third digitally assisted or “distant reading” method to text analysis. We will begin with an introduction to the [Voyant Tools](https://voyant-tools.org/) suite, and a discussion and demonstration of its use for analysing texts and corpora visually. We will then move to a discussion of visualisations of text and data more generally, including research and communication issues, and round off with a discussion of a few interesting examples of visualisations.
 
 ### Seminar readings
 
-[[For discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/17)]
+For [[discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/17)]
 
 * Drucker, Johanna, “Humanities Approaches to Graphical Display”, *Digital Humanities Quarterly* 5.1, 2011, http://www.digitalhumanities.org/dhq/vol/5/1/000091/000091.html.
 * Glinka K., Pietsch C. and Dörk M., “Past Visions and Reconciling Views: Visualizing Time, Texture and Themes in Cultural Collections”, *Digital Humanities Quarterly* 11, 2017. Available: http://digitalhumanities.org/dhq/vol/11/2/000290/000290.html.
@@ -47,9 +47,9 @@ This session will follow up on the approaches discussion in previous sessions on
 #### 1. Voyant Tools
 
 * Select an Ancient Greek or Latin (or translated) text to analyse and import it into [Voyant Tools](https://voyant-tools.org/)
-* Explore several visualisations, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides customisable lists for several languages)
+* Explore several types of visualisation, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides customisable lists for several languages)
     * Visualise and reflect: What do you observe? Which types of visualisation were most useful to get insights into this corpus, and why? Which visualisation seemed most obscure or least useful?
-* Do the same analysis again on a lemmatised text (if you have used one of the texts suggested below, we also provide lemmatised versions): What is the impact of such linguistic annotation on the visualisations produced by Voyant?
+* Do the same analysis again on a lemmatised text (if you have used one of the texts suggested below, we also provide lemmatised versions): What is the impact of such linguistic pre-processing on the visualisations produced by Voyant?
 
 * Suggested texts (if you have no preferences):
     * *Iliad*: [Monro-Allen 1920 edition in Perseus](https://github.com/PerseusDL/canonical-greekLit/raw/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml) (XML); [Lemmatised version of this edition](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/sunoikisisdc-data-visualisation_files/iliad_perseus_lemmatised.txt) (TXT)
@@ -64,13 +64,13 @@ This session will follow up on the approaches discussion in previous sessions on
     * [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
     * [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
     * [RAWGraph's reference guides](https://rawgraphs.io/learning/)
-* Choose one of the datasets provided (or **advanced** another dataset you are familiar with), and familiarise yourself with the data (e.g. open the CSV in Excel, Numbers or GoogleSheets):
+* Choose one of the datasets provided (or – **advanced** – another dataset you are familiar with), and familiarise yourself with the data (e.g. open the CSV in Excel, Numbers or GoogleSheets):
     * [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv)
     * [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv)
     * [Roman Mithraea](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/Mithraea.csv) (incomplete)
     * [London street trees](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/datasets/london-street-trees-sample.csv) (sample)
-* Open the dataset in Tableau/RAWgraphs.
+* Open the dataset in Tableau/RAWgraphs
 * Discuss and share with your group practice visualisations or questions about the dataset
 * Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files to the discussion forum to share with the larger group
 
-[[If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/18)]
+[[If you have any technical problems with this exercise, you may ask for help in this forum thread.](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/18)]
