@@ -48,7 +48,7 @@ This session will follow up on the approaches discussion in previous sessions on
 
 * Select an Ancient Greek or Latin (or translated) text to analyse and import it into [Voyant Tools](https://voyant-tools.org/)
 * Explore several visualisations, and test the effect of applying a stopword list to understand the interest of this typical pre-processing step (Voyant provides customisable lists for several languages)
-* Visualise and reflect: What do you observe? Which types of visualisation were most useful to get insights into this corpus, and why? Which visualisation seemed most obscure or least useful?
+    * Visualise and reflect: What do you observe? Which types of visualisation were most useful to get insights into this corpus, and why? Which visualisation seemed most obscure or least useful?
 * Do the same analysis again on a lemmatised text (if you have used one of the texts suggested below, we also provide lemmatised versions): What is the impact of such linguistic annotation on the visualisations produced by Voyant?
 
 * Suggested texts (if you have no preferences):
