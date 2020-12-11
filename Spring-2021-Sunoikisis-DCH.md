@@ -1,4 +1,4 @@
-## Sunoikisis Digital Cultural Heritge, Spring 2021 programme
+## Sunoikisis Digital Cultural Heritage, Spring 2021 programme
 
 ### Convened by Gabriel Bodard (University of London), Valeria Vitale (British Library), Andrea Wallace (University of Exeter) & Alicia Walsh (Recollection Heritage)
 
