@@ -5,7 +5,7 @@
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 16:00-17:15 UK time
 
 1. Thu, Jan 21, 2021 : 3D imaging and scanning (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
-1. Thu, Jan 28, 2021 : Community Mapping (Valeria Vitale + _tba_)
+1. Thu, Jan 28, 2021 : Community Mapping (James Morley, Valeria Vitale)
 1. Thu, Feb 4, 2021 : Wikipedia and cultural knowledge (Effie Kapsalis, Scann)
 1. Thu, Feb 11, 2021 : Linked geographical data and web-mapping (Anne Chen, Rainer Simon, Valeria Vitale)
 1. Thu, Feb 18, 2021 : Intangible Cultural Heritage and Indigenous heritage (Brigitte Vézina + _tba_)
