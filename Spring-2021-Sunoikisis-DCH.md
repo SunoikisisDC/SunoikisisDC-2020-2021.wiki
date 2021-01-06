@@ -4,15 +4,15 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 16:00-17:15 UK time
 
-1. Thu, Jan 21, 2021 : 3D imaging and scanning (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
-1. Thu, Jan 28, 2021 : Community Mapping (James Morley, Valeria Vitale)
-1. Thu, Feb 4, 2021 : Wikipedia and cultural knowledge production (Effie Kapsalis, Scann)
-1. Thu, Feb 11, 2021 : Linked geographical data and web-mapping (Anne Chen, Rainer Simon, Valeria Vitale)
-1. Thu, Feb 18, 2021 : Intangible Cultural Heritage and Indigenous heritage (Brigitte Vézina + _tba_)
-1. Thu, Feb 25, 2021 : Geographical Information Science (Piraye Hacıgüzeller, Rebecca Seifried)
-1. Thu, Mar 4, 2021 : Publishing 3D models and intellectual property (Tom Flynn, Dinusha Mendis)
-1. Thu, Mar 11, 2021 : Intellectual Property and heritage restitution (Douglas McCarthy, Mathilde Pavis)
-1. Thu, Mar 18, 2021 : 3D modelling and computer assisted design (Vasiliki Lagari, Chiara Picotti, Alicia Walsh)
+1. Thu, Jan 21, 2021 : [3D imaging and scanning](CH1-3D-Imaging) (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
+1. Thu, Jan 28, 2021 : [Community Mapping](CH2-Community-Mapping) (James Morley, Valeria Vitale)
+1. Thu, Feb 4, 2021 : [Wikipedia and cultural knowledge production](CH3-Knowledge-Production) (Effie Kapsalis, Scann)
+1. Thu, Feb 11, 2021 : [Linked geographical data and web-mapping](CH4-Linked-Geodata) (Anne Chen, Rainer Simon, Valeria Vitale)
+1. Thu, Feb 18, 2021 : [Intangible Cultural Heritage and Indigenous heritage](CH5-Intangible-Cultural-Heritage) (Brigitte Vézina + _tba_)
+1. Thu, Feb 25, 2021 : [Geographical Information Science](CH6-GIS) (Piraye Hacıgüzeller, Rebecca Seifried)
+1. Thu, Mar 4, 2021 : [Publishing 3D models and intellectual property](CH7-Publishing-3D) (Tom Flynn, Dinusha Mendis)
+1. Thu, Mar 11, 2021 : [Intellectual Property and heritage restitution](CH8-IP-and-Restitution) (Douglas McCarthy, Mathilde Pavis)
+1. Thu, Mar 18, 2021 : [3D modelling and computer assisted design](CH9-3D-Modelling) (Vasiliki Lagari, Chiara Picotti, Alicia Walsh)
 
 ***
 
