@@ -21,7 +21,7 @@ Slides: tbs
 
 ### Further Reading
 
-* tba
+* Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/index.php/kula/article/view/77
 
 ### Other resources
 
