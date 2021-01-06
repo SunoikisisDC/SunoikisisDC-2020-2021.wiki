@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Cultural Heritage, Spring 2021
 ## Session 3. Wikipedia and cultural knowledge production
 
-Thursday Jan 21, 16:00 UK = 17:00 CET
+Thursday Feb 4, 16:00 UK = 17:00 CET
 
 Convenors: Effie Kapsalis (Smithsonian), Scann (Creative Commons), Andrea Wallace (University of Exeter)
 
