@@ -7,7 +7,7 @@ Convenors: Francesca Dell’Oro (University of Lausanne), Vanessa Gorman (Univer
 
 YouTube link: https://youtu.be/EfHnR0nl9tE
 
-Slides: Parts 1 & 2 tba; [Part 3 (DellOro)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/TreebanksAutomaticAnnotation.pdf)
+Slides: [Part 1 (Yordanova)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Fall-2020-slides/Sunoikisis2020-Session7-UsingTreebanks-PY.pdf); [Part 2 (Vierros)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Fall-2020-slides/Sunoikisis%202020%2C%20session%207%20MV.pdf); [Part 3 (DellOro)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Fall-2020-slides/TreebanksAutomaticAnnotation.pdf)
 
 ### Session outline
 
