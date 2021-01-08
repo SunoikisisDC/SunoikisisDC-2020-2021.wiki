@@ -12,7 +12,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thu, Feb 25, 2021 : [Geographical Information Science](CH6-GIS) (Piraye Hacıgüzeller, Rebecca Seifried)
 1. Thu, Mar 4, 2021 : [Publishing 3D models and intellectual property](CH7-Publishing-3D) (Tom Flynn, Dinusha Mendis)
 1. Thu, Mar 11, 2021 : [Intellectual Property and heritage restitution](CH8-IP-and-Restitution) (Douglas McCarthy, Mathilde Pavis)
-1. Thu, Mar 18, 2021 : [3D modelling and computer assisted design](CH9-3D-Modelling) (Vasiliki Lagari, Chiara Picotti, Alicia Walsh)
+1. Thu, Mar 18, 2021 : [3D modelling and computer assisted design](CH9-3D-Modelling) (Vasiliki Lagari, Chiara Piccoli, Alicia Walsh)
 
 ***
 
