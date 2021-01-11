@@ -28,7 +28,7 @@ Slides: tbs
 
 ### Other resources
 
-* tba
+* [GLAM 3D](https://glam3d.org/) – best practices for 3D Open Access programs at GLAM institutions
 
 ### Exercise
 
