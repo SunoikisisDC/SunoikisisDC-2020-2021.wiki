@@ -11,7 +11,7 @@ Slides: tbs
 
 ### Session outline
 
-* tba
+In this session we will introduce the basic concepts and building blocks of Geographic Information Systems (GIS), such as vector and raster data structures, attribute and spatial data, layering, and coordinate reference systems. We will then introduce GIS-based visibility analysis used to calculate visibility of places from one or more observer points, followed by a hands-on case study on the topic using the free QGIS tool. Finally we will give an introduction to cost functions frequently used in GIS-based cost distance analysis to analyse mobility across built environments and landscapes, accompanied with a case study from the literature.
 
 ### Seminar readings
 
