@@ -34,7 +34,8 @@ Slides: tbs
 
 ### Other resources
 
-* tba
+* [Agisoft Metashape tutorials](https://www.agisoft.com/support/tutorials/beginner-level/)
+* [AliceVision MeshRoom tutorial from Sketchfab](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/)
 
 ### Exercise
 
