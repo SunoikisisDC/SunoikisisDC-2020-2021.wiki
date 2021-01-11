@@ -15,7 +15,7 @@ Slides: tbs
 
 ### Seminar readings
 
-[For discussion in this thread](…)
+[For discussion in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/19)
 
 * (Two open access titles will be chosen from the list below. Please add suggestions below, not here.)
 
@@ -40,3 +40,5 @@ Slides: tbs
 ### Exercise
 
 1. tba
+
+* If you have any technical difficulties with this exercise, you may ask questions in [this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/20) and we or your colleagues may be able to help.
