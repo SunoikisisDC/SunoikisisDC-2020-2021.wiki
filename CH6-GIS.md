@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Cultural Heritage, Spring 2021
-## Session 6. Geographical Information Science
+## Session 6. Geographical Information Systems
 
 Thursday Feb 25, 16:00 UK = 17:00 CET
 
@@ -7,7 +7,7 @@ Convenors: Piraye Hacıgüzeller (University of Antwerp), Rebecca Seifried (Univ
 
 YouTube link: tba
 
-Slides: tbs
+Slides: tba
 
 ### Session outline
 
