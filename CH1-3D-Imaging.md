@@ -25,7 +25,9 @@ Slides: tbs
 * A. Bentkowska-Kafel & L. MacDonald, 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
 * Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://doi.org/10.5334/ai.1705
 * H. Geismar, 2018. _Museum Object Lessons for the Digital Age_. UCL Press.
+* Gabriele Guidi, Michele Russo, et al. 2009. “A Multi-Resolution Methodology for the 3D Modeling of Large and Complex Archeological Areas.” _International Journal of Architectural Computing_ 7-1, 39–55. (Not open access.)
 * Historic England, 2017. _Photogrammetric Applications for Cultural Heritage_. Historic England. Available: https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/
+* Giacomo Landeschi, Nicolò Dell'Unto, et al. 2016. “3D-GIS as a platform for visual analysis: Investigating a Pompeian house.” _Journal of Archaeological Science_ 65, 103–113. (Not open access.)
 * S. Robson, S. MacDonald et al. (2011). "Chapter 5: 3D recording and museums." In C. Warwick et al., _Digital Humanities in Practice_. Facet Publishing. Available: https://blogs.ucl.ac.uk/dh-in-practice/chapter-5/
 * K. Sengoku-Haga, 2017. "Polykleitos and his followers at work: how the Doryphoros was used." In J. M. Daehner et al. _Artistry in Bronze: the Greeks and their Legacy_. LA: Getty Conservation Institute. Available: http://www.getty.edu/publications/artistryinbronze/the-artist/10-haga-et-al/
 * Davide Tanasi (2019). "Best Practices for 3D Digital Recording and Global Sharing of Catacombs from Late Roman Sicily." _Studies in Digital Heritage_ 3.1. Pp. 60.82. Available: http://dx.doi.org/10.14434/sdh.v3i1.25290
