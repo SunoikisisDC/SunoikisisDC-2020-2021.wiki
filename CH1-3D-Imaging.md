@@ -5,7 +5,7 @@ Thursday Jan 21, 16:00 UK = 17:00 CET
 
 Convenors: Gabriel Bodard (University of London), Kelly McClinton (Indiana University), Alicia Walsh (Recollection Heritage)
 
-YouTube link: tba
+YouTube link: https://youtu.be/e0DKINLIzRE
 
 Slides: tba
 
