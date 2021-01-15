@@ -27,7 +27,13 @@ In this seminar we will introduce the role that place information plays in cultu
 
 ### Other resources 
 
-* tba
+* [Digital NZ](https://digitalnz.org/blog/posts/upload-your-own-images-to-digitalnz)
+* [GB1900](http://geo.nls.uk/maps/gb1900/)
+* [Heritage Gazetteer of Cyprus](http://www.cyprusgazetteer.org/)
+* [Heritage Gazetteer of Libya](https://www.slsgazetteer.org/)
+* [Historic England – Help Write History](https://historicengland.org.uk/get-involved/help-write-history/)
+* [Layers of London](https://www.layersoflondon.org/)
+* [A Street Near You](https://astreetnearyou.org/)
 
 ### Exercise
 
