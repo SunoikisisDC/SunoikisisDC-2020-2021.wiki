@@ -11,7 +11,7 @@ Slides: tbs
 
 ### Session outline
 
-* tba
+In this seminar we will introduce the role that place information plays in cultural heritage, both as a means of engagement for the audience and as an aggregator of heterogeneous resources for cultural institutions. We will look, in particular, at how place is strongly connected with memory and identity, and how this bond can be used to make citizens feel like stakeholders in their own cultural heritage. We will discuss the concepts of citizen science and community mapping, looking at examples from Historic England, Layers of London, and GB1900. We will focus on a case study: the map-based web application [A Street Near You](https://astreetnearyou.org/) developed by James Morley for the Imperial War Museum around open WWI data. Last, in the exercise, we will invite the students to create a new thematic "layer" in the Layers of London platform.
 
 ### Seminar readings
 
