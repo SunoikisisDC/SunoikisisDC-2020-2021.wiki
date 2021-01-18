@@ -17,12 +17,12 @@ In this seminar we will introduce the role that place information plays in cultu
 
 [For discussion in this thread](…)
 
-* (Two open access titles will be chosen from the list below. Please add suggestions below, not here.)
+* Paula Aucott & Humphrey Southall. 2019. “Locating Past Places in Britain: Creating and Evaluating the GB1900 Gazetteer.” _International Journal of Humanities and Arts Computing_ 13.1-2, 69–94. Available: http://doi.org/10.3366/ijhac.2019.0232
+* L. Hammond & S. El Rashidi. 2018. “'Layers of London' - A Rich Geographical Palimpsest.” _Geography_ 103.1, 42–45. Available: https://discovery.ucl.ac.uk/id/eprint/10051491/1/GEOGRAPHY_vol103_part1_HAMMOND_EL_RASHIDI.pdf
 
 ### Further Reading
 * Federica Burini. 2012. “Community Mapping for Intercultural Dialogue.” _ EspacesTemps_. Available: https://aisberg.unibg.it/retrieve/handle/10446/25904/4904/Community%20Mapping%20for%20Intercultural%20Dialogue..pdf
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/index.php/kula/article/view/77
-* L. Hammond & S. El Rashidi. 2018. “'Layers of London' - A Rich Geographical Palimpsest.” _Geography_ 103.1, 42–45. Available: https://discovery.ucl.ac.uk/id/eprint/10051491/1/GEOGRAPHY_vol103_part1_HAMMOND_EL_RASHIDI.pdf
 * James Morley. 2018. “My ‘viral’ moment – A Street Near You & the power of linking First World War data sources. Blog post. Available: http://www.catchingtherain.com/2018/12/my-viral-moment-a-street-near-you-the-power-of-linking-first-world-war-data-sources/
 * James Morley. 2020. “A Street Near you – a case study in linking disparate datasets.” Blog post. Available: http://www.catchingtherain.com/2020/06/a-street-near-you-a-case-study-in-linking-disparate-datasets/
 
