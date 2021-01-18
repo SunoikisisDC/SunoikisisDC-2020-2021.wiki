@@ -44,6 +44,8 @@ In this session we will give a general overview of 3D imaging/scanning and model
 
 ### Exercise
 
-1. tba
+1. Following the guidance in this week's video, and any other tutorials or guides you find useful, choose an object of your own to attempt to 3D image. Taking several photographs with your own camera, phone or tablet, use the [Metashape](https://www.agisoft.com/downloads/request-trial/) trial version and work through the workflow to create your 3D model and texture.
+1. Look carefully at your model. Are there any parts missing or ill-formed? Were there any errors in the build process? You may want to go back and add more photographs to replace missing parts or improve out-of-focus or overexposed images (**note** you must not have moved your object or light-source if you want to add photographs to the existing set; otherwise you will need to discard your photographs and start again from scratch). This should help you to identify important parts of the object to photograph.
+1. Once you have a model you are happy with, save it both in Metashape's native format and export it as OBJ and Collada files. Bring these to class to share your model with your colleagues and tutor. Be prepared to talk about any lessons you learned from this process.
 
 * If you have any technical difficulties with this exercise, you may ask questions in [this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/20) and we or your colleagues may be able to help.
