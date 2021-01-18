@@ -22,6 +22,7 @@ In this seminar we will introduce the role that place information plays in cultu
 ### Further Reading
 
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/index.php/kula/article/view/77
+* L. Hammond & S. El Rashidi. 2018. “'Layers of London' - A Rich Geographical Palimpsest.” _Geography_ 103-1
 * James Morley. 2018. “My ‘viral’ moment – A Street Near You & the power of linking First World War data sources. Blog post. Available: http://www.catchingtherain.com/2018/12/my-viral-moment-a-street-near-you-the-power-of-linking-first-world-war-data-sources/
 * James Morley. 2020. “A Street Near you – a case study in linking disparate datasets.” Blog post. Available: http://www.catchingtherain.com/2020/06/a-street-near-you-a-case-study-in-linking-disparate-datasets/
 
