@@ -21,6 +21,7 @@ In this session we will give a general introduction to the Wikipedia editing and
 
 ### Further Reading
 
+* Trilce Navarrete & Elena Villaespesa. 2020. “Digital Heritage Consumption: The Case of the Metropolitan Museum of Art.” _magazén_ 1.2, 223–248. Available: http://doi.org/10.30687/mag/2724-3923/2020/02/004
 * G. Petri (2014). "The Public Domain vs. the Museum: The Limits of Copyright and Reproductions of Two-dimensional Works of Art." _Journal of Conservation and Museum Studies_ 12(1), Art. 8. Available: http://doi.org/10.5334/jcms.1021217
 * Sarah Powell, Adam Moriarty et al. (2017). "The “Open by Default” Journey of Auckland Museum’s Collections Online." _Society Byte_ Aug 2017. Available: <https://www.societybyte.swiss/2017/08/21/the-open-by-default-journey-of-auckland-museums-collections-online/>
 * Claudio Ruiz & Scann (2019). "Reproductions of Public Domain Works Should Remain in the Public Domain." _Creative Commons_. Available: <https://creativecommons.org/2019/11/20/reproductions-of-public-domain-works/>
