@@ -15,7 +15,7 @@ In this seminar we will introduce the role that place information plays in cultu
 
 ### Seminar readings
 
-[For discussion in this thread](…)
+[For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/21)
 
 * Paula Aucott & Humphrey Southall. 2019. “Locating Past Places in Britain: Creating and Evaluating the GB1900 Gazetteer.” _International Journal of Humanities and Arts Computing_ 13.1-2, 69–94. Available: http://doi.org/10.3366/ijhac.2019.0232
 * L. Hammond & S. El Rashidi. 2018. “'Layers of London' - A Rich Geographical Palimpsest.” _Geography_ 103.1, 42–45. Available: https://discovery.ucl.ac.uk/id/eprint/10051491/1/GEOGRAPHY_vol103_part1_HAMMOND_EL_RASHIDI.pdf
@@ -40,4 +40,4 @@ In this seminar we will introduce the role that place information plays in cultu
 
 1. tba
 
-([If you have any technical problems with this exercise, you may ask for help in this forum thread](…))
+([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/22))
