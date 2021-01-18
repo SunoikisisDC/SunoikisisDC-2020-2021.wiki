@@ -11,7 +11,7 @@ Slides: tbs
 
 ### Session outline
 
-* tba
+In this session we will give a general introduction to the Wikipedia editing and publishing model, including community norms and editorial intervention (or lack of). We will then think about the societal power structures and imbalances propagated in Wikipedia content, including gender, linguistic and global biases, and think about ways to address these. We will discuss some specific initiatives, including Smithsonian Institution archives editathons, [Whose Knowledge](https://whoseknowledge.org/), [Women in Red](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Women_in_Red), and the [Women's Classical Committee](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee). After a discussion between the participants, we will then suggest a practical exercise editing Wikipedia pages, and suggest some stub or recently created pages to look at improving.
 
 ### Seminar readings
 
@@ -36,6 +36,14 @@ Slides: tbs
 
 ### Exercise
 
-1. tba
+* NB: to carry out this exercise, you will have to create an account on Wikipedia well in advance, and it will help if you have made a dozen or so small edits to the Wiki in the couple of weeks before you start. You may also find your edits are more stable if you have a profile page associated with your account in Wikipedia.
+
+1. Choose a page or group of pages (see suggestions below) on a topic you are interested in, and think about ways to improve this page. Consider ways of capitalising on Wikipedia's role as a hub for information: summarise and cite recent academic work, add links to external resources, and include details of historiography if you can.
+   * For short articles that you may improve, you can browse the many “[stub](https://en.wikipedia.org/wiki/Category:Stub_categories)” categories in Wikipedia. For example there are many stub pages under [Greek mythology](https://en.wikipedia.org/wiki/Category:Greek_mythology_stubs), [Ancient Roman People](https://en.wikipedia.org/wiki/Category:Ancient_Roman_people_stubs), [Archaeology](https://en.wikipedia.org/wiki/Category:Archaeology_stubs), [Classical Studies](https://en.wikipedia.org/wiki/Category:Classical_studies_stubs). The most [recently created pages in WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee#Outcomes) are also likely to need improvement.
+   * If you wish to create a new page you could start by looking at one of the lists of ‘red links’ which identify pages which need creating. The #WCCWiki project has a list of [pages to create/expand here](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Aims). There are also lists of Wikipedia [red links by topic](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/); those which may be of interest include [archaeology](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Social_sciences#Archaeology), [literature](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Arts_and_entertainment/Literature) and [philosophy](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Philosophy).
+
+1. Think in particular about what sources and authors are cited on your page; can you include titles by underrepresented scholars or authors, references to critical narratives and reactions, insider or indigenous authors as well as the established hierarchy, etc.
+1. Add the page you have edited or adopted to your watchlist by clicking on the ‘Watchlist’ link at the top of the page. You will then receive notifications when someone makes a change to the page. Over the next few weeks observe the changes which are made to the page (remember to take a look at the ‘Talk’ page as well as the main content, as this is where editors will post notes about issues) and be prepared to discuss these with your colleagues. You can see exactly what changes have been made by clicking the ‘View history’ tab for your page, and comparing selected revisions.
+1. Share your page with your group or class, and watch the pages adopted or edited by your colleagues as well; be prepared to make further improvements, comment on the Talk page, and help to resolve any conflicts that arise.
 
 ([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/24))
