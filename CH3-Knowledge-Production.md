@@ -27,7 +27,12 @@ Slides: tbs
 
 ### Other resources
 
-* tba
+* [Whose Knowledge](https://whoseknowledge.org/)
+* [Women in Red](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Women_in_Red)
+* [AfroCrowd](https://afrocrowd.org/)
+* [Tools and editing guides from the WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
+* [Ten simple rules for editing Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Ten_simple_rules_for_editing_Wikipedia)
+* [Wikipedia Training Modules](https://outreachdashboard.wmflabs.org/training/editing-wikipedia)
 
 ### Exercise
 
