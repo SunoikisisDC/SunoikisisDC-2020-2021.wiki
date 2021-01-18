@@ -5,7 +5,7 @@ Thursday Jan 28, 16:00 UK = 17:00 CET
 
 Convenors: James Morley (A Street Near You), Valeria Vitale (British Library)
 
-YouTube link: tba
+YouTube link: https://youtu.be/D3iToLMlNy8
 
 Slides: tbs
 
