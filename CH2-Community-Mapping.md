@@ -38,6 +38,7 @@ In this seminar we will introduce the role that place information plays in cultu
 
 ### Exercise
 
-1. tba
+1. Create a new layer in the Layers of London platform
+Create a free account on [Layers of London](https://www.layersoflondon.org/). Familiarise with the project exploring its layers (historical maps and datasets) and the various collections (documents associated to a particular point on a map). Then, create a new layer following the instructions at https://www.layersoflondon.org/help-centre. You can, for example, create a layer that highlights places in London that are related to the classical period, or those that show Egyptian influences in the architecture. Ideally, you should link a document (for example, a photograph), but, for the purpose of this exercise, you can simply write some text explaining why did you add that particular spot to your collection. Feel free to add links to external resources, like Wikipedia pages. This exercise can be performed a single-person task, or as a small group one.
 
 ([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/22))
