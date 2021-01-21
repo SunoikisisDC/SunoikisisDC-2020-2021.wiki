@@ -11,7 +11,7 @@ Slides: tbs
 
 ### Session outline
 
-* tba
+In this session we will look at issues arising around the preservation and management of intangible cultural heritage (ICH) and traditional cultural expressions (TCE). We will think about how intellectual property rights systems can create tension or conflict when applied to traditional cultural expressions and their digital reproductions. We will also consider the epistemologies and value systems that inform the preservation, treatment and reuse of ICH and TCE in material and digital environments. We will discuss some specific initiatives, including [Nomad](https://nomad-project.co.uk/) and [Palestine Open Maps](https://palopenmaps.org/). After a discussion between the participants, we will then suggest a practical exercise researching and mapping the changing names and historical identities of a modern day location.
 
 ### Seminar readings
 
@@ -21,11 +21,14 @@ Slides: tbs
 
 ### Further Reading
 
-* tba
+* Majd Al-Shihabi. 2020. “Using Open Source Tools to Decolonize Map Archives: The Case of Palestine Open Maps.” Available (https://bl.iro.bl.uk/work/ns/87e6d3f8-9992-4508-b8aa-3bf618840f98) 
+* Brigitte Vézina, 'Ensuring Respect for Indigenous Cultures: A Moral Rights Approach’ CIGI Papers No. 243 (May 2020), https://www.cigionline.org/sites/default/files/documents/vezina-paper_1.pdf 
+* Brigitte Vézina and Alexis Muscat, ‘Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies’, Creative Commons (blog), 8 August 2020, https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/ 
 
 ### Other resources
 
-* tba
+* [Nomad](https://nomad-project.co.uk/)
+* [Palestine Open Maps](https://palopenmaps.org/)
 
 ### Exercise
 
