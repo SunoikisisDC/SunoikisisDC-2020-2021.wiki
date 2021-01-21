@@ -7,7 +7,7 @@ Convenors: Gabriel Bodard (University of London), Kelly McClinton (Indiana Unive
 
 YouTube link: https://youtu.be/e0DKINLIzRE
 
-Slides: tba
+Slides: [PDF](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/01-3D-imaging.pdf)
 
 ### Session outline
 
