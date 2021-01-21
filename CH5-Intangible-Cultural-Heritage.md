@@ -21,9 +21,9 @@ In this session we will look at issues arising around the preservation and manag
 
 ### Further Reading
 
-* Majd Al-Shihabi. 2020. “Using Open Source Tools to Decolonize Map Archives: The Case of Palestine Open Maps.” Available (https://bl.iro.bl.uk/work/ns/87e6d3f8-9992-4508-b8aa-3bf618840f98) 
-* Brigitte Vézina, 'Ensuring Respect for Indigenous Cultures: A Moral Rights Approach’ CIGI Papers No. 243 (May 2020), https://www.cigionline.org/sites/default/files/documents/vezina-paper_1.pdf 
-* Brigitte Vézina and Alexis Muscat, ‘Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies’, Creative Commons (blog), 8 August 2020, https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/ 
+* Majd Al-Shihabi. 2020. “Using Open Source Tools to Decolonize Map Archives: The Case of Palestine Open Maps.” Available: https://bl.iro.bl.uk/work/ns/87e6d3f8-9992-4508-b8aa-3bf618840f98
+* Brigitte Vézina. 2020. “Ensuring Respect for Indigenous Cultures: A Moral Rights Approach.” _CIGI Papers_ No. 243 (May 2020). Available: https://www.cigionline.org/sites/default/files/documents/vezina-paper_1.pdf
+* Brigitte Vézina & Alexis Muscat. 2020. “Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies.” _Creative Commons blog_, 8 August 2020. Available: https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/
 
 ### Other resources
 
