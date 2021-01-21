@@ -21,10 +21,10 @@ In this session we will give a general introduction to the Wikipedia editing and
 
 ### Further Reading
 
-* Trilce Navarrete & Elena Villaespesa. 2020. “Digital Heritage Consumption: The Case of the Metropolitan Museum of Art.” _magazén_ 1.2, 223–248. Available: http://doi.org/10.30687/mag/2724-3923/2020/02/004
-* G. Petri (2014). "The Public Domain vs. the Museum: The Limits of Copyright and Reproductions of Two-dimensional Works of Art." _Journal of Conservation and Museum Studies_ 12(1), Art. 8. Available: http://doi.org/10.5334/jcms.1021217
-* Sarah Powell, Adam Moriarty et al. (2017). "The “Open by Default” Journey of Auckland Museum’s Collections Online." _Society Byte_ Aug 2017. Available: <https://www.societybyte.swiss/2017/08/21/the-open-by-default-journey-of-auckland-museums-collections-online/>
-* Claudio Ruiz & Scann (2019). "Reproductions of Public Domain Works Should Remain in the Public Domain." _Creative Commons_. Available: <https://creativecommons.org/2019/11/20/reproductions-of-public-domain-works/>
+* Kira Allmann. 2020. “Knowledge Justice in the Digital Archive: The Exclusions of ‘Open’/ The Inclusions of ‘Closed’.” Conference paper. Available: https://bl.iro.bl.uk/work/ns/efcd9974-debf-42df-be3a-cef240e452b4
+* Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. (Not open access: https://doi.org/10.1525/sla.2019.3.1.4)
+* Carrie Mott and Daniel Cockayne. 2017. “Citation matters: mobilizing the politics of citation toward a practice of ‘conscientious engagement’.” _Gender, Place & Culture_ 24.7, 954–973. Available: https://doi.org/10.1080/0966369X.2017.1339022
+* Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
 
 ### Other resources
 
