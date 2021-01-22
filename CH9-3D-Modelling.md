@@ -32,6 +32,7 @@ Slides: tbs
 
 ### Other resources
 
+* [Blender technical requirement](https://www.blender.org/download/requirements/)
 * [Blender Guru tutorials](https://www.blenderguru.com/tutorials)
 
 ### Exercise
