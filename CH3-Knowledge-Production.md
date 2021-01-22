@@ -23,7 +23,7 @@ In this session we will give a general introduction to the Wikipedia editing and
 
 * Kira Allmann. 2020. “Knowledge Justice in the Digital Archive: The Exclusions of ‘Open’/ The Inclusions of ‘Closed’.” Conference paper. Available: https://bl.iro.bl.uk/work/ns/efcd9974-debf-42df-be3a-cef240e452b4
 * Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. (Not open access: https://doi.org/10.1525/sla.2019.3.1.4)
-* Carrie Mott and Daniel Cockayne. 2017. “Citation matters: mobilizing the politics of citation toward a practice of ‘conscientious engagement’.” _Gender, Place & Culture_ 24.7, 954–973. Available: https://doi.org/10.1080/0966369X.2017.1339022
+* Carrie Mott and Daniel Cockayne. 2017. “Citation matters: mobilizing the politics of citation toward a practice of ‘conscientious engagement’.” _Gender, Place & Culture_ 24.7, 954–973. (Not open access: https://doi.org/10.1080/0966369X.2017.1339022)
 * Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
 
 ### Other resources
