@@ -32,7 +32,7 @@ Slides: tbs
 
 ### Other resources
 
-* tba
+* [Blender Guru tutorials](https://www.blenderguru.com/tutorials)
 
 ### Exercise
 
