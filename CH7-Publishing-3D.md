@@ -3,7 +3,7 @@
 
 Thursday Mar 4, 16:00 UK = 17:00 CET
 
-Convenors: Tom Flynn (SketchFab), Dinusha Mendis (Bournemouth University)
+Convenors: Tom Flynn (SketchFab), Dinusha Mendis (Bournemouth University), Alicia Walsh (Recollection Heritage)
 
 YouTube link: tba
 
@@ -11,7 +11,9 @@ Slides: tbs
 
 ### Session outline
 
-* tba
+1. Alicia Walsh: we will begin with a brief introduction for options for distributing 3D models, and a summary of what 3D printing involves and can be useful for.
+1. Tom Flynn: As 3D capture and content production become simpler and more widely adopted, a natural consequence is that producers of said content seek to publish that content both for viewing the 3D data and making the 3D data available for download. Numerous platforms now exist for publishing interactive 3D models online, each taking different approaches meeting the needs of 3D content publishers with regards to accepted 3D file formats, display options, user agreements and content licensing. This section of the session will give a broad overview of online publishing platforms for 3D content and a more in depth look at how sketchfab.com has approached these topics.
+1. Dinusha Mendis: 3D Printing, 3D Scanning and IP Law: Ownership, Authorship and Infringement. Drawing on the results of a project completed for the European Commission, the talk will consider the IP implications arising from 3D printing and 3D scanning, with particular focus on copyright and cultural organisations. In doing so, the presentation will give an insight into the IP implications surrounding the 3D printing and scanning process, from the perspective of designing a CAD file to sharing, printing and distributing it.
 
 ### Seminar readings
 
