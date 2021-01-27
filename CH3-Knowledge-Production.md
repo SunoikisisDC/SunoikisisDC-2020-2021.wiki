@@ -17,20 +17,30 @@ In this session we will give a general introduction to the Wikipedia editing and
 
 [For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/23)
 
-* (Two open access titles will be chosen from the list below. Please add suggestions below, not here.)
+* Nuria Rodríguez-Ortega. 2019. "Canon, Value, and Cultural Heritage: New Processes of Assigning Value in the Postdigital Realm." _Multimodal Technologies and Interaction_ 2.2, 25. Available: https://www.mdpi.com/2414-4088/2/2/25
+* Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
 
 ### Further Reading
 
 * Kira Allmann. 2020. “Knowledge Justice in the Digital Archive: The Exclusions of ‘Open’/ The Inclusions of ‘Closed’.” Conference paper. Available: https://bl.iro.bl.uk/work/ns/efcd9974-debf-42df-be3a-cef240e452b4
+* Suze Anderson, La Tanya S. Audry & Mike Murawski. 2018. “Museopunks Episode 27: Museums Are Not Neutral.” _American Alliance of Museums_. Podcast. Available: https://www.aam-us.org/2018/06/28/museopunks-episode-27-museumsarenotneutral/
+* S. Das & M. Lowe. 2018. “Nature Read in Black and White: decolonial approaches to interpreting natural history collections.” _Journal of Natural Science Collections_ 6, 4-14. Available: https://natsca.org/article/2509 
+* Josh Davis. 2019. “Are natural history museums inherently racist?” _Natural History Museum_ (blog post). Available: https://www.nhm.ac.uk/discover/news/2019/july/are-natural-history-museums-inherently-racist.html 
+Kathryn M. Rudy. 2019. "The true costs
 * Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. (Not open access: https://doi.org/10.1525/sla.2019.3.1.4)
 * Carrie Mott and Daniel Cockayne. 2017. “Citation matters: mobilizing the politics of citation toward a practice of ‘conscientious engagement’.” _Gender, Place & Culture_ 24.7, 954–973. (Not open access: https://doi.org/10.1080/0966369X.2017.1339022)
-* Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
+* Linda Nochlin. 1971. "Why have there been no great women artists?” _ARTnews_. Available: https://www.artnews.com/art-news/retrospective/why-have-there-been-no-great-women-artists-4201/
+* Joel Taylor & Laura Kate Gibson. 2017. “Digitisation, digital interaction and social media: embedded
+barriers to democratic heritage.” _International Journal of Heritage Studies_ 23.5, 408–420. Available: https://www.tandfonline.com/doi/full/10.1080/13527258.2016.1171245
+* Adele Vrana & Siko Bouterse. 2019. "Whose Knowledge?" Keynote from Creative Commons Global Summit. Available: https://www.youtube.com/watch?v=XUY01kW8p2o
 
 ### Other resources
 
 * [Whose Knowledge](https://whoseknowledge.org/)
 * [Women in Red](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Women_in_Red)
 * [AfroCrowd](https://afrocrowd.org/)
+* [#1Lib1Ref](https://meta.wikimedia.org/wiki/The_Wikipedia_Library/1Lib1Ref)
+* [WikiShootMe](https://meta.wikimedia.org/wiki/WikiShootMe)
 * [Tools and editing guides from the WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
 * [Ten simple rules for editing Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Ten_simple_rules_for_editing_Wikipedia)
 * [Wikipedia Training Modules](https://outreachdashboard.wmflabs.org/training/editing-wikipedia)
