@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Cultural Heritage, Spring 2021
-## Session 9. 3D Modelling and Computer Assisted Design
+## Session 9. 3D Modelling
 
 Thursday Mar 18, 16:00 UK = 17:00 CET
 
