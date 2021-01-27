@@ -11,7 +11,7 @@ Slides: tbs
 
 ### Session outline
 
-* tba
+In this class we will introduce historical gazetteers, and discuss their scope, structure, and applications, especially in the study of ancient cultural heritage. We will analyse how information in gazetteers is organised, and how the data models help us codify and compare our knowledge of the places of the past. We will examine, in particular, the [Pleiades](https://pleiades.stoa.org/) Gazetteer of the Ancient World and the role it played in a number of Linked Open Data projects. We will focus on a use case, learning how the urban gazetteer of the ancient city of Dura Europos was born, in what directions is developing, and how can it be used in the future to enhance the knowledge of the place. Finally, we will show how gazetteers have been applied by the Pelagios Project to build an online platform, [Recogito](https://recogito.pelagios.org/), that enables us to annotate geographical references in digital documents and visualise them on a map.
 
 ### Seminar readings
 
