@@ -5,7 +5,7 @@ Thursday Mar 18, 16:00 UK = 17:00 CET
 
 Convenors: Vasiliki Lagari (Leiden), Chiara Piccoli (Amsterdam), Alicia Walsh (Recollection Heritage)
 
-YouTube link: tba
+YouTube link: https://youtu.be/eO90Qjfff2Y
 
 Slides: tbs
 
