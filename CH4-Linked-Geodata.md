@@ -5,7 +5,7 @@ Thursday Feb 11, 16:00 UK = 17:00 CET
 
 Convenors: Anne Chen (Yale), Rainer Simon (Austrian Institute of Technology), Valeria Vitale (British Library)
 
-YouTube link: tba
+YouTube link: https://youtu.be/NLDrQ7-av4Y
 
 Slides: tbs
 
