@@ -5,7 +5,7 @@ Thursday Feb 18, 16:00 UK = 17:00 CET
 
 Convenors: Brigitte Vézina (Creative Commons), Andrea Wallace (Exeter)
 
-YouTube link: tba
+YouTube link: https://youtu.be/Ll9wH5V8yAE
 
 Slides: tbs
 
