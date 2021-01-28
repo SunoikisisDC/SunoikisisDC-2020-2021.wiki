@@ -7,7 +7,7 @@ Convenors: James Morley (A Street Near You), Valeria Vitale (British Library)
 
 YouTube link: https://youtu.be/D3iToLMlNy8
 
-Slides: tbs
+Slides: tba
 
 ### Session outline
 
