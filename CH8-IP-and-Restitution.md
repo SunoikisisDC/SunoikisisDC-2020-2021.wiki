@@ -5,7 +5,7 @@ Thursday Mar 11, 16:00 UK = 17:00 CET
 
 Convenors: Douglas McCarthy (Europeana), Mathilde Pavis & Andrea Wallace (Exeter)
 
-YouTube link: tba
+YouTube link: https://youtu.be/O-42R5lK_BI
 
 Slides: tbs
 
