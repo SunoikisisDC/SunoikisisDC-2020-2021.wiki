@@ -5,7 +5,7 @@ Thursday Mar 4, 16:00 UK = 17:00 CET
 
 Convenors: Tom Flynn (SketchFab), Dinusha Mendis (Bournemouth University), Alicia Walsh (Recollection Heritage)
 
-YouTube link: tba
+YouTube link: https://youtu.be/wJivJmiOuME
 
 Slides: tbs
 
