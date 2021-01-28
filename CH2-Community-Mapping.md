@@ -7,7 +7,7 @@ Convenors: James Morley (A Street Near You), Valeria Vitale (British Library)
 
 YouTube link: https://youtu.be/D3iToLMlNy8
 
-Slides: tba
+Slides: [combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/02-Community-Mapping.pdf)
 
 ### Session outline
 
