@@ -5,7 +5,7 @@ Thursday Feb 25, 16:00 UK = 17:00 CET
 
 Convenors: Piraye Hacıgüzeller (University of Antwerp), Rebecca Seifried (University of Massachusetts Amherst)
 
-YouTube link: tba
+YouTube link: https://youtu.be/VNrPdG4sRgc
 
 Slides: tba
 
