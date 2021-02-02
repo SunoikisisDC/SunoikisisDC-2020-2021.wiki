@@ -3,7 +3,7 @@
 
 Thursday Feb 18, 16:00 UK = 17:00 CET
 
-Convenors: Brigitte Vézina (Creative Commons), Andrea Wallace (Exeter)
+Convenors: Brigitte Vézina (Creative Commons), Majd Al-Shihabi (Palestine Open Maps), Andrea Wallace (Exeter)
 
 YouTube link: https://youtu.be/Ll9wH5V8yAE
 
