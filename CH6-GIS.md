@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Cultural Heritage, Spring 2021
-## Session 6. Geographical Information Systems
+## Session 6. Geographic Information Systems
 
 Thursday Feb 25, 16:00 UK = 17:00 CET
 
