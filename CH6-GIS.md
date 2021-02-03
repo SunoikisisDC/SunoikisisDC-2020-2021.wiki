@@ -39,6 +39,16 @@ In this session we will introduce the basic concepts and building blocks of Geog
 
 ### Exercise
 
-1. tba
+Use QGIS to model the visibility from cultural heritage sites and export a map (as a .jpg or .pdf) showing your results. Read these instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the GRASS 7 r.viewshed function in QGIS 3.10 to calculate the binary viewshed for select points. We will then experiment with different visualization options for making a map.
+
+**Software**
+
+Download and install [QGIS version 3.10 (long-term release)](https://qgis.org/en/site/forusers/download.html). Next, install the QuickMapServices plugin (see video tutorial for instructions on installing the plugin).
+
+**Data**
+
+You will need two datasets for this exercise: (1) a point shapefile containing at least three places, and (2) an elevation raster that covers the same extent as your shapefile.
+* Option 1: Download the [example dataset - link TBD], which contains the point locations of three early modern fortresses in the southern Peloponnese. If you need an application to unzip a compressed file, you can download the free [7-zip tool](https://www.7-zip.org).
+* Option 2: You are welcome to use your own point data from a related exercise or project. Make sure the point data is converted to shapefile format so that it can be used in QGIS. You will also need to download an elevation raster for the area where you will calculate the viewsheds. One free source is 30-meter resolution SRTM data, which you can search for using the [USGS Earth Explorer Tool](https://earthexplorer.usgs.gov/).
 
 ([If you have any technical problems with this exercise, you may ask for help in this forum thread](…))
