@@ -15,8 +15,9 @@ In this class we will introduce historical gazetteers, and discuss their scope, 
 
 ### Seminar readings
 
-[For discussion in this thread](…)
+[For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/25)
 
+* Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
 * Rainer Simon, Valeria Vitale, et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 
 ### Further Reading
@@ -28,7 +29,6 @@ In this class we will introduce historical gazetteers, and discuss their scope, 
 * Hugh A. Cayless (2019). "Sustaining Linked Ancient World Data." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Available: https://doi.org/10.1515/9783110599572-004
 * Tom Elliott and Sean Gillies (2009). "Digital Geography and Classics." _Digital Humanities Quarterly_ 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html
 * Goodchild, M.F., & Hill, L.L. (2008). "Introduction to digital gazetteer research." _International Journal of Geographical Information Science_ 22(10), 1039-1044. Available: https://www.tandfonline.com/doi/pdf/10.1080/13658810701850497
-* Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
 * Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." _KULA: knowledge creation, dissemination, and preservation studies_ 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
 * Southall, H., Mostern, R., & Berman, M.L. (2011). "On historical gazetteers." _International Journal of Humanities and Arts Computing_ 5(2), 127-145. Available: https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028
 
@@ -40,4 +40,4 @@ In this class we will introduce historical gazetteers, and discuss their scope, 
 
 1. tba
 
-([If you have any technical problems with this exercise, you may ask for help in this forum thread](…))
+([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/26))
