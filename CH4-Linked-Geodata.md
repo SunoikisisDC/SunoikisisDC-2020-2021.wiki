@@ -17,13 +17,14 @@ In this class we will introduce historical gazetteers, and discuss their scope, 
 
 [For discussion in this thread](…)
 
-* (Two open access titles will be chosen from the list below. Please add suggestions below, not here.)
+* Rainer Simon, Valeria Vitale, et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 
 ### Further Reading
 
 * Berman, M.L., Åhlfeldt, J., & Wick, M. (2012). Historical Gazetteer System Integration: CHGIS, Regnum Francorum, and GeoNames. 2016-12-10. Available: https://pdfs.semanticscholar.org/53a1/9e3be077ca259e78947f6ebdba7bf7715dd2.pdf
 * Berners-Lee, Tim, *Linked Data*, 2006. (available: https://www.w3.org/DesignIssues/LinkedData.html
 * Blaney, Jonathan, "Introduction to the Principles of Linked Open Data." In *The Programming Historian* (2017). Available: https://programminghistorian.org/lessons/intro-to-linked-data
+* _EuropeanaTech_ Issue 12: Pelagios. Available: https://pro.europeana.eu/page/issue-12-pelagios
 * Hugh A. Cayless (2019). "Sustaining Linked Ancient World Data." In M. Berti (ed.), _Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution_. De Gruyter. Available: https://doi.org/10.1515/9783110599572-004
 * Tom Elliott and Sean Gillies (2009). "Digital Geography and Classics." _Digital Humanities Quarterly_ 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html
 * Goodchild, M.F., & Hill, L.L. (2008). "Introduction to digital gazetteer research." _International Journal of Geographical Information Science_ 22(10), 1039-1044. Available: https://www.tandfonline.com/doi/pdf/10.1080/13658810701850497
