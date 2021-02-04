@@ -7,7 +7,7 @@ Convenors: Effie Kapsalis (Smithsonian), Evelin Heidel/Scann (Creative Commons),
 
 YouTube link: https://youtu.be/vaBHyV1mJ64
 
-Slides: [Scann's slides](https://www.canva.com/design/DAEVHTrhkBE/HxRwj5UiAxGDROvvE03ymQ/view)
+Slides: [Scann's slides](https://www.canva.com/design/DAEVHTrhkBE/HxRwj5UiAxGDROvvE03ymQ/view); [Effie's slides](https://docs.google.com/presentation/d/1m-eYOZOQvKTjDfpZjzMXqZnZEMbuPrvRdRZTz4MS3mw/present)
 
 ### Session outline
 
