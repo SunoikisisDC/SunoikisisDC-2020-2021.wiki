@@ -15,7 +15,7 @@ In this session we will introduce the basic concepts and building blocks of Geog
 
 ### Seminar readings
 
-[For discussion in this thread](…)
+[For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/29)
 
 * Seifried, R.M. and C.A.M. Gardner. 2019. "Reconstructing historical journeys with least-cost analysis: Colonel William Leake in the Mani Peninsula, Greece." _Journal of Archaeological Science: Reports_ 24:391-411. Pre-print available: https://works.bepress.com/rebecca-seifried/11/
 * Turchetto, J. and G. Salemi. 2017. “Hide and Seek. Roads, Lookouts and Directional Visibility Cones in Central Anatolia.” _Open Archaeology_ 3:69-82. Available: https://doi.org/10.1515/opar-2017-0004
@@ -50,4 +50,4 @@ You will need two datasets for this exercise: (1) a point shapefile containing a
 * Option 1: Download the [example dataset](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Spring-2021/data/Sunoikisis_Ch6_Data.zip), which contains the point locations of three early modern fortresses in the southern Peloponnese. If you need an application to unzip a compressed file, you can download the free [7-zip tool](https://www.7-zip.org).
 * Option 2: You are welcome to use your own point data from a related exercise or project. Make sure the point data is converted to shapefile format so that it can be used in QGIS. You will also need to download an elevation raster for the area where you will calculate the viewsheds. One free source is 30-meter resolution SRTM data, which you can search for using the [USGS Earth Explorer Tool](https://earthexplorer.usgs.gov/).
 
-([If you have any technical problems with this exercise, you may ask for help in this forum thread](…))
+([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/30))
