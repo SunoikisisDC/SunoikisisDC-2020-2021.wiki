@@ -15,7 +15,7 @@ In this session we will look at issues arising around the preservation and manag
 
 ### Seminar readings
 
-[For discussion in this thread](…)
+[For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/27)
 
 * (Two open access titles will be chosen from the list below. Please add suggestions below, not here.)
 
@@ -46,4 +46,4 @@ In this session we will look at issues arising around the preservation and manag
 
 1. tba
 
-([If you have any technical problems with this exercise, you may ask for help in this forum thread](…))
+([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/28))
