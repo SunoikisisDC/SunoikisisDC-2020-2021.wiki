@@ -3,7 +3,7 @@
 
 Thursday Feb 4, 16:00 UK = 17:00 CET
 
-Convenors: Effie Kapsalis (Smithsonian), Scann (Creative Commons), Andrea Wallace (University of Exeter)
+Convenors: Effie Kapsalis (Smithsonian), Evelin Heidel/Scann (Creative Commons), Andrea Wallace (University of Exeter)
 
 YouTube link: https://youtu.be/vaBHyV1mJ64
 
