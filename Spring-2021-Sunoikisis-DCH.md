@@ -6,7 +6,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 
 1. Thu, Jan 21, 2021 : [3D imaging and scanning](CH1-3D-Imaging) (Gabriel Bodard, Kelly McClinton, Alicia Walsh)
 1. Thu, Jan 28, 2021 : [Community Mapping](CH2-Community-Mapping) (James Morley, Valeria Vitale)
-1. Thu, Feb 4, 2021 : [Wikipedia and cultural knowledge production](CH3-Knowledge-Production) (Effie Kapsalis, Scann, Andrea Wallace)
+1. Thu, Feb 4, 2021 : [Wikipedia and cultural knowledge production](CH3-Knowledge-Production) (Effie Kapsalis, Evelin Heidel, Gabriel Bodard, Andrea Wallace)
 1. Thu, Feb 11, 2021 : [Linked geographical data and web-mapping](CH4-Linked-Geodata) (Anne Chen, Rainer Simon, Valeria Vitale)
 1. Thu, Feb 18, 2021 : [Intangible Cultural Heritage and Indigenous heritage](CH5-Intangible-Cultural-Heritage) (Brigitte Vézina, Majd Al-shihabi, Andrea Wallace)
 1. Thu, Feb 25, 2021 : [Geographic Information Systems](CH6-GIS) (Piraye Hacıgüzeller, Rebecca Seifried)
