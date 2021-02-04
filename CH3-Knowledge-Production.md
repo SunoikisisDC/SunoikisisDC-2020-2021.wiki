@@ -7,7 +7,7 @@ Convenors: Evelin Heidel/Scann (Creative Commons), Effie Kapsalis (Smithsonian),
 
 YouTube link: https://youtu.be/vaBHyV1mJ64
 
-Slides: [Scann's slides](https://www.canva.com/design/DAEVHTrhkBE/HxRwj5UiAxGDROvvE03ymQ/view); [Effie's slides](https://docs.google.com/presentation/d/1m-eYOZOQvKTjDfpZjzMXqZnZEMbuPrvRdRZTz4MS3mw/present) **[Combined PDF](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/03-Knowledge-Production.pdf)**
+Slides: [Scann's slides](https://www.canva.com/design/DAEVHTrhkBE/HxRwj5UiAxGDROvvE03ymQ/view); [Effie's slides](https://docs.google.com/presentation/d/1m-eYOZOQvKTjDfpZjzMXqZnZEMbuPrvRdRZTz4MS3mw/present); **[Combined PDF](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/03-Knowledge-Production.pdf)**
 
 ### Session outline
 
