@@ -44,6 +44,7 @@ barriers to democratic heritage.” _International Journal of Heritage Studies_ 
 * [Tools and editing guides from the WCC](https://en.wikipedia.org/wiki/Wikipedia:Women%27s_Classical_Committee/Tools_and_guides)
 * [Ten simple rules for editing Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Ten_simple_rules_for_editing_Wikipedia)
 * [Wikipedia Training Modules](https://outreachdashboard.wmflabs.org/training/editing-wikipedia)
+* [Intro to Wikimedia ecosystem (SunoikisisDC video)](https://youtu.be/pyGdfmWPy_Y)
 
 ### Exercise
 
