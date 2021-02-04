@@ -7,7 +7,7 @@ Convenors: Effie Kapsalis (Smithsonian), Scann (Creative Commons), Andrea Wallac
 
 YouTube link: https://youtu.be/vaBHyV1mJ64
 
-Slides: tbs
+Slides: [Scann's slides](https://www.canva.com/design/DAEVHTrhkBE/HxRwj5UiAxGDROvvE03ymQ/view)
 
 ### Session outline
 
