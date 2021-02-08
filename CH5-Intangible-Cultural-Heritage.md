@@ -40,7 +40,9 @@ In this session we will look at complexities arising around the preservation and
 
 * [Nomad](https://nomad-project.co.uk/)
 * [Palestine Open Maps](https://palopenmaps.org/)
-* [Mukurtu] (https://mukurtu.org/)
+* [Mukurtu](https://mukurtu.org/)
+* [Local Contexts](https://localcontexts.org/)
+* [Enrich](https://www.enrich-hub.org/)
 
 ### Exercise
 
