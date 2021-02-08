@@ -32,6 +32,11 @@ Slides: tbs
 ### Other resources
 
 * [GLAM 3D](https://glam3d.org/) – best practices for 3D Open Access programs at GLAM institutions
+* [Sketchfab Help Center](https://help.sketchfab.com/hc/en-us)
+* [Europeana 3D Task Force & Report](https://pro.europeana.eu/page/issue-14-3d)
+* [Cultural Heritage 3D in the wider 3D Landscape](https://docs.google.com/presentation/d/e/2PACX-1vQYisKj7YGhIR_n7hmr1IPSGnZB8SPysbsIr5uCNht9SVrWSLbuGAlGioOIW5DcwsS67bGSmXf_TmKC/pub) (Thomas Flynn)
+* [Sketchfab Cultural Heritage User Survey 2019 Results ](https://docs.google.com/presentation/d/e/2PACX-1vTSD53S1m8KyqTiM-k-lIRc_oIw8khr075oCWmyu58g-m5BIgLMrq78ZvWyiLiR9M7p3at2xg0yxK96/pub) (Thomas Flynn)
+* [Institutional Barriers to Open Access](https://docs.google.com/document/d/e/2PACX-1vQ4ZBF-xedFQmKGXZWfYCkPiiDmNtlo6yhO2GIxxTjkPlPBB_QnPPKMY80vfafTPyLLmDB2yAqlQ3Kp/pub) (Thomas Flynn)
 
 ### Exercise
 
