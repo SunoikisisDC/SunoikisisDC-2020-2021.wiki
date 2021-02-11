@@ -7,7 +7,7 @@ Convenors: Anne Chen (Yale), Rainer Simon (Austrian Institute of Technology), Va
 
 YouTube link: https://youtu.be/NLDrQ7-av4Y
 
-Slides: tbs
+Slides: [Combined PDF](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/04-Linked-Geodata.pdf)
 
 ### Session outline
 
