@@ -17,6 +17,7 @@ In this session we will look at complexities arising around the preservation and
 
 [For discussion in this thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/27)
 
+* Kimberly Christen, Alex Merril & Michael Wynne. 2017. “A Community of Relations: Mukurtu Hubs and Spokes.” _D-Lib Magazine_ 23.5/6, Available: https://doi.org/10.1045/may2017-christen 
 * Brigitte Vézina. 2020. “Ensuring Respect for Indigenous Cultures: A Moral Rights Approach.” _CIGI Papers_ No. 243 (May 2020). Available: https://www.cigionline.org/sites/default/files/documents/vezina-paper_1.pdf
 
 ### Further Reading
@@ -30,7 +31,6 @@ In this session we will look at complexities arising around the preservation and
 * Kathy Bowrey. 2016. “Speaking of Us, About Us and for Us: Telling Stories About Aboriginal Peoples from the Archives.” _Law and History_ 3. Available: https://papers.ssrn.com/abstract=2972438 
 * Mira Burri. 2009. “Digital Technologies and Traditional Cultural Expressions: A Positive Look at a Difficult Relationship.” _International Journal of Cultural Property_ 17.1, 1-31. Available: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1487488 
 * Kimberly A. Christen. 2012. “Does Information Really Want to be Free? Indigenous Knowledge Systems and the Question of Openness.” _International Journal of Communication_ 6, 2870–2893. Available: https://ijoc.org/index.php/ijoc/article/view/1618 
-* Kimberly Christen, Alex Merril & Michael Wynne. 2017. “A Community of Relations: Mukurtu Hubs and Spokes.” _D-Lib Magazine_ 23.5/6, Available: https://doi.org/10.1045/may2017-christen 
 * Global Indigenous Data Alliance. _CARE Principles of Indigenous Data Governance_. Available: https://www.gida-global.org/care
 * Terri Janke. 2020. “First Steps: Engaging with First People’s Cultural Expression and Knowledge.” Conference Paper. _ADA Forum_. Available: https://youtu.be/nR6Zzo2uLMc
 * Brigitte Vézina & Alexis Muscat. 2020. “Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies.” _Creative Commons blog_, 8 August 2020. Available: https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/
