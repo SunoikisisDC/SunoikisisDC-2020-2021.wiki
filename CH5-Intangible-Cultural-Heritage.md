@@ -46,6 +46,4 @@ In this session we will look at complexities arising around the preservation and
 
 ### Exercise
 
-1. tba
-
-([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/28))
+* No exercise (Reading Week). But do think about the projects we have shown and discussed, and look in detail at the geographic and name entities, changing names and historical identities, and how these are recorded in digital form.
