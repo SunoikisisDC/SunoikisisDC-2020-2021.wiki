@@ -7,7 +7,7 @@ Convenors: Brigitte Vézina (Creative Commons), Majd Al-shihabi (Palestine Open 
 
 YouTube link: https://youtu.be/Ll9wH5V8yAE
 
-Slides: tbs
+Slides: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/05-Intangible-Cultural-Heritage.pdf)
 
 ### Session outline
 
