@@ -46,7 +46,7 @@ In this session we will look at complexities arising around the preservation and
 
 ### Podcasts
 * [Stuff The British Stole](https://www.abc.net.au/radionational/programs/stuff-the-british-stole/)
-* [99% Invisible: Episode 431, 12 Heads from the Garden of Perfect Brightness](https://99percentinvisible.org/episode/12-heads-from-the-garden-of-perfect-brightness/)
+* [99% Invisible, Episode 431: 12 Heads from the Garden of Perfect Brightness](https://99percentinvisible.org/episode/12-heads-from-the-garden-of-perfect-brightness/)
 
 ### Exercise
 
