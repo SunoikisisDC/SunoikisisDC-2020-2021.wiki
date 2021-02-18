@@ -44,6 +44,10 @@ In this session we will look at complexities arising around the preservation and
 * [Local Contexts](https://localcontexts.org/)
 * [Enrich](https://www.enrich-hub.org/)
 
+### Podcasts
+* [Stuff The British Stole](https://www.abc.net.au/radionational/programs/stuff-the-british-stole/)
+* [99% Invisible: Episode 431, 12 Heads from the Garden of Perfect Brightness](https://99percentinvisible.org/episode/12-heads-from-the-garden-of-perfect-brightness/)
+
 ### Exercise
 
 * No exercise (Reading Week). But do think about the projects we have shown and discussed, and look in detail at the geographic and name entities, changing names and historical identities, and how these are recorded in digital form.
