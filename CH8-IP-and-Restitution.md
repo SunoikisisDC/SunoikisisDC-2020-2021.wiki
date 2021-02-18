@@ -50,8 +50,12 @@ In this session we will look at issues arising from digitisation and open access
 
 ### Other resources
 
-* Indigitization: http://www.indigitization.ca/
-* MCA Chicago’s Coyote initiative  https://mw18.mwconf.org/paper/using-coyote-to-describe-the-world/
+* [Indigitization](http://www.indigitization.ca/) 
+* [MCA Chicago’s Coyote initiative](https://mw18.mwconf.org/paper/using-coyote-to-describe-the-world/)  
+
+### Podcasts
+* [Stuff The British Stole](https://www.abc.net.au/radionational/programs/stuff-the-british-stole/)
+* [99% Invisible, Episode 431: 12 Heads from the Garden of Perfect Brightness](https://99percentinvisible.org/episode/12-heads-from-the-garden-of-perfect-brightness/)
 
 ### Exercise
 
