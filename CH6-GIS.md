@@ -42,7 +42,7 @@ In this session we will introduce the basic concepts and building blocks of Geog
 
 ### Exercise
 
-Use QGIS to model the visibility from cultural heritage sites and export a map (as a .jpg or .pdf) showing your results. Read these instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the [Visibility Analysis plugin](https://www.zoran-cuckovic.from.hr/QGIS-visibility-analysis/) in QGIS 3.10 to calculate the binary viewshed for select points. We will then experiment with different visualization options for making a map.
+Use QGIS to model the visibility from cultural heritage sites and export a map (as a .jpg or .pdf) showing your results. Read these instructions to get ready for the exercise, then follow the specific steps outlined in the video. Specifically, we will be using the [Visibility Analysis plugin](https://www.zoran-cuckovic.from.hr/QGIS-visibility-analysis/) in QGIS to calculate the binary viewshed for select points. We will then experiment with different visualization options for making a map.
 
 **Software**
 
