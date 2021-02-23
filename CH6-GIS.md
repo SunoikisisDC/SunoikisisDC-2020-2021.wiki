@@ -46,7 +46,7 @@ Use QGIS to model the visibility from cultural heritage sites and export a map (
 
 **Software**
 
-Download and install [QGIS version 3.10 (long-term release)](https://qgis.org/en/site/forusers/download.html). Next, install the QuickMapServices and Visibility Analysis plugins (see video tutorial for step-by-step instructions).
+Download and install [QGIS version 3.16 (long-term release)](https://qgis.org/en/site/forusers/download.html). Next, install the QuickMapServices and Visibility Analysis plugins (see video tutorial for step-by-step instructions).
 
 **Data**
 
