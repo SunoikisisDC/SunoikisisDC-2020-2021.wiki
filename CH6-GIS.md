@@ -27,6 +27,7 @@ In this session we will introduce the basic concepts and building blocks of Geog
 * Field, S., C. Heitman, and H. Richards-Rissetto. 2019. “A Least Cost Analysis: Correlative Modeling of the Chaco Regional Road System.” _Journal of Computer Applications in Archaeology_ 2(1):136-150. Available: https://doi.org/10.5334/jcaa.36
 * Gillings, Mark and Wheatley, David W. (2020) GIS-based visibility analysis. In, Gillings, Hacıguzeller and Lock (eds.) _Archaeological Spatial Analysis: a Methodological Guide._ Routledge, pp. 313-332.
 * Gillings, M. 2012. “Landscape Phenomenology, GIS and the Role of Affordance.” _Journal of Archaeological Method and Theory_ 19, 601–611.
+* Güimil-Fariña, A. & Parcero-Oubiña, C. 2015. “‘Dotting the joins’: a non-reconstructive use of Least Cost Paths to approach ancient roads. The case of the Roman roads in the NW Iberian Peninsula.” _Journal of Archaeological Science_, 54, pp. 31-44.
 * Herzog, I. 2020. “Spatial Analysis Based on Cost Functions.” In Gillings, Hacıguzeller and Lock (eds.) _Archaeological Spatial Analysis: a Methodological Guide._ Routledge, pp. 333-358.
 * Knippers, R. 2009. "Introduction: Geometric Aspects of Mapping". Available: https://kartoweb.itc.nl/geometrics/
 * Llobera, M. 2003. “Extending GIS-based visual analysis: the concept of visualscapes.” _International Journal of Geographical Information Science_ 17:1, 25-48.
