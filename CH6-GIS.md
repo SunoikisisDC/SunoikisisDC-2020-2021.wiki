@@ -7,7 +7,7 @@ Convenors: Piraye Hacıgüzeller (University of Antwerp), Rebecca Seifried (Univ
 
 YouTube link: https://youtu.be/VNrPdG4sRgc
 
-Slides: tba
+Slides: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/06-GIS.pdf)
 
 ### Session outline
 
