@@ -40,6 +40,8 @@ In this session we will introduce the basic concepts and building blocks of Geog
 ### Other resources
 
 * [QGIS Tutorials and Tips](https://www.qgistutorials.com/en/) by Ujaval Ghandi
+* [A Gentle Introduction to GIS](https://docs.qgis.org/3.16/en/docs/gentle_gis_introduction/) by the QGIS community
+* [QGIS Training Manual](https://docs.qgis.org/3.16/en/docs/training_manual/) by the QGIS community
 
 ### Exercise
 
