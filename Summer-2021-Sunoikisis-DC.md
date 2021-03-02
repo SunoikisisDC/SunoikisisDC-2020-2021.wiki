@@ -4,21 +4,21 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15-18:45 CET time
 
-1. Thu, April 15, 2021
-2. Thu, April 22, 2021
-3. Thu, April 29, 2021
-4. Thu, May 6, 2021
-5. Thu, May 13, 2021: No class
-6. Thu, May 20, 2021
-7. Thu, May 27, 2021
-8. Thu, June 3, 2021
-9. Thu, June 10, 2021
-10. Thu, June 17, 2021
-11. Thu, June 24, 2021
-12. Thu, July 1, 2021
-13. Thu, July 8, 2021
-14. Thu, July 15, 2021
-15. Thu, July 22, 2021
+1. Thu, April 15, 2021:
+2. Thu, April 22, 2021:
+3. Thu, April 29, 2021:
+4. Thu, May 6, 2021:
+5. Thu, May 13, 2021: NO CLASS
+6. Thu, May 20, 2021:
+7. Thu, May 27, 2021:
+8. Thu, June 3, 2021:
+9. Thu, June 10, 2021:
+10. Thu, June 17, 2021:
+11. Thu, June 24, 2021:
+12. Thu, July 1, 2021:
+13. Thu, July 8, 2021:
+14. Thu, July 15, 2021:
+15. Thu, July 22, 2021:
 
 ***
 
