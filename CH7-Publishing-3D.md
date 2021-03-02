@@ -41,6 +41,10 @@ Intellectual Property Implications of 3D Printing: Executive Summary._ Project R
 
 ### Exercise
 
-1. tba
+1. Create a free account on [Sketchfab](http://sketchfab.com/signup) and look at the uploading, editing, and sharing options at the [Sketchfab Help Center](https://help.sketchfab.com/hc/en-us).
+1. Either: (a) Take a model that you have prepared earlier (e.g. from the [photogrammetry session](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH1-3D-Imaging) at the beginning of term) and upload it to your account space. (b) If you have not already created your own 3D model, find an existing model on Sketchfab that is CC-BY or public domain, and downloadable. You may find these lists of [all public domain (CC0) cultural heritage models](https://sketchfab.com/nebulousflynn/collections/cc0) or [all downloadable cultural heritage models](https://sketchfab.com/search?category=cultural-heritage-history&features=downloadable&type=models) useful.
+   * Note: Files must be max. 50Mb in order to upload them on your free account.
+1. After you have uploaded your model: add at least 2 annotations, and record your reasoning for your licensing choice, whether you made it downloadable or not, and which editing tools you used.
+1. How else can you make your uploaded model useful/accessible to other users? What would you have liked to be able to do that Sketchfab (or the free account) did not let you do?
 
 ([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/32))
