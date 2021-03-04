@@ -28,6 +28,13 @@ Intellectual Property Implications of 3D Printing: Executive Summary._ Project R
 * Diana Burton, Zach Challies & Bernard Guy (2019). "Creative expression through tangible narrative: How 3D printing may complement our pedagogical investigation of heritage." _IEEE: Digital Heritage International Congress 2018_. Available: https://doi.org/10.1109/DigitalHeritage.2018.8810121 (Paywalled)
 * Mona Hess & Stuart Robson, 2013. “Re-engineering Watt: a case study and best practice recommendations for 3D colour laser scans and 3D printing in museum artefact documentation.” Archetype Publications. Available: http://discovery.ucl.ac.uk/1411525/1/23-Lacona-IX-Hess.pdf
 * Hannah Scates Kettler. 2021. “Linked Open Data for 3D Models and Environments.” in _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_ (edd. Bond, Dilley, Horne). _ISAW Papers_ 20. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-5/
+* Mendis D., Nordemann J., et al. 2020. _Intellectual Property Implications of the Development of Industrial 3D Printing_. European Commission. Available: https://op.europa.eu/en/publication-detail/-/publication/e193a586-7f8c-11ea-aea8-01aa75ed71a1
+* Mendis D., Santos-Rutschman A. and Ballardini R. 2020. “3D Printing: How an Emerging Technology May Help Fight a Pandemic.” _IPRInfo_. Available: https://iprinfo.fi/artikkeli/3d-printing-how-an-emerging-technology-may-help-fight-a-pandemic/
+* Mendis D., Santos-Rutschman A. 2020. “3D Printing of Body Parts is coming fast - but regulations are not ready.” _The Conversation_. Available: https://theconversation.com/3d-printing-of-body-parts-is-coming-fast-but-regulations-are-not-ready-128691
+* Mendis D., Lemley M., Rimmer M., 3D Printing and Beyond: Intellectual Property and Regulation (Edward Elgar, 2019)
+* Mendis D. 2018. “In Pursuit of Clarity: The Conundrum of CAD and Copyright.” Seeking Direction Through Case Law. 40(11) _European Intellectual Property Review_, 694-705.
+* Mendis D., and Secchi D. 2015. _A Legal and Empirical Study of 3D Printing Online Platforms and an Analysis of User Behaviour_. London: Intellectual Property Office. Available: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/549045/Study-I.pdf
+* Mendis D., Secchi D and Reeves P. 2015. _A Legal and Empirical Study into the Intellectual Property Implications of 3D Printing_. London: Intellectual Property Office. Available: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/549045/Study-I.pdf
 * David P. Smith. 2016. "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
 
 ### Other resources
