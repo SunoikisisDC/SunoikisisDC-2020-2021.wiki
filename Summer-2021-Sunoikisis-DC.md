@@ -1,6 +1,6 @@
 ## Sunoikisis Digital Classics, Summer 2021 programme
 
-### Convened by Monica Berti (University of Leipzig)
+### Convened by Monica Berti (University of Leipzig) and Gabriel Bodard (Institute of Classica Studies London)
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15-18:45 CET time
 
