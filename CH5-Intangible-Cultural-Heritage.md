@@ -33,6 +33,7 @@ In this session we will look at complexities arising around the preservation and
 * Kimberly A. Christen. 2012. “Does Information Really Want to be Free? Indigenous Knowledge Systems and the Question of Openness.” _International Journal of Communication_ 6, 2870–2893. Available: https://ijoc.org/index.php/ijoc/article/view/1618 
 * Global Indigenous Data Alliance. _CARE Principles of Indigenous Data Governance_. Available: https://www.gida-global.org/care
 * Terri Janke. 2020. “First Steps: Engaging with First People’s Cultural Expression and Knowledge.” Conference Paper. _ADA Forum_. Available: https://youtu.be/nR6Zzo2uLMc
+* Tonia Sutherland & Alyssa Purcell. 2021. “A Weapon and a Tool:Decolonizing Description andEmbracing Redescriptionas Liberatory Archival Praxis.” _The International Journal ofInformation, Diversity, & Inclusion_ 5(1). Available: https://doi.org/10.33137/ijidi.v5i1.34669
 * Brigitte Vézina & Alexis Muscat. 2020. “Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies.” _Creative Commons blog_, 8 August 2020. Available: https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/
 * Alaka Wali. 2018. “Making Room for Native American Voices.” _Field Museum Blog_. Available: https://www.fieldmuseum.org/blog/making-room-native-american-voices
 
