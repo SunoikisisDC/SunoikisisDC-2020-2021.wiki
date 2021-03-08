@@ -17,12 +17,11 @@ In this session we will look at issues arising from digitisation and open access
 
 [For discussion in this thread](…)
 
-* (Two open access titles will be chosen from the list below. Please add suggestions below, not here.)
+* Mathilde Pavis & Andrea Wallace (2019). "Response to the 2018 Sarr-Savoy Report: Statement on Intellectual Property Rights and Open Access relevant to the digitization and restitution of African Cultural Heritage and associated materials." Available: https://zenodo.org/record/2620597
 
 ### Further Reading 
 
 * Felwine Sarr & Bénédicte Savoy (2018). "The Restitution of African Cultural Heritage: Toward a New Relational Ethics." Available: https://restitutionreport2018.com/sarr_savoy_en.pdf
-* Mathilde Pavis & Andrea Wallace (2019). "Response to the 2018 Sarr-Savoy Report: Statement on Intellectual Property Rights and Open Access relevant to the digitization and restitution of African Cultural Heritage and associated materials." Available: https://zenodo.org/record/2620597
 * Andrew Prescott and Lorna Hughes. 2018. “Why Do We Digitize? The Case for Slow Digitization.” _Archive Journal_. Available: http://www.archivejournal.net/essays/why-do-we-digitize-the-case-for-slow-digitization/
 * Saima Akhtar, Morehshin Allahyari, and Roopika Risam. 2020. “Rewind, Repeat, Rehash: History, Materiality and ‘Digital Colonialism.” Panel. Hagop Kevorkian Center for Near Eastern Studies. Available: https://youtu.be/Sd01-DCT79k
 * Hrag Vartanian and Morehshin Allahyari. 2019. “Talking Digital Colonialism with Morehshin Allahyari.” Podcast. _Hyperallergic_ / _Art Movements_. Available: https://hyperallergic.simplecast.com/episodes/digital-colonialism-morehshin-allahyari-d_5WncWg
