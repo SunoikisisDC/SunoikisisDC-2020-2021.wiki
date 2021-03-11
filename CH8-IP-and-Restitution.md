@@ -7,7 +7,7 @@ Convenors: Douglas McCarthy (Europeana), Mathilde Pavis & Andrea Wallace (Exeter
 
 YouTube link: https://youtu.be/O-42R5lK_BI
 
-Slides: tbs
+Slides: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/08-IP-and-Restitution.pdf)
 
 ### Session outline
 
