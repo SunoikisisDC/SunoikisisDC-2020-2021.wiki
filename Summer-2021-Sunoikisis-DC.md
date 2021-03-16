@@ -4,7 +4,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15-18:45 CET time
 
-1. Thu, April 15, 2021:
+1. Thu, April 15, 2021: Monica Berti, Introduction
 2. Thu, April 22, 2021:
 3. Thu, April 29, 2021:
 4. Thu, May 6, 2021:
