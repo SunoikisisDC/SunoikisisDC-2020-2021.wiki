@@ -2,7 +2,7 @@
 
 ### Convened by Monica Berti (University of Leipzig) and Gabriel Bodard (Institute of Classical Studies London)
 
-All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15-18:45 CET time
+All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15-18:45 CEST time
 
 1. Thu, April 15, 2021: Monica Berti, [Introduction](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-1)
 2. Thu, April 22, 2021: [Session 2](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-2)
