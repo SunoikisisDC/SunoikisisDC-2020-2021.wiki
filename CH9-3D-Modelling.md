@@ -37,6 +37,9 @@ This session will begin with a general introduction to 3D modelling and visualis
 
 ### Exercise
 
-1. tba
+1. Download and install [Blender 2.92.0](https://www.blender.org/download/) on your computer. NB: if in doubt check the system requirements, and if necessary install an older version that is guaranteed to work on your machine. The instructions should work more or less as written for versions later than 2.81.
+1. Follow along the tutorial in the video, and using the attached handout where needed, until you are happy with the 3D model of the pot that Vasiliki demostrated for us.
+1. Now try to craft a 3D model of another object, to be sure you are comfortable with the interface. *Easy*: choose another relatively symmetrical pot, and follow the same process. *Harder*: pick an object of your own choosing of which you have a good 2D illustration, and attempt to model that.
+1. Share a link to your result (perhaps even upload it to Sketchfab if you're happy enough with it) and share it with your classmates. Prepare to discuss the process and any issues that occur to you in class. How "automatic" or "objective" is this method of creating a model? How much of your own creativity (in the copyright sense) is involved?
 
 ([If you have any technical problems with this exercise, you may ask for help in this forum thread](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/issues/36))
