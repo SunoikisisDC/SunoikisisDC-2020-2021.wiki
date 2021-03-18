@@ -3,7 +3,7 @@
 
 Thursday April 22, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: Alice Bencivenni and Irene Vagionakis (University of Bologna)
 
 YouTube link: 
 
