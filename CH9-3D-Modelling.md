@@ -7,7 +7,7 @@ Convenors: Vasiliki Lagari (Leiden), Chiara Piccoli (Amsterdam), Alicia Walsh (R
 
 YouTube link: https://youtu.be/eO90Qjfff2Y
 
-Slides: tba
+Slides: [Combined slides (PDF)](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Spring-2021/09-3D-modelling.pdf)
 
 ### Session outline
 
