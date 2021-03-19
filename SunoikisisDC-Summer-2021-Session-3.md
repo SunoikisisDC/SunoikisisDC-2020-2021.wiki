@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 3. Digital Epigraphic Corpora: the example of inscriptions from Israel and Palestine
+## Session 3. Digital Epigraphic Corpora: the example of the inscriptions from Israel and Palestine
 
 Thursday April 29, 17:15-18:45 CEST
 
