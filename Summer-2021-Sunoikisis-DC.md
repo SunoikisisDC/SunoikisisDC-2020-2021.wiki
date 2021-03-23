@@ -9,7 +9,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 3. Thu, April 29, 2021: [Digital Epigraphic Corpora: the example of the inscriptions from Israel and Palestine](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-3), Michael Satlow and Elli Mylonas
 4. Thu, May 6, 2021: [Session 4](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-4)
 5. Thu, May 13, 2021: NO CLASS
-6. Thu, May 20, 2021: [Session 6](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-6)
+6. Thu, May 20, 2021: [Learning and Reading ancient Greek with Pedalion](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-6), Toon van Haal and Alek Keersmaekers
 7. Thu, May 27, 2021: [Session 7](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-7)
 8. Thu, June 3, 2021: [Session 8](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-8)
 9. Thu, June 10, 2021: [Session 9](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-9)
