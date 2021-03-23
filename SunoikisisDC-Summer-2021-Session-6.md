@@ -1,9 +1,9 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 6.
+## Session 6. Learning and Reading ancient Greek with Pedalion
 
 Thursday May 20, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: Toon van Haal and Alek Keersmaekers (University of Leuven)
 
 YouTube link: 
 
