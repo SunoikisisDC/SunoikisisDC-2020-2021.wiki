@@ -3,7 +3,7 @@
 
 Thursday June 17, 17:15-18:45 CEST
 
-Convenors: Elton Barker (Open University, UK), Monica Berti (Leipzig Universität), and Valeria Vitale (British Library)
+Convenors: Elton Barker (Open University, UK), Monica Berti (Universität Leipzig), and Valeria Vitale (British Library)
 
 YouTube link: TBA 
 
