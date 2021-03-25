@@ -1,13 +1,13 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 6.
+## Session 6. Annotating Geographical Data with Recogito
 
 Thursday June 17, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: Elton Barker (Open University, UK), Monica Berti (Leipzig Universität), and Valeria Vitale (British Library)
 
-YouTube link: 
+YouTube link: TBA 
 
-Slides:
+Slides: TBA
 
 ### Session outline
 
