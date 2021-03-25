@@ -13,7 +13,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 7. Thu, May 27, 2021: [Session 7](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-7)
 8. Thu, June 3, 2021: [Session 8](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-8)
 9. Thu, June 10, 2021: [Session 9](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-9)
-10. Thu, June 17, 2021: [Session 10](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-10)
+10. Thu, June 17, 2021: [Annotating Geographical Data with Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-10), Elton Barker, Monica Berti, and Valeria Vitale
 11. Thu, June 24, 2021: [Session 11](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-11)
 12. Thu, July 1, 2021: [Session 12](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-12)
 13. Thu, July 8, 2021: [Session 13](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-13)
