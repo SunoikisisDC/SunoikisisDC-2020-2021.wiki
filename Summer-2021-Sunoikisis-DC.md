@@ -4,16 +4,16 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): Thursdays 17:15-18:45 CEST time
 
-1. Thu, April 15, 2021: Monica Berti, [Introduction](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-1)
-2. Thu, April 22, 2021: [Teaching Epigraphy in a Pandemic](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-2), Alice Bencivenni, Gabriel Bodard, and Irene Vagionakis
-3. Thu, April 29, 2021: [Digital Epigraphic Corpora: the example of the inscriptions from Israel and Palestine](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-3), Michael Satlow and Elli Mylonas
+1. Thu, April 15, 2021: [Introduction](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-1) (Monica Berti)
+2. Thu, April 22, 2021: [Teaching Epigraphy in a Pandemic](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-2) (Alice Bencivenni, Gabriel Bodard, and Irene Vagionakis)
+3. Thu, April 29, 2021: [Digital Epigraphic Corpora: the example of the inscriptions from Israel and Palestine](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-3) (Michael Satlow and Elli Mylonas)
 4. Thu, May 6, 2021: [Session 4](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-4)
 5. Thu, May 13, 2021: NO CLASS
-6. Thu, May 20, 2021: [Learning and Reading ancient Greek with Pedalion](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-6), Toon van Haal and Alek Keersmaekers
+6. Thu, May 20, 2021: [Learning and Reading ancient Greek with Pedalion](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-6) (Toon van Haal and Alek Keersmaekers)
 7. Thu, May 27, 2021: [Session 7](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-7)
 8. Thu, June 3, 2021: [Session 8](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-8)
-9. Thu, June 10, 2021: [Named Entity Recognition and Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-9), Monica Berti and Gabriel Bodard
-10. Thu, June 17, 2021: [Annotating Geographical Data with Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-10), Elton Barker, Monica Berti, and Valeria Vitale
+9. Thu, June 10, 2021: [Named Entity Recognition and Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-9) (Monica Berti and Gabriel Bodard)
+10. Thu, June 17, 2021: [Annotating Geographical Data with Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-10) (Elton Barker, Monica Berti, and Valeria Vitale)
 11. Thu, June 24, 2021: [Session 11](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-11)
 12. Thu, July 1, 2021: [Session 12](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-12)
 13. Thu, July 8, 2021: [Session 13](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-13)
