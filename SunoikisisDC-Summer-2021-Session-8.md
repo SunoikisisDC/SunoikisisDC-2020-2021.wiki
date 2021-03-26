@@ -1,9 +1,9 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 8.
+## Session 8. Trismegistos People
 
 Thursday June 3, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: Yanne Broux (KU Leuven)
 
 YouTube link: 
 
