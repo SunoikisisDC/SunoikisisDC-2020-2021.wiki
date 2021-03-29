@@ -1,1 +1,8 @@
-SunoikisisDC Summer 2021 Session 1
+### Sunoikisis Digital Classics, Summer 2021
+## Session 1. Introduction
+
+Thursday April 14, 17:15-18:45 CEST
+
+Convenors: Monica Berti (University of Leipzig)
+
+YouTube link: 
