@@ -34,5 +34,7 @@ Individual session pages list bibliographies on each topic. For general, introdu
 * _Digital Classics and Ancient History_, edited by Rada Varga. _Studia Universitatis Babeș-Bolyai Digitalia_ 63.2 (2018). Available: http://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/issue/view/5
 * _Crossing Experiences in Digital Epigraphy: From Practice to Discipline_ (2018). Edited by Annamaria De Santis and Irene Rossi. De Gruyter. Available: https://doi.org/10.1515/9783110607208
 * _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_ (2019). Edited by Monica Berti. Age of Access? Grundfragen der Informationsgesellschaft 10. Berlin and Boston: De Gruyter. Available: https://doi.org/10.1515/9783110599572
+* _Digital Classics in der Praxis: Arbeiten mit eAQUA: Eine Einführung mit Beispielen_ (2019). Edited by Jens Wittig and Corina Willkommen. Heidelberg: Propylaeum (Digital Classics Books, Band 2). Available: https://doi.org/10.11588/propylaeum.431
+https://doi.org/10.11588/propylaeum.431
 * Paolo Monella. 2020. _Metodi digitali per l’insegnamento classico e umanistico._ Milan: EDUCatt. Available: https://store.streetlib.com/en/paolo-monella/metodi-digitali-per-linsegnamento-classico-e-umanistico
 * _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_ (2021). Edited by Sarah Bond, Paul Dilley & Ryan Horne. _ISAW Papers_ 20. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20/
