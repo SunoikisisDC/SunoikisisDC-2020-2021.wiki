@@ -16,7 +16,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 10. Thu, June 17, 2021: [Annotating Geographical Data with Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-10) (Elton Barker, Monica Berti, and Valeria Vitale)
 11. Thu, June 24, 2021: [Session 11](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-11)
 12. Thu, July 1, 2021: [The Digital Latin Library](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-12) (Samuel J. Huskey)
-13. Thu, July 8, 2021: [Session 13](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-13)
+13. Thu, July 8, 2021: [eAQUA](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-13) (Corina Willkommen and Jens Wittig)
 14. Thu, July 15, 2021: [Beyond Classics: The Book of the Dead in 3D](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-14) (Rita Lucarelli and Franziska Naether)
 15. Thu, July 22, 2021: [Session 15](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-15)
 
