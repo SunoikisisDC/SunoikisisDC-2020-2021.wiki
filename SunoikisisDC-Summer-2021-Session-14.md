@@ -1,9 +1,9 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 14.
+## Session 14. Beyond Classics: The Book of the Dead in 3D
 
 Thursday July 15, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: Rita Lucarelli (University of California, Berkeley) and Franziska Naether (University of Leipzig)
 
 YouTube link: 
 
@@ -16,5 +16,7 @@ Slides:
 ### Further Reading
 
 ### Other resources
+
+https://3dcoffins.berkeley.edu
 
 ### Exercise
