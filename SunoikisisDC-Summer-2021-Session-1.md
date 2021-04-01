@@ -3,6 +3,6 @@
 
 Thursday April 14, 17:15-18:45 CEST
 
-Convenors: Monica Berti (University of Leipzig)
+Convenors: Monica Berti (University of Leipzig) and Gabriel Bodard (ICS London)
 
 YouTube link: 
