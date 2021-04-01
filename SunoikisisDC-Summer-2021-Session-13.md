@@ -1,9 +1,9 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 13.
+## Session 13. eAQUA
 
 Thursday July 8, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: Corina Willkommen and Jens Wittig (University of Leipzig)
 
 YouTube link: 
 
