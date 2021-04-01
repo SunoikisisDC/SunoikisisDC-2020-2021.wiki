@@ -17,6 +17,6 @@ Slides:
 
 ### Other resources
 
-https://3dcoffins.berkeley.edu
+The Book of the Dead in 3D: https://3dcoffins.berkeley.edu
 
 ### Exercise
