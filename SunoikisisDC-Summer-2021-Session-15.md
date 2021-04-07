@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 15. The Turin Papyrus Online Platform (TPOP)
+## Session 15. Beyond Classics: The Turin Papyrus Online Platform (TPOP)
 
 Thursday July 22, 17:15-18:45 CEST
 
