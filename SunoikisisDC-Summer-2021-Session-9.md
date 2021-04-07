@@ -5,7 +5,7 @@ Thursday June 10, 17:15-18:45 CEST
 
 Convenors: Monica Berti (University of Leipzig) and Gabriel Bodard (ICS London)
 
-YouTube link: 
+YouTube link: https://youtu.be/VYSVaK_cLWs
 
 Slides:
 
