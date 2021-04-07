@@ -5,7 +5,7 @@ Thursday July 8, 17:15-18:45 CEST
 
 Convenors: Corina Willkommen and Jens Wittig (University of Leipzig)
 
-YouTube link: 
+YouTube link: https://youtu.be/9swITI6fJkw
 
 Slides:
 
