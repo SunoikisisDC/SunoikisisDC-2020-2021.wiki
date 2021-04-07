@@ -5,7 +5,7 @@ Thursday May 6, 17:15-18:45 CEST
 
 Convenors:
 
-YouTube link: 
+YouTube link: https://youtu.be/7jvWi_IevC0
 
 Slides:
 
