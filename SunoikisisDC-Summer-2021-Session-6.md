@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 6. Learning and Reading ancient Greek with Pedalion
+## Session 6. Reading and Learning ancient Greek with Pedalion
 
 Thursday May 20, 17:15-18:45 CEST
 
