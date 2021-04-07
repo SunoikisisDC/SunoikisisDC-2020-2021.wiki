@@ -3,7 +3,7 @@
 
 Thursday May 27, 17:15-18:45 CEST
 
-Convenors: 
+Convenors: James Tauber (Eldarion) and Alessandro Vatri (University of Oxford)
 
 YouTube link: 
 
