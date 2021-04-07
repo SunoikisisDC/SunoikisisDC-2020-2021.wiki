@@ -5,7 +5,7 @@ Thursday July 22, 17:15-18:45 CEST
 
 Convenors: Susanne Töpfer (Fondazione Museo delle Antichità Egizie di Torino) and Franziska Naether (University of Leipzig)
 
-YouTube link: 
+YouTube link: https://youtu.be/tkom5WSs6PA
 
 Slides:
 
