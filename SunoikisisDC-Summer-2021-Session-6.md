@@ -17,4 +17,6 @@ Slides:
 
 ### Other resources
 
+http://en.pedalion.org/about
+
 ### Exercise
