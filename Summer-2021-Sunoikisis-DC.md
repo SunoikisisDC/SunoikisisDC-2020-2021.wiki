@@ -10,7 +10,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 4. Thu, May 6, 2021: [Session 4](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-4)
 5. Thu, May 13, 2021: NO CLASS
 6. Thu, May 20, 2021: [Learning and Reading ancient Greek with Pedalion](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-6) (Toon van Haal and Alek Keersmaekers)
-7. Thu, May 27, 2021: [Session 7](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-7) (James Tauber and Alessandro Vatri)
+7. Thu, May 27, 2021: [Reading and Learning ancient Greek with Diorisis and the Scaife Viewer](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-7) (James Tauber and Alessandro Vatri)
 8. Thu, June 3, 2021: [Trismegistos People](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-8) (Yanne Broux)
 9. Thu, June 10, 2021: [Named Entity Recognition and Prosopography](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-9) (Monica Berti and Gabriel Bodard)
 10. Thu, June 17, 2021: [Annotating Geographical Data with Recogito](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-10) (Elton Barker, Monica Berti, and Valeria Vitale)
