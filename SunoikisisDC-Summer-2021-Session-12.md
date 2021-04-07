@@ -5,7 +5,7 @@ Thursday July 1, 17:15-18:45 CEST
 
 Convenors: Samuel J. Huskey (The University of Oklahoma)
 
-YouTube link: 
+YouTube link: https://youtu.be/CL-J-QSj4uA
 
 Slides:
 
