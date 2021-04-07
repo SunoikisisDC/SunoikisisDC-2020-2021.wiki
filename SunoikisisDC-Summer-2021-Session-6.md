@@ -5,7 +5,7 @@ Thursday May 20, 17:15-18:45 CEST
 
 Convenors: Toon van Haal and Alek Keersmaekers (University of Leuven)
 
-YouTube link: 
+YouTube link: https://youtu.be/C4XO0OBu7F0
 
 Slides:
 
