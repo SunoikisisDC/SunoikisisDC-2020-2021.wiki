@@ -5,7 +5,7 @@ Thursday June 3, 17:15-18:45 CEST
 
 Convenors: Yanne Broux (KU Leuven)
 
-YouTube link: 
+YouTube link: https://youtu.be/USguQK71pmY
 
 Slides:
 
