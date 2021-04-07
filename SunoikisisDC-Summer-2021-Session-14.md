@@ -5,7 +5,7 @@ Thursday July 15, 17:15-18:45 CEST
 
 Convenors: Rita Lucarelli (University of California, Berkeley) and Franziska Naether (University of Leipzig)
 
-YouTube link: 
+YouTube link: https://youtu.be/w8td3UJdGmA
 
 Slides:
 
