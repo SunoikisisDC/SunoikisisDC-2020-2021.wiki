@@ -5,7 +5,7 @@ Thursday April 29, 17:15-18:45 CEST
 
 Convenors: Michael Satlow and Elli Mylonas (Brown University)
 
-YouTube link: 
+YouTube link: https://youtu.be/3ntk9m4o6gc
 
 Slides:
 
