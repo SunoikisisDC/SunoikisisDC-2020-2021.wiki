@@ -1,9 +1,9 @@
 ### Sunoikisis Digital Classics, Summer 2021
-## Session 4.
+## Session 4. Linguistic Annotations of Greek and Latin Inscriptions
 
 Thursday May 6, 17:15-18:45 CEST
 
-Convenors:
+Convenors: Francesca Dell'Oro (University of Lausanne)
 
 YouTube link: https://youtu.be/7jvWi_IevC0
 
