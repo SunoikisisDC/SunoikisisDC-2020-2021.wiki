@@ -7,7 +7,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 1. Thu, April 15, 2021: [Introduction](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-1) (Monica Berti and Gabriel Bodard)
 2. Thu, April 22, 2021: [Teaching Epigraphy in a Pandemic](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-2) (Alice Bencivenni, Gabriel Bodard, and Irene Vagionakis)
 3. Thu, April 29, 2021: [Digital Epigraphic Corpora: the example of the inscriptions from Israel and Palestine](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-3) (Michael Satlow and Elli Mylonas)
-4. Thu, May 6, 2021: [TBA](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-4)
+4. Thu, May 6, 2021: [Linguistic Annotations of Greek and Latin Inscriptions](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-4) (Francesca Dell'Oro)
 5. Thu, May 13, 2021: NO CLASS
 6. Thu, May 20, 2021: [Learning and Reading ancient Greek with Pedalion](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-6) (Toon van Haal and Alek Keersmaekers)
 7. Thu, May 27, 2021: [Reading and Learning ancient Greek with Diorisis and the Scaife Viewer](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/SunoikisisDC-Summer-2021-Session-7) (James Tauber and Alessandro Vatri)
