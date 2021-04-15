@@ -7,4 +7,4 @@ Convenors: Monica Berti (University of Leipzig), Gabriel Bodard (ICS London), an
 
 YouTube link: https://youtu.be/XWjyvR4Fnhk
 
-This session is an introduction to Sunoikisis Digital Classics Summer 2021. Convenors present the syllabus of the semester, achievements of Spring 2021 and the partnership with Pelagios. 
+This session is an introduction to Sunoikisis Digital Classics Summer 2021. Convenors present the syllabus of the semester, achievements of Spring 2021, and the partnership with Pelagios Network for pedagogic activities. 
