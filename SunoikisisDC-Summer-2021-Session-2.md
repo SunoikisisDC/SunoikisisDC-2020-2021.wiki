@@ -11,7 +11,7 @@ Slides:
 
 ### Session outline
 
-The session aims at presenting some recent experiences of epigraphy courses taught during the pandemic in the frame of the ICS and DiSCi activities and the ENCODE project. Three main case studies will be analysed: a Master course in Greek Epigraphy; a digital Greek and Latin epigraphy workshop taught in a synchronous way; an EpiDoc workshop taught mainly asynchronous.
+The session aims at presenting some recent experiences of epigraphy courses taught during the pandemic in the frame of the ICS and UniBo activities and the ENCODE project. Three main case studies will be analysed: a Master course in Greek Epigraphy; a digital Greek and Latin epigraphy workshop taught in a synchronous way; an EpiDoc workshop taught mainly asynchronous.
 
 ### Seminar readings
 
