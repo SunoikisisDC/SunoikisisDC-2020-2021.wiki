@@ -26,6 +26,8 @@ Gabriel Bodard and Polina Yordanova. 2020. “Publication, Testing and Visualiza
 
 ### Other resources
 
+Greek Epigraphy master course programme at the University of Bologna, academic year 2020/2021: https://www.unibo.it/en/teaching/course-unit-catalogue/course-unit/2020/392137
+
 ENCODE project conference and Digital Greek and Latin Epigraphy workshop, January 25-29, 2021, Bologna: https://site.unibo.it/encode/en/agenda/epidoc-workshop
 
 London and Bologna Online EpiDoc Workshop , April 12-16, 2021: https://github.com/EpiDoc/Tutorials/wiki/London-Bologna-April-2021
