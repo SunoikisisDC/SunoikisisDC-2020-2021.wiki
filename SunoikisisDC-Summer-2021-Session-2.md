@@ -21,6 +21,14 @@ Dee, S, Foradi, M and Šarić, F. 2016. "Learning By Doing: Learning to Implemen
 
 ### Further Reading
 
+Gabriel Bodard and Polina Yordanova. 2020. “Publication, Testing and Visualization with EFES: A tool for all stages of the EpiDoc editing process.” _Studia Digitalia Universitatis Babeș-Bolyai_ 65.1 (2020), pp. 17–35. Available: [https://doi.org/10.24193/subbdigitalia.2020.1.02](https://doi.org/10.24193/subbdigitalia.2020.1.02).
+
+
 ### Other resources
+
+ENCODE project conference and Digital Greek and Latin Epigraphy workshop, January 25-29, 2021, Bologna: https://site.unibo.it/encode/en/agenda/epidoc-workshop
+
+London and Bologna Online EpiDoc Workshop , April 12-16, 2021: https://github.com/EpiDoc/Tutorials/wiki/London-Bologna-April-2021
+
 
 ### Exercise
