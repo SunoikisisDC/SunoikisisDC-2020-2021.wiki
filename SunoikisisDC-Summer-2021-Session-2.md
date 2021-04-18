@@ -32,5 +32,7 @@ ENCODE project conference and Digital Greek and Latin Epigraphy workshop, Januar
 
 London and Bologna Online EpiDoc Workshop , April 12-16, 2021: https://github.com/EpiDoc/Tutorials/wiki/London-Bologna-April-2021
 
+EpiDoc Workshops: https://wiki.digitalclassicist.org/EpiDoc_Workshops
+
 
 ### Exercise
