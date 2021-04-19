@@ -34,5 +34,13 @@ The session aims at presenting some recent experiences of epigraphy courses taug
 
 * EpiDoc Workshops: https://wiki.digitalclassicist.org/EpiDoc_Workshops
 
+* EpiDoc Guidelines: https://epidoc.stoa.org/gl/latest/
+
 
 ### Exercise
+
+Using [Sublime Text Editor](https://www.sublimetext.com/) or [Atom Editor](https://atom.io/), create EpiDoc files for a couple of inscriptions of your choice. Use the [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/) and the [EpiDoc Tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials) to learn how. Encode as much of the descriptive and historical metadata as possible, and mark up the ancient text using the Leiden-to-Epidoc equivalencies. Use a copy of the [EpiDoc XML Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml) to start each new text.
+   * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/) or [IRCyr](https://ircyr2020.inslib.kcl.ac.uk/en/).
+   * Possible sources of the texts:
+     * Greek inscriptions: [AIUK collections on AIO](https://www.atticinscriptions.com/browse/bysource/), [PHI](https://inscriptions.packhum.org/). Suggestions: [AIUK 2 no. 5](https://www.atticinscriptions.com/inscription/AIUK2/5?text_type=greek), [AIUK 2 no. 8](https://www.atticinscriptions.com/inscription/AIUK2/8?text_type=greek), [PH2302](https://inscriptions.packhum.org/text/2302), [PH334064](https://inscriptions.packhum.org/text/334064).
+     * Latin inscriptions: [EDR](http://www.edr-edr.it/), [RIB](https://romaninscriptionsofbritain.org/). Suggestions: [EDR000014](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?id_nr=EDR000014), [EDR000015](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR000015), [RIB 2062](https://romaninscriptionsofbritain.org/inscriptions/2062), [Tab.Vindol. 893](https://romaninscriptionsofbritain.org/inscriptions/TabVindol893).
