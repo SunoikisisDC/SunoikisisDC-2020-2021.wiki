@@ -17,4 +17,6 @@ Slides:
 
 ### Other resources
 
+IIP Inscriptions of Israel/Palestine: https://library.brown.edu/iip/index/
+
 ### Exercise
