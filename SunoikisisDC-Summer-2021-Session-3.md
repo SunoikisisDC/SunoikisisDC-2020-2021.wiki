@@ -21,13 +21,13 @@ This session will introduce you to a digital corpus of inscriptions from the are
  
 ### Seminar readings
 
-* An article describing the project should be forthcoming in _Jewish Studies Quarterly_.  In the interim, though, you can read a non-copyedited version [https://www.dropbox.com/s/rxzkdmd85cog9jv/IIPData.txt?dl=0](here).  Note that the figures are at the end.
+* An article describing the project should be forthcoming in _Jewish Studies Quarterly_.  In the interim, though, you can read a non-copyedited version [here](https://www.dropbox.com/s/rxzkdmd85cog9jv/IIPData.txt?dl=0).  Note that the figures are at the end.
 
 ### Further Reading
 
-* This presentation assumes that you attended the last session, available [https://www.youtube.com/watch?v=zerKTMN3FCo](here), and are thus familiar with EpiDoc and the general issues of digital epigraphy.
-* Our corpus collects rather than re-edits inscriptions.  We get our data from print publications.  If you have never read the publication of an inscription, see if you can find one that would fit the criteria for inclusion in our database.  ([https://www.dropbox.com/s/duzd5qwdl5m2d9u/InscribedWeight.pdf?dl=0](Here) is one random example.)  
-* Nearly all published inscriptions use some version of the "Leiden Convention" for transcription.  Familiarize yourself with these markings [https://www.dropbox.com/s/7vfxqo6fc8v880e/Leiden.pdf?dl=0](here).
+* This presentation assumes that you attended the last session, available [here](https://www.youtube.com/watch?v=zerKTMN3FCo), and are thus familiar with EpiDoc and the general issues of digital epigraphy.
+* Our corpus collects rather than re-edits inscriptions.  We get our data from print publications.  If you have never read the publication of an inscription, see if you can find one that would fit the criteria for inclusion in our database.  [Here](https://www.dropbox.com/s/duzd5qwdl5m2d9u/InscribedWeight.pdf?dl=0) is one random example.)  
+* Nearly all published inscriptions use some version of the "Leiden Convention" for transcription.  Familiarize yourself with these markings [here](https://www.dropbox.com/s/7vfxqo6fc8v880e/Leiden.pdf?dl=0).
 
 
 ### Other resources
@@ -35,3 +35,11 @@ This session will introduce you to a digital corpus of inscriptions from the are
 IIP Inscriptions of Israel/Palestine: https://library.brown.edu/iip/index/
 
 ### Exercise
+
+Use the IIP database to find:
+* All Greek, Christian inscriptions from Jerusalem.  How many did you find?
+* All inscriptions from Jaffa that mention the name Simon.  How many did you find?
+* All Christian inscriptions that mention the term "one God".  How many are there?  Does capitalization matter?
+* There are six Latin funerary inscriptions in the database.  Click into the one commemorating Publius Oppius.  You may want to print this page out or open another browser window and navigate to the same page.  Now click "View XML."  Compare the data you find in the XML file to the way that it is displayed.  Pay special attention to the <div type="edition"...> element.  
+* Find any inscription in the database that interests you.  Starting (but not ending with!) the bibliography, see if you can do a little research about it.  What is, or could be, its significance?  Look at the "Stories" section of the Website and read a story or two to get an idea of how to think like this.
+* Look at the map, on the search page.  Change your search criteria and see how they cluster.  Can you find any interesting clusters?
