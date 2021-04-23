@@ -7,7 +7,7 @@ Convenors: Alice Bencivenni (University of Bologna), Gabriel Bodard (ICS London)
 
 YouTube link: https://youtu.be/zerKTMN3FCo
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session2_slides.pdf)
 
 ### Session outline
 
