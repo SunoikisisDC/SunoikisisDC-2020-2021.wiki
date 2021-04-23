@@ -26,7 +26,7 @@ This session will introduce you to a digital corpus of inscriptions from the are
 ### Further Reading
 
 * This presentation assumes that you attended the last session, available [here](https://www.youtube.com/watch?v=zerKTMN3FCo), and are thus familiar with EpiDoc and the general issues of digital epigraphy.
-* Our corpus collects rather than re-edits inscriptions.  We get our data from print publications.  If you have never read the publication of an inscription, see if you can find one that would fit the criteria for inclusion in our database.  [Here](https://www.dropbox.com/s/duzd5qwdl5m2d9u/InscribedWeight.pdf?dl=0) is one random example.)  
+* Our corpus collects rather than re-edits inscriptions.  We get our data from print publications. If you have never read the publication of an inscription, see if you can find one that would fit the criteria for inclusion in our database. Here is one random example: Kloner, Amos, Alla Kushnir-Stein, and Hava Korzakova. "An Inscribed Palestinian Weight Mentioning the Emperor Claudius." _Israel Exploration Journal_ 58, no. 2 (2008): 195-98. http://www.jstor.org/stable/27927204. Available [here](https://www.dropbox.com/s/duzd5qwdl5m2d9u/InscribedWeight.pdf?dl=0).
 * Nearly all published inscriptions use some version of the "Leiden Convention" for transcription.  Familiarize yourself with these markings [here](https://www.dropbox.com/s/7vfxqo6fc8v880e/Leiden.pdf?dl=0).
 
 
