@@ -40,6 +40,7 @@ Use the IIP database to find:
 * All Greek, Christian inscriptions from Jerusalem.  How many did you find?
 * All inscriptions from Jaffa that mention the name Simon.  How many did you find?
 * All Christian inscriptions that mention the term "one God".  How many are there?  Does capitalization matter?
+* How many synagogue inscriptions in Aramaic can you find?  For a nice example of one click into NARR0007, and look at the picture as well (double click on it to leave it).
 * There are six Latin funerary inscriptions in the database.  Click into the one commemorating Publius Oppius.  You may want to print this page out or open another browser window and navigate to the same page.  Now click "View XML."  Compare the data you find in the XML file to the way that it is displayed.  Pay special attention to the <div type="edition"...> element.  
 * Find any inscription in the database that interests you.  Starting (but not ending with!) the bibliography, see if you can do a little research about it.  What is, or could be, its significance?  Look at the "Stories" section of the Website and read a story or two to get an idea of how to think like this.
 * Look at the map, on the search page.  Change your search criteria and see how they cluster.  Can you find any interesting clusters?
