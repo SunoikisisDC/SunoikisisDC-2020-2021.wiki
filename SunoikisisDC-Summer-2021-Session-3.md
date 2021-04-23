@@ -21,7 +21,7 @@ This session will introduce you to a digital corpus of inscriptions from the are
  
 ### Seminar readings
 
-* An article describing the project should be forthcoming in _Jewish Studies Quarterly_.  In the interim, though, you can read a non-copyedited version [here](https://www.dropbox.com/s/rxzkdmd85cog9jv/IIPData.txt?dl=0).  Note that the figures are at the end.
+* An article describing the project should be forthcoming in _Jewish Studies Quarterly_.  In the interim, though, you can read a non-copyedited version [here](https://www.dropbox.com/scl/fi/38pw0i4r6ueercxy85fmf/IIPDHRev.docx?dl=0&rlkey=lwtt5fbxprvfb0h58eq5gv3ie).  Note that the figures are at the end.
 
 ### Further Reading
 
