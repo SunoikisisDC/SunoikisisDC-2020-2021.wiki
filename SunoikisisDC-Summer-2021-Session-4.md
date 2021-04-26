@@ -3,7 +3,7 @@
 
 Thursday May 6, 17:15-18:45 CEST
 
-Convenors: Francesca Dell'Oro (University of Lausanne)
+Convenors: Francesca Dell'Oro (University of Neuchâtel)
 
 YouTube link: https://youtu.be/7jvWi_IevC0
 
