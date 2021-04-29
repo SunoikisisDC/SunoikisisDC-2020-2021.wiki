@@ -16,7 +16,7 @@ The theme of this session is linguistic annotation of inscriptions from parts of
 3. Exploring an annotated inscriptional corpus. 
 
 ### Seminar readings
-F. Dell’Oro & G.G.A. Celano, 'Epigraphic treebanks : some considerations from a work in progress', FirstDrafts@Classics – Harvard’s CHS, 2019: https://chs.harvard.edu/wp-content/uploads/2020/11/DellOroCelano_4.pdf 
+F. Dell’Oro & G.G.A. Celano, 'Epigraphic treebanks : some considerations from a work in progress', FirstDrafts@Classics – Harvard’s CHS, 2019: https://chs.harvard.edu/wp-content/uploads/2020/11/DellOroCelano_4.pdf
 I. De Felice, G. Marotta & M. Donati, “CLaSSES: a New Digital Resource for Latin Epigraphy”, IJCoL [Online], 1-1 | 2015. URL: http://journals.openedition.org/ijcol/331 ; DOI: https://doi.org/10.4000/ijcol.331
 
 ### Further Reading
