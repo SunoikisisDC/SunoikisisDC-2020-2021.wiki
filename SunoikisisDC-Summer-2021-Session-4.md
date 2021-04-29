@@ -22,9 +22,9 @@ The theme of this session is linguistic annotation of inscriptions from parts of
 ### Further Reading
 * M. Berti (dir.), Digital Marmor Parium:  http://www.digitalmarmorparium.org/
 * F. Dell’Oro, What Role for Inscriptions in the Study of Syntax and Syntactic Change in the Old Indo-European Languages? The Pros and Cons of an Integration of Epigraphic Corpora, in C. Viti, Perspectives on Historical Syntax, Amsterdam, Benjamins 2015: 271–289. https://doi.org/10.1075/slcs.169.11del
-https://www.academia.edu/13253650/What_Role_for_Inscriptions_in_the_Study_of_Syntax_and_Syntactic_Change_in_the_Old_Indo_European_Languages_The_Pros_and_Cons_of_an_Integration_of_Epigraphic_Corpora (in attachment)
+https://www.academia.edu/13253650/What_Role_for_Inscriptions_in_the_Study_of_Syntax_and_Syntactic_Change_in_the_Old_Indo_European_Languages_The_Pros_and_Cons_of_an_Integration_of_Epigraphic_Corpora
 
 ### Other resources
 
 ### Exercise
-Try to annotate an inscription in Arethusa and to interpret the semantic/pragmatic value of the modal markers in it. A selection of inscriptions will follow soon. 
+Try to annotate an inscription in Arethusa and then to analyse the semantic/pragmatic value of the modal markers in it. A selection of inscriptions will follow soon. 
