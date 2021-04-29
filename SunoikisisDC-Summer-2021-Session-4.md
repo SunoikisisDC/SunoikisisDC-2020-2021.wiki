@@ -20,7 +20,7 @@ The theme of this session is linguistic annotation of inscriptions from parts of
 * I. De Felice, G. Marotta & M. Donati, “CLaSSES: a New Digital Resource for Latin Epigraphy”, IJCoL [Online], 1-1 | 2015. DOI: https://doi.org/10.4000/ijcol.331
 
 ### Further Reading
-* Digital Marmor Parium:  http://www.digitalmarmorparium.org/
+* M. Berti (dir.), Digital Marmor Parium:  http://www.digitalmarmorparium.org/
 * F. Dell’Oro, What Role for Inscriptions in the Study of Syntax and Syntactic Change in the Old Indo-European Languages? The Pros and Cons of an Integration of Epigraphic Corpora, in C. Viti, Perspectives on Historical Syntax, Amsterdam, Benjamins 2015: 271–289. https://doi.org/10.1075/slcs.169.11del
 https://www.academia.edu/13253650/What_Role_for_Inscriptions_in_the_Study_of_Syntax_and_Syntactic_Change_in_the_Old_Indo_European_Languages_The_Pros_and_Cons_of_an_Integration_of_Epigraphic_Corpora (in attachment)
 
