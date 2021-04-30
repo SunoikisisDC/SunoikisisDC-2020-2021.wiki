@@ -7,7 +7,7 @@ Convenors: Michael Satlow and Elli Mylonas (Brown University)
 
 YouTube link: https://youtu.be/3ntk9m4o6gc
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session3_slides.pdf)
 
 ### Session outline
 
