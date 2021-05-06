@@ -22,7 +22,7 @@ The theme of this session is linguistic annotation of inscriptions from parts of
 ### Further Reading
 * M. Berti (dir.), _Digital Marmor Parium_:  http://www.digitalmarmorparium.org/
 * [F. Dell’Oro, "What Role for Inscriptions in the Study of Syntax and Syntactic Change in the Old Indo-European Languages? The Pros and Cons of an Integration of Epigraphic Corpora", in C. Viti, _Perspectives on Historical Syntax_, Amsterdam, Benjamins 2015: 271–289](https://www.academia.edu/13253650/What_Role_for_Inscriptions_in_the_Study_of_Syntax_and_Syntactic_Change_in_the_Old_Indo_European_Languages_The_Pros_and_Cons_of_an_Integration_of_Epigraphic_Corpora). https://doi.org/10.1075/slcs.169.11del
-
+* [Introduction to Treebanking and Arethusa](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-6-Treebanking-1) by Polina Yordanova and Vanessa Gorman (SunoikisisDC 2020)
 
 ### Other resources
 
