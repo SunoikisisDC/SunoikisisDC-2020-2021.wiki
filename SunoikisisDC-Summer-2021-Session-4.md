@@ -29,4 +29,4 @@ The theme of this session is linguistic annotation of inscriptions from parts of
 ### Exercise
 Try to find the lexical modal marker the inscription EDR 150769 and then to annotate the sentence containing it in [Arethusa](https://www.perseids.org/tools/arethusa/app/#/) and in the Inception Demo](https://morbo.ukp.informatik.tu-darmstadt.de/demo). To annotate the modal passage upload the zip file in the [Inception Demo](https://morbo.ukp.informatik.tu-darmstadt.de/demo). 
 
-EDR 150869: https://github.com/WoPoss-project/EDR_150769 (.txt file, .xml file, .zip file)
+EDR 150769: https://github.com/WoPoss-project/EDR_150769 (.txt file, .xml file, .zip file)
