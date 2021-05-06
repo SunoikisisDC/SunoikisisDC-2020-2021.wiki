@@ -7,7 +7,7 @@ Convenors: Francesca Dell'Oro (University of Neuchâtel)
 
 YouTube link: https://youtu.be/7jvWi_IevC0
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session4_slides.pdf)
 
 ### Session outline 
 The theme of this session is linguistic annotation of inscriptions from parts of speech to semantics/pragmatics. The session consists of three main parts, illustrating two ways of annotating inscriptions from a linguistic point of view – i.e. manually and automatically – and how a linguistically annotated corpus can be explored. 
