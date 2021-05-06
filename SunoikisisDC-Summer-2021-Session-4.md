@@ -10,10 +10,9 @@ YouTube link: https://youtu.be/7jvWi_IevC0
 Slides:
 
 ### Session outline 
-The theme of this session is linguistic annotation of inscriptions from parts of speech to semantics/pragmatics. The session consists of three main parts, illustrating two ways of annotating inscriptions from a linguistic point of view – i.e. manually and automatically – and how the linguistic data of an annotated inscriptional corpus can be searched and explored. 
+The theme of this session is linguistic annotation of inscriptions from parts of speech to semantics/pragmatics. The session consists of two main parts, illustrating two ways of annotating inscriptions from a linguistic point of view – i.e. manually and automatically. 
 1. The _Euboean inscriptions of Sicily_ treebank; 
 2. The WoPoss modality annotation model applied to inscriptions; 
-3. Exploring an annotated inscriptional corpus. 
 
 ### Seminar readings
 * F. Dell’Oro & G.G.A. Celano, "Epigraphic treebanks : some considerations from a work in progress", FirstDrafts@Classics – Harvard’s CHS, 2019: https://chs.harvard.edu/wp-content/uploads/2020/11/DellOroCelano_4.pdf
