@@ -27,6 +27,6 @@ The theme of this session is linguistic annotation of inscriptions from parts of
 ### Other resources
 
 ### Exercise
-Try to annotate the inscription EDR 150769 in [Arethusa](https://www.perseids.org/tools/arethusa/app/#/) and then to analyse the semantic/pragmatic value of the modal markers in it. To annotate the modal passage upload the zip file in the [Inception Demo](https://morbo.ukp.informatik.tu-darmstadt.de/demo). 
+Try to find the lexical modal marker the inscription EDR 150769 and then to annotate the sentence containing it in [Arethusa](https://www.perseids.org/tools/arethusa/app/#/) and in the Inception Demo](https://morbo.ukp.informatik.tu-darmstadt.de/demo). To annotate the modal passage upload the zip file in the [Inception Demo](https://morbo.ukp.informatik.tu-darmstadt.de/demo). 
 
 EDR 150869: https://github.com/WoPoss-project/EDR_150769 (.txt file, .xml file, .zip file)
