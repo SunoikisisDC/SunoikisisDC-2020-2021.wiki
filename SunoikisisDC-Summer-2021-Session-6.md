@@ -24,6 +24,7 @@ We will subsequently go through "trees", "words", "grammar", "training" and we'l
 ### Other resources
 
 http://www.pedalion.be/
+
 http://en.pedalion.org/about
 
 ### Exercise
