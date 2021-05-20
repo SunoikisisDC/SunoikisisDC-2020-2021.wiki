@@ -7,8 +7,6 @@ Convenors: Toon van Haal, Alek Keersmaekers, and Arnoud Wils (University of Leuv
 
 YouTube link: https://youtu.be/C4XO0OBu7F0
 
-Slides:
-
 ### Session outline
 
 The first presentation of the new Pedalion website (a preview!).
