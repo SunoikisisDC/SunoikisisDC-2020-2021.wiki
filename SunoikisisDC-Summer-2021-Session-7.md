@@ -10,6 +10,7 @@ YouTube link: https://youtu.be/SbLzGykFLnE
 Slides:
 
 ### Session outline
+In the first part of this session, the Diorisis Corpus and Diorisis Search will be presented. We will look at some of the ways in which these tools can be used both for self-study and in the classroom. In particular, the demonstration will cover the search engine, the parser, and the teaching tools.
 
 ### Seminar readings
 
