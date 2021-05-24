@@ -13,6 +13,8 @@ Slides:
 In the first part of this session, the Diorisis Corpus and Diorisis Search will be presented. We will look at some of the ways in which these tools can be used both for self-study and in the classroom. In particular, the demonstration will cover the search engine, the parser, and the teaching tools.
 
 ### Seminar readings
+* Vatri, A., & McGillivray, B. (2020). Lemmatization for Ancient Greek, Journal of Greek Linguistics, 20(2), 179-196. doi: https://doi.org/10.1163/15699846-02002001
+* Vatri, A., & McGillivray, B. (2018). The Diorisis Ancient Greek Corpus, Research Data Journal for the Humanities and Social Sciences, 3(1), 55-65. doi: https://doi.org/10.1163/24523666-01000013
 
 ### Further Reading
 
