@@ -30,3 +30,6 @@ In the second part, we will look at the Scaife Viewer. Scaife is a open-source r
 * https://opengreekandlatin.org
 
 ### Exercise
+In Diorisis Search:
+1. Find all substantivized infinitives in Lysias, allowing a gap of up to 2 tokens between the article and the infinitive.
+2. Find all forms of all the compounds of φέρω adjacent to a word in the dative in the first book of the Iliad and in the fifteenth book of the Odyssey.
