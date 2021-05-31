@@ -25,3 +25,4 @@ Slides:
 (optional)
 
 How many texts from Egypt in Trismegistos mention the name Horos? How many mention its Greek counterpart Apollonios? In which nomes [= Egyptian administrative regions] are these names most common?
+[If your institution has subscribed to Trismegistos, please use this institutional login (via proxy server or VPN) in order to access all features]
