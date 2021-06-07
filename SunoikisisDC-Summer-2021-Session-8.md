@@ -7,7 +7,7 @@ Convenors: Yanne Broux (KU Leuven)
 
 YouTube link: https://youtu.be/USguQK71pmY
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session8_slides.pdf)
 
 ### Session outline
 1. A brief history and overview of Trismegistos
