@@ -20,9 +20,7 @@ Slides:
 ### Further readings
 
 * D. Nouvel, M. Ehrmann, S. Rosset. _Named Entities for Computational Linguistics_. Wiley 2016. DOI: [10.1002/9781119268567](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119268567)
-
 * S. Bird, E. Klein, E. Loper. _Natural Language Processing with Python. Analyzing Text with the Natural Language Toolkit_. O'Reilly 2009. Available https://www.nltk.org/book/ and http://www.nltk.org/book_1ed/
-
 * Jing Li, Aixin Sun, Jianglei Han, Chenliang Li. A Survey on Deep Learning for Named Entity Recognition. [arXiv:1812.09449](https://arxiv.org/abs/1812.09449)
 
 ### Reference materials
