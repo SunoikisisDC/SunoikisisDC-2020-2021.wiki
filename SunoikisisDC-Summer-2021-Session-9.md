@@ -19,10 +19,12 @@ Slides:
 
 ### Further readings
 
-* D. Nouvel, M. Ehrmann, S. Rosset. _Named Entities for Computational Linguistics_. Wiley 2016. DOI: [10.1002/9781119268567](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119268567)
 * S. Bird, E. Klein, E. Loper. _Natural Language Processing with Python. Analyzing Text with the Natural Language Toolkit_. O'Reilly 2009. Available https://www.nltk.org/book/ and http://www.nltk.org/book_1ed/
-* Jing Li, Aixin Sun, Jianglei Han, Chenliang Li. A Survey on Deep Learning for Named Entity Recognition. [arXiv:1812.09449](https://arxiv.org/abs/1812.09449)
-* Elaine Matthews & Sebastian Rahtz. 2013. “The Lexicon of Greek Personal Names and classical web services.” In _The Digital Classicist 2013_, es. S. Dunn & S. Mahony, Bulletin of the Institute of Classical Studies Supplement 122. Pp. 107–124. Available: <https://ora.ox.ac.uk/objects/uuid:7fb942c1-ffd7-415f-942c-6d5a75808434>.
+* G. Bodard. 2021. “Linked Open Data for Ancient Names and People,” in _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_ (edd. Bond, Dilley, Horne). _ISAW Papers_ 20 (2021). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-4/
+* G. Bodard, Hugh Cayless, Mark Depauw, Leif Isaksen, K. Faith Lawrence, Sebastian Rahtz†. 2017. “Standards for Networking Ancient Person-data: Digital approaches to problems in prosopographical space.” _Digital Classics Online_ 3.2 (2017). Available: http://dx.doi.org/10.11588/dco.2017.0.37975
+* Jing Li, Aixin Sun, Jianglei Han, Chenliang Li. “A Survey on Deep Learning for Named Entity Recognition.” [arXiv:1812.09449](https://arxiv.org/abs/1812.09449)
+* E. Matthews & S. Rahtz. 2013. “The Lexicon of Greek Personal Names and classical web services.” In _The Digital Classicist 2013_, es. S. Dunn & S. Mahony, Bulletin of the Institute of Classical Studies Supplement 122. Pp. 107–124. Available: <https://ora.ox.ac.uk/objects/uuid:7fb942c1-ffd7-415f-942c-6d5a75808434>.
+* D. Nouvel, M. Ehrmann, S. Rosset. _Named Entities for Computational Linguistics_. Wiley 2016. DOI: [10.1002/9781119268567](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119268567)
 
 ### Reference materials
 
