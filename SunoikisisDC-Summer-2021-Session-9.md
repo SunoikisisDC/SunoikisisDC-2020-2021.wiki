@@ -27,6 +27,7 @@ In this session we will present the history of collecting names and lives of anc
 * Jing Li, Aixin Sun, Jianglei Han, Chenliang Li. “A Survey on Deep Learning for Named Entity Recognition.” [arXiv:1812.09449](https://arxiv.org/abs/1812.09449)
 * E. Matthews & S. Rahtz. 2013. “The Lexicon of Greek Personal Names and classical web services.” In _The Digital Classicist 2013_, es. S. Dunn & S. Mahony, Bulletin of the Institute of Classical Studies Supplement 122. Pp. 107–124. Available: <https://ora.ox.ac.uk/objects/uuid:7fb942c1-ffd7-415f-942c-6d5a75808434>.
 * D. Nouvel, M. Ehrmann, S. Rosset. _Named Entities for Computational Linguistics_. Wiley 2016. DOI: [10.1002/9781119268567](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119268567)
+* Verboven, K., Carlier, M. & Dumolyn, J. 2007. “A Short Manual to the Art of Prosopography.” In Keats-Rohan (ed.) _Prosopography Approaches and Applications: A Handbook_. Oxford: Oxford University Press. Pp. 35–69. Available: <https://prosopography.history.ox.ac.uk/images/01%20Verboven%20pdf.pdf>
 
 ### Reference materials
 
@@ -37,4 +38,10 @@ In this session we will present the history of collecting names and lives of anc
 
 ### Exercise
 
+**Option 1**
+
 Search lemmata and inflected forms of ancient Greek NEs in the [Named Entities Digger](http://www.digitalathenaeus.org/tools/KaibelText/named_entities_digger.php) and in the [Named Entities Concordance](http://www.digitalathenaeus.org/tools/KaibelText/named_entities_concordance.php) of the _Digital Athenaeus_ project. Explore how they are annotated and the kind of data displayed in the output.
+
+**Option 2**
+
+To be added
