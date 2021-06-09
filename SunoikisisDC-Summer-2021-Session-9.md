@@ -27,6 +27,8 @@ Slides:
 
 * [Digital Athenaeus](http://www.digitalathenaeus.org/)
 * [INCEpTION - Digital Athenaeus](https://inception-project.github.io//use-cases/digital-athenaeus/)
+* [Lexicon of Greek Personal Names](https://www.lgpn.ox.ac.uk/)
+* [Standards for Networking Ancient Prosopographies](https://snapdrgn.net/)
 
 ### Exercise
 
