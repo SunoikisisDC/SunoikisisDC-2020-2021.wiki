@@ -44,4 +44,9 @@ Search lemmata and inflected forms of ancient Greek NEs in the [Named Entities D
 
 **Option 2**
 
-To be added
+1. Look at the instructions and example query given on [this SNAP:DRGN page](http://snapdrgn.net/archives/380). Try not to be scared by the complex query language, all you need to do is add identifiers and copy and paste the rest!
+1. Go to the [SNAP Sparql query page](https://snap.dighum.kcl.ac.uk/query/), and copy the sample piece of code from the page about into the query box, just to check that it works.
+1. The search results will be in the form of a snippet of RDF downloaded onto your computer; you will need to open this in a text editor and copy the URL from there into your browser to see the page.
+1. Visit at least one (ideally all three) of [LGPN](https://www.lgpn.ox.ac.uk/), [Trismegistos](https://trismegistos.org.) and [PIR](https://pir.bbaw.de/) and search or browse for a person on each.
+1. Using the instructions to construct a SNAP identifier for your person, try to find them in the SNAP query form. Pay careful attention to spaces, upper- and lower-case, and other things that might break the code!
+1. As above, copy the URL from the text file on your desktop, and look at the web page it returns. Does the SNAP page contain more or less information than you expected. Can you speculate as to why?
