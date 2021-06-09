@@ -11,6 +11,8 @@ Slides:
 
 ### Session outline
 
+In this session we will present the history of collecting names and lives of ancient persons (onomastics and prosopography), including historical and in databases or other digital forms, including discussion of the [Lexicon of Greek Personal Names](http://www.lgpn.ox.ac.uk/), the [SNAP:DRGN Project](https://snapdrgn.net/), and linking information between person-databases. We will then look at the concept of Named Entity Recognition (NER), and how this methodology can be used to create annotations of canonical individuals, including authors and subjects of ancient works, for digital research.
+
 ### Seminar readings
 
 * M. Berti et al. “Documenting Homeric Text-Reuse in the _Deipnosophistae_ of Athenaeus of Naucratis”. In _Digital Approaches and the Ancient World_. Ed. by G. Bodard, Y. Broux, and S. Tarte. BICS Themed Issue 59(2), 2016, pp. 121-139. DOI: https://doi.org/10.1111/j.2041-5370.2016.12042.x 
