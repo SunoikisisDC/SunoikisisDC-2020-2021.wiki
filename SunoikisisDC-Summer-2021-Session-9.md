@@ -15,8 +15,6 @@ In this session we will present the history of collecting names and lives of anc
 
 ### Seminar readings
 
-* M. Berti et al. “Documenting Homeric Text-Reuse in the _Deipnosophistae_ of Athenaeus of Naucratis”. In _Digital Approaches and the Ancient World_. Ed. by G. Bodard, Y. Broux, and S. Tarte. BICS Themed Issue 59(2), 2016, pp. 121-139. DOI: https://doi.org/10.1111/j.2041-5370.2016.12042.x 
-* M. Berti. “Historical Fragmentary Texts in the Digital Age”. In _Digital Classical Philology. Ancient Greek and Latin in the Digital Revolution_. Ed. by M. Berti. Series “Age of Access? Grundfragen der Informationsgesellschaft” 10. Berlin and Boston: De Gruyter, 2019, pp. 257-276. DOI: https://doi.org/10.1515/9783110599572-015
 * M. Berti. “Named Entity Annotation for Ancient Greek with INCEpTION”. In _Proceedings of CLARIN Annual Conference 2019_. Ed. by K. Simov and M. Eskevich. Leipzig, Germany: CLARIN 2019, pp. 1-4. Available https://office.clarin.eu/v/CE-2019-1512_CLARIN2019_ConferenceProceedings.pdf
 
 ### Further readings
