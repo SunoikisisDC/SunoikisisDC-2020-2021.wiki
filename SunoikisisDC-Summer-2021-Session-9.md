@@ -7,7 +7,7 @@ Convenors: Monica Berti (University of Leipzig) and Gabriel Bodard (ICS London)
 
 YouTube link: https://youtu.be/VYSVaK_cLWs
 
-[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session9_slides.pdf)
+[Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/raw/master/Summer-2021/Session9_slides.pdf) (PDF)
 
 ### Session outline
 
