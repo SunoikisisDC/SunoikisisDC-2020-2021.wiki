@@ -29,18 +29,19 @@ If you want to know more about Recogito and gazetteers, you can watch one of the
 * Whitmarsh, T. (2015) ‘The mnemology of empire and resistance: memory, oblivion, and Periegesis in imperial Greek culture.’ In Galinsky, K. and Lapatin, K. (eds) Cultural Memories in the Roman Empire. Los Angeles, pp. 49-64.
 
 ### Other resources
-The Complete Recogito Tutorial https://github.com/pelagios/pelagios.github.io/wiki
-Recogito (Umeå instance) http://recogito.humlab.umu.se/
-Digital Periegesis project - http://periegesis.org/
-ToposText - https://topostext.org/
-DAI - https://arachne.dainst.org/project/databasepausanias
-Binder - https://dipylon.org/en/2018/05/07/judith-binders-opus-magnum/
-Agora excavations - http://www.agathe.gr/
+* Recogito https://recogito.pelagios.org
+* The Complete Recogito Tutorial https://github.com/pelagios/pelagios.github.io/wiki
+* Recogito (Umeå instance) http://recogito.humlab.umu.se/
+* Digital Periegesis project - http://periegesis.org/
+* ToposText - https://topostext.org/
+* DAI - https://arachne.dainst.org/project/databasepausanias
+* Binder - https://dipylon.org/en/2018/05/07/judith-binders-opus-magnum/
+* Agora excavations - http://www.agathe.gr/
 
 ### Exercises
 Depending on your interests / expertise, do one of the following:
 
-a.	Work on a section (up to ten paragraphs) of Pausanias, annotating the entities that you are interested in, and with a schema that helps classify them. Justify your choice.
-b.	Working with the data produced by the Digital Periegesis project, pick one aspect to visualise and explore further: an example of the built environment (city, sanctuary, temple, etc.), an object in space (a statue, painting), a feature of the physical landscape (rivers, mountains). Explain your process of aggregating and manipulating the data, as well as your initial observations.
-c.	Using the data produced by the Digital Periegesis project on Book 1 (“Attica”), identify and explore the connections between Pausanias’s description of artefacts and the holding of the American School in Athens’s Agora excavations. Document your process and conduct some initial investigations into the common features.
+* Work on a section (up to ten paragraphs) of Pausanias, annotating the entities that you are interested in, and with a schema that helps classify them. Justify your choice.
+* Working with the data produced by the Digital Periegesis project, pick one aspect to visualise and explore further: an example of the built environment (city, sanctuary, temple, etc.), an object in space (a statue, painting), a feature of the physical landscape (rivers, mountains). Explain your process of aggregating and manipulating the data, as well as your initial observations.
+* Using the data produced by the Digital Periegesis project on Book 1 (“Attica”), identify and explore the connections between Pausanias’s description of artefacts and the holding of the American School in Athens’s Agora excavations. Document your process and conduct some initial investigations into the common features.
 
