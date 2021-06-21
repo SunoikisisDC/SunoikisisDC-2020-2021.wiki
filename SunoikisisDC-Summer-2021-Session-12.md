@@ -21,27 +21,27 @@ The session will conclude with an overview of current short- and long-term goals
 
 ### Seminar readings
 
-#. [About the Digital Latin Library's Catalog](https://catalog.digitallatin.org/info/about-catalog).
-#. [The DLL's Authority Records](https://catalog.digitallatin.org/info/authority-records).
-#. [Individual Records in the DLL's Catalog](https://catalog.digitallatin.org/info/individual-items-catalog).
-#. [The DLL's _Library of Digital Latin Texts_](https://digitallatin.org/library-digital-latin-texts).
-#. [Gudius](https://digitallatin.org/blog/gudius): A blog post with an example of how the DLL hopes to improve upon traditional critical editions in print.
-#. [Demster](https://digitallatin.org/blog/demster): Another blog post to show how the two part of the DLL's mission complement each other.
+1. [About the Digital Latin Library's Catalog](https://catalog.digitallatin.org/info/about-catalog).
+2. [The DLL's Authority Records](https://catalog.digitallatin.org/info/authority-records).
+3. [Individual Records in the DLL's Catalog](https://catalog.digitallatin.org/info/individual-items-catalog).
+4. [The DLL's _Library of Digital Latin Texts_](https://digitallatin.org/library-digital-latin-texts).
+5. [Gudius](https://digitallatin.org/blog/gudius): A blog post with an example of how the DLL hopes to improve upon traditional critical editions in print.
+6. [Demster](https://digitallatin.org/blog/demster): Another blog post to show how the two part of the DLL's mission complement each other.
 
 ### Further Reading
 
-#. Berners-Lee, Tim. 2006. "Linked Data - Design Issues". W3.Org. <https://www.w3.org/DesignIssues/LinkedData.html>.
-#. Blaney, Jonathan. 2021. "Introduction To The Principles Of Linked Open Data". Programminghistorian.Org. <https://programminghistorian.org/en/lessons/intro-to-linked-data>.
-#. Cayless, Hugh A. 2018. "Critical Editions and the Data Model as Interface." In: _Digital Scholarly Editions as Interfaces_, pp. 249-263. Norderstedt: BoD. <https://kups.ub.uni-koeln.de/9119/>
-#. Monella, Paolo. 2018. "Why are there no comprehensively digital scholarly editions of classical texts?" In: _Digital Philology: New Thoughts on Old Questions_, pp. 141–159. Padova: libreriauniversitaria.it edizioni. <https://iris.unipa.it/retrieve/handle/10447/294132/580748/monella2018why.pdf>
+1. Berners-Lee, Tim. 2006. "Linked Data - Design Issues". W3.Org. <https://www.w3.org/DesignIssues/LinkedData.html>.
+2. Blaney, Jonathan. 2021. "Introduction To The Principles Of Linked Open Data". Programminghistorian.Org. <https://programminghistorian.org/en/lessons/intro-to-linked-data>.
+3. Cayless, Hugh A. 2018. "Critical Editions and the Data Model as Interface." In: _Digital Scholarly Editions as Interfaces_, pp. 249-263. Norderstedt: BoD. <https://kups.ub.uni-koeln.de/9119/>
+4. Monella, Paolo. 2018. "Why are there no comprehensively digital scholarly editions of classical texts?" In: _Digital Philology: New Thoughts on Old Questions_, pp. 141–159. Padova: libreriauniversitaria.it edizioni. <https://iris.unipa.it/retrieve/handle/10447/294132/580748/monella2018why.pdf>
 
 ### Other resources
 
 #### Linked Data
 
-#. "What Are Linked Data And Linked Open Data? | Ontotext Fundamentals". 2021. Ontotext. <https://www.ontotext.com/knowledgehub/fundamentals/linked-data-linked-open-data/>.
-#. "What Is Metadata? | Ontotext Fundamentals Series". 2021. Ontotext. https://www.ontotext.com/knowledgehub/fundamentals/metadata-fundamental/.
-#. "What Is Semantic Technology? | Ontotext Fundamentals". 2021. Ontotext. https://www.ontotext.com/knowledgehub/fundamentals/semantic-web-technology/.
+1. "What Are Linked Data And Linked Open Data? | Ontotext Fundamentals". 2021. Ontotext. <https://www.ontotext.com/knowledgehub/fundamentals/linked-data-linked-open-data/>.
+2. "What Is Metadata? | Ontotext Fundamentals Series". 2021. Ontotext. https://www.ontotext.com/knowledgehub/fundamentals/metadata-fundamental/.
+3. "What Is Semantic Technology? | Ontotext Fundamentals". 2021. Ontotext. https://www.ontotext.com/knowledgehub/fundamentals/semantic-web-technology/.
 
 #### Cross-Disciplinary Standards
 
@@ -71,7 +71,34 @@ The session will conclude with an overview of current short- and long-term goals
 
 In this exercise, you will manually create an authority record in JSON-LD for the Latin author Publius Ovidius Naso.
 
-Go to <https://catalog.digitallatin.org/authority-record/31097> and gather the following information: - Authorized Name - Author Name Latin - Author Name Abbreviation - Author Name English - Author Name Native Language - Author Birth Date - Author Death Date - Perseus Name - Floruit/Active - Modern Geographic Identity - Ancient Geographic Identity - L(ibrary) o(f) C(ongress) Source - Library of Congress ID - VIAF Source - L(ibrary) o(f) C(ongress) URI - VIAF ID - PHI Number - Stoa Number - CTS URN - Wikipedia URL - Wikidata URL - ISNI URL - BNF URL - DNB URL - ICCU URL - WorldCat Identity - Time Period - DLL Identifier - DLL Page Link
+Go to <https://catalog.digitallatin.org/authority-record/31097> and gather the following information: 
+- Authorized Name - Author Name Latin 
+- Author Name Abbreviation 
+- Author Name English 
+- Author Name Native Language 
+- Author Birth Date 
+- Author Death Date 
+- Perseus Name 
+- Floruit/Active 
+- Modern Geographic Identity 
+- Ancient Geographic Identity 
+- L(ibrary) o(f) C(ongress) Source 
+- Library of Congress ID 
+- VIAF Source 
+- L(ibrary) o(f) C(ongress) URI 
+- VIAF ID - PHI Number 
+- Stoa Number 
+- CTS URN 
+- Wikipedia URL 
+- Wikidata URL 
+- ISNI URL 
+- BNF URL 
+- DNB URL 
+- ICCU URL 
+- WorldCat Identity 
+- Time Period 
+- DLL Identifier 
+- DLL Page Link
 
 In addition, use <https://viaf.org/> to look up Ovid's name in French, German, Italian, Spanish.
 
@@ -180,6 +207,6 @@ Now go to the [JSON-LD Playground](https://json-ld.org/playground/) and paste yo
 
 Finally, ponder the following questions:
 
-#. What are the potential uses for this information?
-#. What biases are evident in this data? How could those biases be moderated, if not removed altogether?
-#. What role, if any, do human judgment and expertise play in organizing, compiling, and publishing this information in this format? 
+1. What are the potential uses for this information?
+2. What biases are evident in this data? How could those biases be moderated, if not removed altogether?
+3. What role, if any, do human judgment and expertise play in organizing, compiling, and publishing this information in this format? 
