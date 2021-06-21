@@ -202,6 +202,7 @@ Using the template below, turn that data into JSON-LD by inserting it into the `
     ]
 }
 ```
+Congratulations! You've created a graph database.😀
 
 Now go to the [JSON-LD Playground](https://json-ld.org/playground/) and paste your work (i.e., everything from the first curly bracket to the last one) into the window "Enter your JSON-LD markup here …" If you have succeeded, you'll be able to view your data in a variety of different serializations by clicking on the tabs below that window. Note that "Signed with RSA" and "Signed with Bitcoin" are not relevant to this exercise.
 
