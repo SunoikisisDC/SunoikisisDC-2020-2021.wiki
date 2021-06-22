@@ -39,7 +39,7 @@ The session will conclude with an overview of current short- and long-term goals
 
 #### Linked Data
 
-1. The Linked Open Data Cloud <https://www.lod-cloud.net/>. 
+1. The Linked Open Data Cloud. <https://www.lod-cloud.net/>. 
 2. "What Are Linked Data And Linked Open Data? | Ontotext Fundamentals". 2021. Ontotext. <https://www.ontotext.com/knowledgehub/fundamentals/linked-data-linked-open-data/>.
 3. "What Is Metadata? | Ontotext Fundamentals Series". 2021. Ontotext. https://www.ontotext.com/knowledgehub/fundamentals/metadata-fundamental/.
 4. "What Is Semantic Technology? | Ontotext Fundamentals". 2021. Ontotext. https://www.ontotext.com/knowledgehub/fundamentals/semantic-web-technology/.
