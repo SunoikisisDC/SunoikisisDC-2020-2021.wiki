@@ -14,6 +14,8 @@ Slides: TBA
 ### Seminar readings
 
 - Colavizza, Giovanni, and Matteo Romanello. 2019. “Citation Mining of Humanities Journals: The Progress to Date and the Challenges Ahead.” *Journal of European Periodical Studies* 4. https://doi.org/10.21825/jeps.v4i1.10120.
+- Romanello, Matteo. 2019. “Experiments in Digital Publishing: Creating a Digital Compendium.” Structures of Epic Poetry, December. https://doi.org/10.1515/9783110492590-074 (pre-print [here](https://infoscience.epfl.ch/record/274044)).
+
 
 ### Further Reading
 
