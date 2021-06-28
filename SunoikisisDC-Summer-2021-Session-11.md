@@ -7,7 +7,7 @@ Convenors: Matteo Romanello (University of Lausanne)
 
 YouTube link: https://youtu.be/eYiK9xd_LfA
 
-Slides: TBA
+Slides: [link](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session10_slides.pdf)
 
 ### Session outline
 
