@@ -7,8 +7,6 @@ Convenors: Tom Flynn (SketchFab), Dinusha Mendis (Bournemouth University), Alici
 
 YouTube link: https://youtu.be/wJivJmiOuME
 
-Slides: tbs
-
 ### Session outline
 
 1. Alicia Walsh: we will begin with a brief introduction for options for distributing 3D models, and a summary of what 3D printing involves and can be useful for.
