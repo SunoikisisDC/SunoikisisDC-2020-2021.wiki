@@ -7,7 +7,7 @@ Convenors: Samuel J. Huskey (The University of Oklahoma)
 
 YouTube link: https://youtu.be/CL-J-QSj4uA
 
-Slides:
+Slides: <https://docs.google.com/presentation/d/1aadsUJ2fGj6pp2GeM7FCLkxUqy_mLy1uvvxjM8ctEAk/edit?usp=sharing>
 
 ### Session outline
 
@@ -103,7 +103,7 @@ Go to <https://catalog.digitallatin.org/authority-record/31097> and gather the f
 
 In addition, use <https://viaf.org/> to look up Ovid's name in French, German, Italian, Spanish.
 
-Using the template below, turn that data into JSON-LD by inserting it into the `@graph` segment. I have given you some hints in some places.
+Using the template below, turn that data into JSON-LD by inserting it into the `@graph` segment. I have given you some hints in some places. You can use any text editor (e.g., Notepad, [Atom](https://atom.io/), [VS Code](https://code.visualstudio.com/), etc.) to do this.
 
 ```
 {
