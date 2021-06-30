@@ -7,7 +7,7 @@ Convenors: Samuel J. Huskey (The University of Oklahoma)
 
 YouTube link: https://youtu.be/CL-J-QSj4uA
 
-Slides: <https://docs.google.com/presentation/d/1aadsUJ2fGj6pp2GeM7FCLkxUqy_mLy1uvvxjM8ctEAk/edit?usp=sharing>
+Slides: <https://docs.google.com/presentation/d/1aadsUJ2fGj6pp2GeM7FCLkxUqy_mLy1uvvxjM8ctEAk/>
 
 ### Session outline
 
