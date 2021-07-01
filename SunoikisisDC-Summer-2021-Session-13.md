@@ -13,7 +13,7 @@ Slides:
 
 ### Seminar readings
 
-### Further Reading
+### Further readings
 
 ### Other resources
 
