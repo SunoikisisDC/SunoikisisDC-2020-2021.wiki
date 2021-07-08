@@ -12,7 +12,7 @@ Slides:
 ### Session outline
 
 This session focuses on the text mining based program _eAQUA – Extraction of structured knowledge from ancient sources for Classical Studies_.
-In a brief introduction to the project, its multi-year development since the start of the project in 2008 and the progress and developments will briefly presented. The second detailed part shows the two most important tools. The aim of the session is to get a first insight into the working methods of classical scholars with tools based on text mining, the "co-currencies search" and the "citation search", as well as their advantages as a method for classical studies, but also their limits.
+In a brief introduction to the project, its multi-year development since the start of the project in 2008 and the progress and developments will briefly presented. The second detailed part shows the two most important tools. The aim of the session is to get a first insight into the working methods of classical scholars with tools based on text mining, the "co-occurrences search" and the "citation search", as well as their advantages as a method for classical studies, but also their limits.
  
 Originally, the project had several tools that focused not only on ancient studies, but also on the disciplines of the former cooperation partners, such as modern historians, Greek and Latinists. The aim of the interdisciplinary cooperation between humanities scientists and computer scientists was to gain new and structured knowledge from ancient or early modern sources and to further develop tools and processes from the text-mining segment. Today's tool has an ancient science focus and will continue in the coming years by the chair of ancient history at the University of Trier.
 
