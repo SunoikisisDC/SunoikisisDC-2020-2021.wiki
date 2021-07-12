@@ -7,7 +7,7 @@ Convenors: Rita Lucarelli (University of California, Berkeley) and Franziska Nae
 
 YouTube link: https://youtu.be/w8td3UJdGmA
 
-Slides: Will be uploaded after the sesssion
+Slides: Will be uploaded after the session
 
 ### Session outline
 
