@@ -40,5 +40,3 @@ Corina Willkommen & Jens Wittig. _Digital Classics in der Praxis: Arbeiten mit e
 * Portal eAQUA: http://www.eaqua.net/
 * Digital Classics Online – Open source E.Journal: https://journals.ub.uni-heidelberg.de/index.php/dco
 * Working Papers Contested Order/ eAQUA Working Papers: https://journals.ub.uni-heidelberg.de/index.php/eaqua-wp
-
-### Exercise
