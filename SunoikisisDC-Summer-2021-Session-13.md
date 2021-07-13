@@ -7,7 +7,7 @@ Convenors: Corina Willkommen and Jens Wittig (University of Leipzig)
 
 YouTube link: https://youtu.be/9swITI6fJkw
 
-Slides:
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session13_slides.pdf)
 
 ### Session outline
 
