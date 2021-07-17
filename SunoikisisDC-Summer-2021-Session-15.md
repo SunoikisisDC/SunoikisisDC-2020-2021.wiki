@@ -16,16 +16,16 @@ The session consists of two parts; after an introductory part on the history of 
 
 ### Seminar readings
 
-* Susanne Töpfer. 2018. “The Turin Papyrus Online Platform (TPOP): An Introduction.” _Rivista del Museo Egizio._ Available: https://doi.org/10.29353/rime.2018.1916
+* Töpfer, S., “The Turin Papyrus Online Platform (TPOP): An Introduction”, Rivista del Museo Egizio 2 (2018), pp. 1–11. Online: https://rivista.museoegizio.it/article/the-turin-papyrus-online-platform-tpop-an-introduction/
 
 ### Further Reading
 
-* Töpfer, S. 2020. “Crossing Boundaries: Understanding Complex Scribal Practices in Ancient Egypt (with a 2019 Progress Report),” _Rivista del Museo Egizio_ 2 (2018), pp. 1–11. Available: https://doi.org/10.29353/rime.2020.2952
-* Del Vesco, P. and F. Poole, “Deir el-Medina in the Egyptian Museum in Turin: An Overview, and the Way Forward”, in Dorn, Andreas and Stéphane Polis (eds.), _Outside the Box: Selected Papers from the Conference “Deir el-Medina and the Theban Necropolis in Contact” Liège, 27-29 October 2014_. Liège 2018, pp. 97–130. Online: https://www.academia.edu/40303973/Deir_el_Medina_in_the_Egyptian_Museum_of_Turin_An_Overview_and_the_Way_Forward (not OA)
+* Polis, St. et al., “Crossing Boundaries: Understanding Complex Scribal Practices in Ancient Egypt (with a 2019 Progress Report), Rivista del Museo Egizio 4 (2020); Online: https://rivista.museoegizio.it/article/crossing-boundaries-understanding-complex-scribal-practices-in-ancient-egypt-with-a-2019-progress-report/ 
+Del Vesco, P. and F. Poole, “Deir el-Medina in the Egyptian Museum in Turin: An Overview, and the Way Forward”, in Dorn, Andreas and Stéphane Polis (eds.), Outside the Box: Selected Papers from the Conference “Deir el-Medina and the Theban Necropolis in Contact” Liège, 27-29 October 2014, Liège 2018, pp. 97–130. Online: https://www.academia.edu/40303973/Deir_el_Medina_in_the_Egyptian_Museum_of_Turin_An_Overview_and_the_Way_Forward 
 
 ### Other resources
 
-https://collezionepapiri.museoegizio.it
+TPOP: https://collezionepapiri.museoegizio.it
 
 ### Exercise
 
