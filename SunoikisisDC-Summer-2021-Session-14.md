@@ -7,7 +7,7 @@ Convenors: Rita Lucarelli (University of California, Berkeley) and Franziska Nae
 
 YouTube link: https://youtu.be/w8td3UJdGmA
 
-Slides: Will be uploaded after the session
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session14_slides.pdf)
 
 ### Session outline
 
