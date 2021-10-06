@@ -7,7 +7,7 @@ Convenors: James Tauber (Eldarion) and Alessandro Vatri (University of Oxford)
 
 YouTube link: https://youtu.be/SbLzGykFLnE
 
-[Diorisis Slides](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session7a_slides.pdf)
+Slides: [Diorisis presentation](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/blob/master/Summer-2021/Session7a_slides.pdf)
 
 ### Session outline
 
