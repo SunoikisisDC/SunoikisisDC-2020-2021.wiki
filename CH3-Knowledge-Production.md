@@ -26,7 +26,6 @@ In this session we will give a general introduction to the Wikipedia editing and
 * Suze Anderson, La Tanya S. Audry & Mike Murawski. 2018. “Museopunks Episode 27: Museums Are Not Neutral.” _American Alliance of Museums_. Podcast. Available: https://www.aam-us.org/2018/06/28/museopunks-episode-27-museumsarenotneutral/
 * S. Das & M. Lowe. 2018. “Nature Read in Black and White: decolonial approaches to interpreting natural history collections.” _Journal of Natural Science Collections_ 6, 4-14. Available: https://natsca.org/article/2509 
 * Josh Davis. 2019. “Are natural history museums inherently racist?” _Natural History Museum_ (blog post). Available: https://www.nhm.ac.uk/discover/news/2019/july/are-natural-history-museums-inherently-racist.html 
-Kathryn M. Rudy. 2019. "The true costs
 * Victoria Leonard & Sarah E. Bond. 2019. “Advancing Feminism Online.” _Studies in Late Antiquity_ 3.1, 4–16. (Not open access: https://doi.org/10.1525/sla.2019.3.1.4)
 * Carrie Mott and Daniel Cockayne. 2017. “Citation matters: mobilizing the politics of citation toward a practice of ‘conscientious engagement’.” _Gender, Place & Culture_ 24.7, 954–973. (Not open access: https://doi.org/10.1080/0966369X.2017.1339022)
 * Linda Nochlin. 1971. "Why have there been no great women artists?” _ARTnews_. Available: https://www.artnews.com/art-news/retrospective/why-have-there-been-no-great-women-artists-4201/
